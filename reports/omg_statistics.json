@@ -1,0 +1,37 @@
+{
+    "dataset_root": "D:\\Datasets\\OMG",
+    "train_utterances": 2442,
+    "validation_utterances": 617,
+    "total_utterances": 3059,
+    "unique_videos": 291,
+    "utterance_duration_statistics": {
+        "mean_seconds": 6.987248711081659,
+        "median_seconds": 7.699402173913043,
+        "min_seconds": 0.5669923371647525,
+        "max_seconds": 30.657820410338402,
+        "std_seconds": 3.584380216444995
+    },
+    "label_statistics": {
+        "valence": {
+            "mean": 0.18341930737188222,
+            "std": 0.3623638483644443,
+            "min": -1.0,
+            "max": 0.963188140268
+        },
+        "arousal": {
+            "mean": 0.4572447166958766,
+            "std": 0.2191440469387439,
+            "min": 0.0,
+            "max": 0.985331426921
+        }
+    },
+    "transcript_statistics": {
+        "total_transcripts": 3063,
+        "empty_transcripts": 64,
+        "avg_words": 12.709435194253999,
+        "max_words": 60
+    },
+    "annotation_statistics": {
+        "annotation_files": 294576
+    }
+}

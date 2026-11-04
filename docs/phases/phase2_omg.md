@@ -1,4 +1,33 @@
 # Phase 2: Expressive Affective Domain Benchmark (OMG-Emotion)
+
+> Planning Status Note
+>
+> This document describes the intended Phase 2 OMG
+> architecture and benchmark plan.
+>
+> Before implementation, the OMG dataset must undergo
+> a complete audit and repository compatibility review,
+> following lessons learned during Phase 1 CASE
+> integration.
+>
+> Therefore all dataset assumptions, preprocessing
+> assumptions, temporal synchronization assumptions,
+> modality availability assumptions, and split
+> assumptions should be considered provisional until
+> validated against the actual OMG dataset.
+>
+> During Phase 2 implementation an additional
+> completion report will be produced documenting
+> the final engineering decisions and any deviations
+> from this specification.
+>
+> The implementation authority for OMG will be:
+>
+> docs/phase2_omg_completion_report.md
+>
+> once Phase 2 is completed.
+
+
 ## Scientific Specification & Architectural Blueprint
 
 **Author:** Tank Chirag Girishbhai (Student ID: 00147844)  
@@ -365,3 +394,33 @@ text:
   backbone: SentenceTransformer
   output_dim: 128
 ```
+## Framework Components Frozen After Phase 1
+
+The following components were fully validated
+during CASE integration and must not be modified
+during OMG integration:
+
+- Baseline B1
+- Baseline B2
+- Baseline B3
+- QSAL
+
+- HistoryAdapter
+- HistoryRepresentation
+- HistoryEncoder
+- HistoryInjection
+
+- TransformerEncoderDecoder
+
+- RecognitionHead
+- ForecastingHead
+
+- UnifiedMultiTaskLoss
+
+Only dataset-facing components may change:
+
+- Audit
+- Preprocessing
+- Manifest generation
+- Dataset loader
+- Feature extraction

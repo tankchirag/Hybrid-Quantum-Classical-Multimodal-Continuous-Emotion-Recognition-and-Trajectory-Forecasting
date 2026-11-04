@@ -1,0 +1,191 @@
+# ==========================================================
+# OMG-Emotion Dataset
+#
+# One Minute Gradual Emotion Dataset
+#
+# Phase 2 Audit Configuration
+#
+# Single source of truth for
+# Phase 2 preprocessing,
+# auditing,
+# manifest generation,
+# feature extraction,
+# synchronization and
+# forecasting.
+# ==========================================================
+
+dataset:
+
+  name: "omg"
+
+  version: "phase2_audit"
+
+  benchmark: true
+
+  description: >
+    One Minute Gradual Emotion Dataset (OMG).
+    Context-aware multimodal emotion dataset
+    containing utterance-level video, audio,
+    transcripts and valence-arousal annotations.
+
+# ==========================================================
+# Dataset Paths
+# ==========================================================
+
+paths:
+
+  dataset_root: "D:/Datasets/OMG"
+
+# ==========================================================
+# Native OMG Structure
+# ==========================================================
+
+source_data:
+
+  train_csv: "omg_TrainVideos.csv"
+
+  validation_csv: "omg_ValidationVideos.csv"
+
+  train_transcripts: "omg_TrainTranscripts.csv"
+
+  validation_transcripts: "omg_ValidationTranscripts.csv"
+
+  detailed_annotations_dir: "DetailedAnnotation"
+
+# ==========================================================
+# Modalities
+# ==========================================================
+
+modalities:
+
+  video: true
+
+  audio: true
+
+  text: true
+
+# ==========================================================
+# Continuous Labels
+# ==========================================================
+
+continuous_labels:
+
+  - valence
+
+  - arousal
+
+# ==========================================================
+# Discrete Labels
+# ==========================================================
+
+discrete_labels:
+
+  - emotion
+
+# ==========================================================
+# Annotation Model
+# ==========================================================
+
+annotations:
+
+  type: "utterance_level"
+
+  contextual: true
+
+  expected_annotators: 5
+
+  gold_standard_available: true
+
+  individual_annotations_available: true
+
+# ==========================================================
+# Harmonization
+# ==========================================================
+
+harmonization:
+
+  enabled: false
+
+  target_sampling_rate_hz: 2
+
+  target_period_ms: 500
+
+# ==========================================================
+# Future Label Reconstruction
+# ==========================================================
+
+label_reconstruction:
+
+  enabled: false
+
+  method: "pchip"
+
+  output_rate_hz: 2
+
+# ==========================================================
+# History
+# ==========================================================
+
+history:
+
+  enabled: true
+
+  length_seconds: 5
+
+  length_steps: 10
+
+# ==========================================================
+# Forecasting
+# ==========================================================
+
+forecasting:
+
+  enabled: true
+
+  horizon_seconds: 5
+
+  horizon_steps: 10
+
+# ==========================================================
+# Normalization
+# ==========================================================
+
+normalization:
+
+  enabled: false
+
+  strategy: "none"
+
+  scope: "none"
+
+# ==========================================================
+# Dataset Audit
+# ==========================================================
+
+audit:
+
+  export_statistics: true
+
+  export_histograms: true
+
+  export_label_distributions: true
+
+  export_transcript_statistics: true
+
+  export_annotation_statistics: true
+
+# ==========================================================
+# Export
+# ==========================================================
+
+export:
+
+  format: "json"
+
+# ==========================================================
+# Reproducibility
+# ==========================================================
+
+reproducibility:
+
+  seed: 42
