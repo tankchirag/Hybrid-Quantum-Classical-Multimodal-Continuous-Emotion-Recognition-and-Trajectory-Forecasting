@@ -1,0 +1,101 @@
+{
+    "utterances_processed": 2442,
+    "mean_valence_std": 34.72677784999183,
+    "mean_arousal_std": 27.422379562241154,
+    "max_valence_std": 75.99554197451322,
+    "max_arousal_std": 48.29449658087348,
+    "min_valence_std": 0.0,
+    "min_arousal_std": 1.3760813929415658,
+    "example_utterances": [
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_1.mp4",
+            "annotators": 5,
+            "valence_mean": 12.24,
+            "valence_std": 48.834520577149114,
+            "arousal_mean": 56.5,
+            "arousal_std": 17.46184411796188
+        },
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_2.mp4",
+            "annotators": 5,
+            "valence_mean": 22.240000000000002,
+            "valence_std": 39.64671991476723,
+            "arousal_mean": 57.98,
+            "arousal_std": 21.294825662587613
+        },
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_3.mp4",
+            "annotators": 5,
+            "valence_mean": 19.9,
+            "valence_std": 39.07055157020438,
+            "arousal_mean": 48.239999999999995,
+            "arousal_std": 21.184579297215226
+        },
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_4.mp4",
+            "annotators": 5,
+            "valence_mean": 4.62,
+            "valence_std": 52.06616559724751,
+            "arousal_mean": 63.919999999999995,
+            "arousal_std": 21.10662455249536
+        },
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_5.mp4",
+            "annotators": 5,
+            "valence_mean": -1.7600000000000022,
+            "valence_std": 55.67791662769001,
+            "arousal_mean": 71.58000000000001,
+            "arousal_std": 17.0234426600497
+        },
+        {
+            "video": "04899849f_1",
+            "utterance": "utterance_6.mp4",
+            "annotators": 5,
+            "valence_mean": 1.6799999999999984,
+            "valence_std": 58.18447903006436,
+            "arousal_mean": 62.620000000000005,
+            "arousal_std": 21.94906831735689
+        },
+        {
+            "video": "05f6b3a3f_1",
+            "utterance": "utterance_1.mp4",
+            "annotators": 5,
+            "valence_mean": 71.67999999999999,
+            "valence_std": 10.298815465867907,
+            "arousal_mean": 86.42,
+            "arousal_std": 3.4999428566763795
+        },
+        {
+            "video": "05f6b3a3f_1",
+            "utterance": "utterance_10.mp4",
+            "annotators": 5,
+            "valence_mean": 48.14,
+            "valence_std": 47.76955515807113,
+            "arousal_mean": 83.7,
+            "arousal_std": 6.879825579184401
+        },
+        {
+            "video": "05f6b3a3f_1",
+            "utterance": "utterance_2.mp4",
+            "annotators": 5,
+            "valence_mean": 52.339999999999996,
+            "valence_std": 41.83006574223857,
+            "arousal_mean": 84.41999999999999,
+            "arousal_std": 12.962468900637717
+        },
+        {
+            "video": "05f6b3a3f_1",
+            "utterance": "utterance_3.mp4",
+            "annotators": 5,
+            "valence_mean": 48.540000000000006,
+            "valence_std": 51.5149143452651,
+            "arousal_mean": 84.96,
+            "arousal_std": 9.252804980112789
+        }
+    ]
+}
