@@ -1,0 +1,27 @@
+{
+    "annotation_files":294576,
+    "arousal":{
+        "min":0.0,
+        "max":100.0,
+        "mean":38.1203906632
+    },
+    "valence":{
+        "min":-100.0,
+        "max":100.0,
+        "mean":15.0626256043
+    },
+    "emotion_distribution":{
+        "Neutral":113693,
+        "Happy":69496,
+        "Sad":43472,
+        "Anger":24236,
+        "Disgust":20024,
+        "Fear":14222,
+        "Surprise":9433
+    },
+    "annotators_per_utterance":{
+        "min":15,
+        "max":7010,
+        "mean":469.8181818182
+    }
+}
