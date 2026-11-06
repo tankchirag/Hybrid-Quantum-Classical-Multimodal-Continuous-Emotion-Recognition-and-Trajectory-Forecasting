@@ -1,0 +1,82 @@
+{
+    "link": {
+        "unique": 148,
+        "sample": [
+            "https://www.youtube.com/watch?v=CROcsl0lIec",
+            "https://www.youtube.com/watch?v=CROcsl0lIec",
+            "https://www.youtube.com/watch?v=CROcsl0lIec",
+            "https://www.youtube.com/watch?v=CROcsl0lIec",
+            "https://www.youtube.com/watch?v=CROcsl0lIec"
+        ]
+    },
+    "start": {
+        "unique": 3015,
+        "sample": [
+            "15.412683808758535",
+            "21.250821615106467",
+            "37.13055644837284",
+            "45.30394937725994",
+            "69.59060265166733"
+        ]
+    },
+    "end": {
+        "unique": 3059,
+        "sample": [
+            "19.68286460425874",
+            "36.79694857372439",
+            "45.33731016472479",
+            "68.99010847730013",
+            "75.42874045801526"
+        ]
+    },
+    "video": {
+        "unique": 291,
+        "sample": [
+            "5b44393ed",
+            "5b44393ed",
+            "5b44393ed",
+            "5b44393ed",
+            "5b44393ed"
+        ]
+    },
+    "utterance": {
+        "unique": 627,
+        "sample": [
+            "utterance_4.mp4",
+            "utterance_6.mp4",
+            "utterance_7.mp4",
+            "utterance_8.mp4",
+            "utterance_9.mp4"
+        ]
+    },
+    "arousal": {
+        "unique": 3048,
+        "sample": [
+            "0.1700912674029999",
+            "0.417668314388",
+            "0.398645656332",
+            "0.702572620318",
+            "0.3433573015119999"
+        ]
+    },
+    "valence": {
+        "unique": 3046,
+        "sample": [
+            "-0.0236966881471",
+            "0.292946929716",
+            "0.325004309635",
+            "0.0135435708553",
+            "-0.333560765435"
+        ]
+    },
+    "EmotionMaxVote": {
+        "unique": 7,
+        "sample": [
+            "4",
+            "3",
+            "4",
+            "0",
+            "5"
+        ]
+    }
+}

@@ -1,0 +1,123 @@
+{
+    "source_videos": 148,
+    "total_utterances": 3059,
+    "mean_utterances_per_video": 20.67,
+    "median_utterances_per_video": 11.0,
+    "max_utterances_per_video": 491,
+    "mean_duration_seconds": 219.09,
+    "max_duration_seconds": 5653.32,
+    "videos_with_gaps": 125,
+    "videos_with_overlaps": 123,
+    "sample_videos": [
+        {
+            "utterances": 5,
+            "duration": 31.33005235602094,
+            "gaps": 3,
+            "overlaps": 1,
+            "max_gap": 2.833036649214659,
+            "mean_gap": 1.155434554973823,
+            "max_overlap": 0.13331937172774921,
+            "mean_overlap": 0.13331937172774921,
+            "link": "https://www.youtube.com/watch?v=-0SfjYsrUjE"
+        },
+        {
+            "utterances": 9,
+            "duration": 46.234343891402716,
+            "gaps": 6,
+            "overlaps": 1,
+            "max_gap": 0.4670135746606334,
+            "mean_gap": 0.2779842706313298,
+            "max_overlap": 0.4002973497091098,
+            "mean_overlap": 0.4002973497091098,
+            "link": "https://www.youtube.com/watch?v=-Vii-P_bF3k"
+        },
+        {
+            "utterances": 13,
+            "duration": 134.723668784,
+            "gaps": 1,
+            "overlaps": 11,
+            "max_gap": 9.539802149489999,
+            "mean_gap": 9.539802149489999,
+            "max_overlap": 0.7081949194000003,
+            "mean_overlap": 0.46960518730000056,
+            "link": "https://www.youtube.com/watch?v=0HvLnC0x7B0"
+        },
+        {
+            "utterances": 103,
+            "duration": 1325.9607460035525,
+            "gaps": 31,
+            "overlaps": 68,
+            "max_gap": 173.50266429840144,
+            "mean_gap": 12.637064401535548,
+            "max_overlap": 0.7340497335700888,
+            "mean_overlap": 0.4214897868561366,
+            "link": "https://www.youtube.com/watch?v=0_mOVTA8V9E"
+        },
+        {
+            "utterances": 16,
+            "duration": 134.88109320252275,
+            "gaps": 5,
+            "overlaps": 10,
+            "max_gap": 3.2662088297126886,
+            "mean_gap": 1.386472319551507,
+            "max_overlap": 0.6332445690259334,
+            "mean_overlap": 0.4032768044849357,
+            "link": "https://www.youtube.com/watch?v=1R7dUrKTuXc"
+        },
+        {
+            "utterances": 9,
+            "duration": 69.8417776491025,
+            "gaps": 3,
+            "overlaps": 5,
+            "max_gap": 0.29187608569774426,
+            "mean_gap": 0.1945840571318289,
+            "max_overlap": 0.7505385060798986,
+            "mean_overlap": 0.4836803705848226,
+            "link": "https://www.youtube.com/watch?v=1v6f9b2KMRA"
+        },
+        {
+            "utterances": 21,
+            "duration": 156.70522123896,
+            "gaps": 13,
+            "overlaps": 7,
+            "max_gap": 11.8104424779,
+            "mean_gap": 1.3088495575230783,
+            "max_overlap": 0.5338053100000053,
+            "mean_overlap": 0.3002654866514288,
+            "link": "https://www.youtube.com/watch?v=2SXECEWyeQo"
+        },
+        {
+            "utterances": 10,
+            "duration": 100.07041379310344,
+            "gaps": 0,
+            "overlaps": 9,
+            "max_gap": 0.0,
+            "mean_gap": 0.0,
+            "max_overlap": 0.5664991789819354,
+            "mean_overlap": 0.48133917168399937,
+            "link": "https://www.youtube.com/watch?v=2_33LL_oVS8"
+        },
+        {
+            "utterances": 11,
+            "duration": 151.84482100238662,
+            "gaps": 1,
+            "overlaps": 9,
+            "max_gap": 44.442386634844866,
+            "mean_gap": 44.442386634844866,
+            "max_overlap": 0.600572792362783,
+            "mean_overlap": 0.4596976929196551,
+            "link": "https://www.youtube.com/watch?v=4Aq-zsCTVfk"
+        },
+        {
+            "utterances": 3,
+            "duration": 28.87968432919955,
+            "gaps": 0,
+            "overlaps": 2,
+            "max_gap": 0.0,
+            "mean_gap": 0.0,
+            "max_overlap": 0.5002254791431806,
+            "mean_overlap": 0.36683201803832954,
+            "link": "https://www.youtube.com/watch?v=4Bht9GsKQmw"
+        }
+    ]
+}
