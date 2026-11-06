@@ -1,0 +1,11 @@
+{
+    "utterance_entries": 291,
+    "unique_youtube_videos": 148,
+    "available": 95,
+    "private": 22,
+    "unavailable": 27,
+    "age_restricted": 1,
+    "unknown": 3,
+    "recovery_rate_percent": 64.19,
+    "potential_access_percent": 64.86
+}

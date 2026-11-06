@@ -1,0 +1,109 @@
+{
+    "videos": 291,
+    "total_gaps": 1651,
+    "total_overlaps": 1081,
+    "videos_with_gaps": 239,
+    "videos_with_overlaps": 227,
+    "sample_videos": [
+        {
+            "utterances": 6,
+            "gaps": 0,
+            "overlaps": 5,
+            "max_gap": 0.0,
+            "mean_gap": 0.0,
+            "max_overlap": 0.7255903049257171,
+            "mean_overlap": 0.5292541047693493,
+            "video": "04899849f_1"
+        },
+        {
+            "utterances": 9,
+            "gaps": 8,
+            "overlaps": 0,
+            "max_gap": 2.8358537188040565,
+            "mean_gap": 0.7173041759327916,
+            "max_overlap": 0.0,
+            "mean_overlap": 0.0,
+            "video": "05f6b3a3f_1"
+        },
+        {
+            "utterances": 9,
+            "gaps": 3,
+            "overlaps": 4,
+            "max_gap": 0.20848676639816155,
+            "mean_gap": 0.15289029535865536,
+            "max_overlap": 0.6254602991944793,
+            "mean_overlap": 0.5107925776754891,
+            "video": "0741917c2_1"
+        },
+        {
+            "utterances": 10,
+            "gaps": 0,
+            "overlaps": 8,
+            "max_gap": 0.0,
+            "mean_gap": 0.0,
+            "max_overlap": 0.6665507649000091,
+            "mean_overlap": 0.4415898817649999,
+            "video": "07ab3c980_1"
+        },
+        {
+            "utterances": 5,
+            "gaps": 3,
+            "overlaps": 1,
+            "max_gap": 39.12527647058826,
+            "mean_gap": 18.618388235294123,
+            "max_overlap": 0.5332235294117851,
+            "mean_overlap": 0.5332235294117851,
+            "video": "09b47f459_1"
+        },
+        {
+            "utterances": 4,
+            "gaps": 2,
+            "overlaps": 1,
+            "max_gap": 17.649373810027527,
+            "mean_gap": 13.779189760947773,
+            "max_overlap": 0.600545800719317,
+            "mean_overlap": 0.600545800719317,
+            "video": "0cf41d04d_1"
+        },
+        {
+            "utterances": 5,
+            "gaps": 2,
+            "overlaps": 2,
+            "max_gap": 19.03150144369586,
+            "mean_gap": 9.682401347449463,
+            "max_overlap": 0.49995187680463005,
+            "mean_overlap": 0.2833060635226232,
+            "video": "0e02ee3c5_2"
+        },
+        {
+            "utterances": 5,
+            "gaps": 1,
+            "overlaps": 3,
+            "max_gap": 2.7664003849855305,
+            "mean_gap": 2.7664003849855305,
+            "max_overlap": 0.49995187680463005,
+            "mean_overlap": 0.42218158485722296,
+            "video": "0e02ee3c5_3"
+        },
+        {
+            "utterances": 4,
+            "gaps": 3,
+            "overlaps": 0,
+            "max_gap": 0.4332916265640847,
+            "mean_gap": 0.21109079242864937,
+            "max_overlap": 0.0,
+            "mean_overlap": 0.0,
+            "video": "0e02ee3c5_4"
+        },
+        {
+            "utterances": 4,
+            "gaps": 0,
+            "overlaps": 3,
+            "max_gap": 0.0,
+            "mean_gap": 0.0,
+            "max_overlap": 0.5997709923664125,
+            "mean_overlap": 0.5553435114503872,
+            "video": "0e4ee0fb1_1"
+        }
+    ]
+}
