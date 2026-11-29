@@ -1,0 +1,139 @@
+{
+  "annotation_txt_examples": [
+    "requirements.txt",
+    "DetailedAnnotation/train/04899849f_1/utterance_1.mp4/utterance_1.mp4/0.txt",
+    "DetailedAnnotation/train/04899849f_1/utterance_1.mp4/utterance_1.mp4/1.txt",
+    "DetailedAnnotation/train/04899849f_1/utterance_1.mp4/utterance_1.mp4/2.txt",
+    "DetailedAnnotation/train/04899849f_1/utterance_1.mp4/utterance_1.mp4/3.txt"
+  ],
+  "extensions": {
+    ".csv": 6,
+    ".md": 1,
+    ".py": 2,
+    ".tsv": 1,
+    ".txt": 294577,
+    "[no extension]": 2
+  },
+  "file_count": 294589,
+  "media_example_paths": [],
+  "media_file_count": 0,
+  "notes": [
+    "Table existence does not imply usable labels or permission to use a test partition.",
+    "Transcript schemas are inspected, but transcript contents are not exported.",
+    "No media stream has been decoded or duration-verified.",
+    "DetailedAnnotation folders with .mp4 names may be directories, not media files.",
+    "This inventory does not alter the canonical train/validation split."
+  ],
+  "root": "D:\\Datasets\\OMG",
+  "schema_version": "1.0",
+  "tables": {
+    "omg_TestTranscripts.tsv": {
+      "column_count": 1,
+      "columns": [
+        "link,video,utterance,transcript"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 2236,
+      "sha256": "78742107c2858528f1410f74661322a52b2a6bd44a39989b3eb6c5fe95b1f668",
+      "size_bytes": 320787
+    },
+    "omg_TestVideos_WithLabels.csv": {
+      "column_count": 8,
+      "columns": [
+        "link",
+        "start",
+        "end",
+        "video",
+        "utterance",
+        "arousal",
+        "valence",
+        "EmotionMaxVote"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 2229,
+      "sha256": "f5cf5fb4a2916f285bd1d1032c7ed0bb1814e6746e5ef1ed29716a92734c0392",
+      "size_bytes": 296184
+    },
+    "omg_TestVideos_WithoutLabels.csv": {
+      "column_count": 5,
+      "columns": [
+        "link",
+        "start",
+        "end",
+        "video",
+        "utterance"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 2214,
+      "sha256": "0830dbeaf1b96a3ac175ef0f60258b105c351678fc90b0092b231e204dd538c8",
+      "size_bytes": 212580
+    },
+    "omg_TrainTranscripts.csv": {
+      "column_count": 4,
+      "columns": [
+        "link",
+        "video",
+        "utterance",
+        "transcript"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 2442,
+      "sha256": "17f849a02d227e070cc6415d887b7a2586210953f8ecc374e07e8ed82514e94a",
+      "size_bytes": 346074
+    },
+    "omg_TrainVideos.csv": {
+      "column_count": 8,
+      "columns": [
+        "link",
+        "start",
+        "end",
+        "video",
+        "utterance",
+        "arousal",
+        "valence",
+        "EmotionMaxVote"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 2442,
+      "sha256": "1c4e67ef7e7d875b4d10b9dbd7fe794dcd6e0f4c17386c7ffe1b52e53a3ed98c",
+      "size_bytes": 346594
+    },
+    "omg_ValidationTranscripts.csv": {
+      "column_count": 4,
+      "columns": [
+        "link",
+        "video",
+        "utterance",
+        "transcript"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 621,
+      "sha256": "af9497c3b9cd8884bdfac09a9b698a9b225cc36ef114a49a91a5bb16fba27f6f",
+      "size_bytes": 92575
+    },
+    "omg_ValidationVideos.csv": {
+      "column_count": 8,
+      "columns": [
+        "link",
+        "start",
+        "end",
+        "video",
+        "utterance",
+        "arousal",
+        "valence",
+        "EmotionMaxVote"
+      ],
+      "exists": true,
+      "row_width_mismatches": 0,
+      "rows": 617,
+      "sha256": "27a57836720c2971ed33725dd7a7c8d9d506f437c84267431e2fec15c00a3de9",
+      "size_bytes": 87384
+    }
+  }
+}
