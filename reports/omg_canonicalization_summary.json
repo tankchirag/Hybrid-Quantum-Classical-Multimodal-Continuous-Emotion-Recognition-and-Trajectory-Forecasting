@@ -1,0 +1,48 @@
+{
+  "availability_join_matched_rows": 3047,
+  "available_partition_files": [
+    "omg_TrainVideos.csv",
+    "omg_ValidationVideos.csv"
+  ],
+  "cross_partition_shared_sequence_id_sources": 0,
+  "cross_partition_source_count": 23,
+  "cross_partition_sources": [
+    "0_mOVTA8V9E",
+    "5r98OijJSGE",
+    "8eQDRid7AqU",
+    "AULvQ0ruc04",
+    "Ci35m_3Az_4",
+    "DXqURW39_x0",
+    "ETc4YqqyPyY",
+    "F_9iN6eRPpA",
+    "Gw79oIuAuMU",
+    "HDoSPSU_OZU",
+    "HZF8SXDoFGM",
+    "O1qw9LRuSho",
+    "PNbenf7oyvU",
+    "Qc6FlGIzkbk",
+    "WBTNlgEDKUs",
+    "_rQlbCjboJ4",
+    "f7W-4HEGtHk",
+    "j74Tply25yc",
+    "oIOEUN4yNgw",
+    "oUV3mAPoQvo",
+    "si68MocIFGo",
+    "w-P-1ecO4PI",
+    "wftcpEbivRo"
+  ],
+  "cross_partition_sources_with_interval_overlap": 7,
+  "error_count": 0,
+  "largest_sequence_utterances": 78,
+  "media_verified_count": 0,
+  "note": "No local media decoded. Cross-partition sources require an explicit evaluation policy.",
+  "rows": 3059,
+  "rows_by_partition": {
+    "train": 2442,
+    "validation": 617
+  },
+  "status": "review_required",
+  "unique_sequences": 291,
+  "unique_sources": 148,
+  "warning_count": 2755
+}

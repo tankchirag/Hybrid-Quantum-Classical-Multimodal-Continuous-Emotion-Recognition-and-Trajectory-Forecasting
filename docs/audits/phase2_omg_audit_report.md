@@ -2,8 +2,8 @@
 
 **Project:** Hybrid Quantum-Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting  
 **Phase:** 2A - OMG-Emotion dataset audit and implementation-readiness assessment  
-**Target path:** `docs/audit/phase2_omg_audit_report.md`  
-**Status:** Broad audit closed; closure artifacts and preprocessing acceptance gates remain  
+**Target path:** `docs/audits/phase2_omg_audit_report.md`  
+**Status:** Phase 2A broad audit closed; Phase 2B-1 canonical metadata implemented and locally validated; evaluation policy and media verification pending  
 **Author:** Tank Chirag Girishbhai  
 **Degree programme:** M.Sc. Artificial Intelligence Engineering of Autonomous Systems  
 **Institution:** Technische Hochschule Ingolstadt (THI), Faculty of Computer Science  
@@ -76,7 +76,7 @@ Relevant project paths include:
 ```text
 tools/inspect_omg_dataset.py
 reports/
-docs/audit/
+docs/audits/
 docs/phases/phase2_omg.md
 datasets/preprocessing/
 datasets/manifests/
@@ -130,19 +130,15 @@ gap_before_seconds
 overlap_before_seconds
 ```
 
-Only exact duplicate rows may be removed automatically, and their removal must be counted.
+The current canonicalizer does not silently remove rows: duplicate composite sample identities are treated as validation errors. Any future explicit deduplication policy must preserve an audit count.
 
-### 5.6 A 491-row sequence is a major outlier
+### 5.6 Correction: the 491-row finding was a source-level aggregation
 
-The audit exposed one sequence with 491 metadata rows, far outside the normal sequence-length pattern observed in the available data. This may indicate metadata repetition, a source/sequence grouping problem, or a legitimate unusually long sequence. The audit evidence does not justify choosing among those explanations without a dedicated trace.
+The original 491-row diagnostic was **a source-level aggregation**, not a 491-utterance OMG sequence. The source ID `f7W-4HEGtHk` contains 491 annotation rows across **36 separate OMG sequence IDs**: 398 train rows across 29 sequence IDs and 93 validation rows across seven sequence IDs. The largest actual OMG sequence found in the canonical summary has **78 utterances**.
 
-**Decision:** the outlier must remain excluded from silent normalization. Its source rows, identifiers, ordering, duplicates, timestamps, labels, and media mapping must be exported to:
+**Decision:** sequence identity is `(partition, source_id, sequence_id)`, not source ID alone. The repeatable artifact is `reports/omg_largest_source_summary.json`; `omg_outlier_491.json` is obsolete and must not be treated as an authoritative current output. No source or sequence is automatically excluded merely for having many annotations.
 
-```text
-reports/omg_outlier_491.json
-```
-
-Its interpretation must be frozen before final window generation.
+**Related split finding:** 23 source IDs appear in both official train and validation partitions. None of these share an identical OMG sequence ID across partitions, but seven sources contain overlapping train/validation annotation intervals **under the assumed source-video timestamp coordinate system**. This overlap requires media-level verification before concluding that the same audiovisual content is reused. See `reports/omg_source_partition_crossover.csv`.
 
 ### 5.7 Recovery status is not proof of local usability
 
@@ -243,59 +239,55 @@ overlap_before_seconds
 media_verified
 ```
 
-Additional provenance columns may be included, but the fields above form the minimum implementation contract.
+The list above is the **planned scientific schema**, not an exact export of column order. The implemented metadata generator additionally records `transcript_status`, `source_csv`, and `source_row_number`; its actual CSV header is authoritative for field names. The current CSV has no real transcript strings or verified media paths. Avoid presenting empty placeholders as observed values.
 
 ---
 
 ## 8. Validation gates
 
-### 8.1 Critical failures
+### 8.1 Metadata-critical failures
 
-Canonicalization must terminate with a non-zero exit status for:
+Canonical metadata construction must fail for missing required input files or CSV columns; missing source, sequence, or utterance identity; invalid or non-positive duration; duplicate `sample_id`; invalid VA label bounds; or contradictory joined availability statuses. The current implementation (`datasets/preprocessing/omg/validation.py`) checks source/sequence/utterance identity, timestamp order and bounds, VA ranges, and duplicate sample IDs. Other checks belong to future media verification and should not be described as already implemented.
 
-- missing partition on retained rows;
-- missing source or sequence identity that prevents safe grouping;
-- invalid, non-finite, or negative duration;
-- unexplained duplicate `sample_id` values;
-- train/validation source leakage under the frozen identity policy;
-- conflicting local-media matches for one canonical sequence;
-- records marked locally usable when the media path is absent or unverified;
-- label values outside the declared raw-label domain, unless an explicit documented transformation has already been applied.
+### 8.2 Reportable warnings and evaluation gate
 
-### 8.2 Reportable warnings
+The canonicalizer reports temporal gaps, temporal overlaps, and source IDs shared across train and validation. **Shared-source overlap is a warning by default**, preserving official partition labels. The CLI option `--require-source-independent` exits nonzero if any source appears in both partitions. The canonical metadata is therefore reproducible but its present official split is **not certified source-disjoint**.
 
-The following should be counted and exported but do not automatically justify row deletion:
+Missing transcripts are represented explicitly (`transcript_status=not_in_metadata`); media paths are empty and `media_verified=false`. These are not claims of successful transcript or media inspection. Later audits must inspect decodability, duration compatibility, unavailable media, and causal text availability.
 
-- missing transcript;
-- temporal gap;
-- non-identical temporal overlap;
-- unavailable or unrecovered media;
-- annotation endpoint exceeding verified media duration;
-- unusually long sequence;
-- incomplete optional categorical label;
-- exact duplicate removed according to the frozen rule.
+The `warning_count` is the number of emitted warning records (including per-row gaps/overlaps and source crossover), not the number of unusable samples or a failed execution.
 
----
+## 9. Canonicalization artifacts and closure evidence
 
-## 9. Required closure artifacts
-
-Phase 2A is closed for broad discovery, but the following closure artifacts remain required as Phase 2B-1 acceptance evidence:
+### Current Phase 2B-1 implementation artifacts
 
 ```text
-docs/audit/phase2_omg_audit_report.md
-reports/omg_true_trajectories.csv
-reports/omg_outlier_491.json
+datasets/preprocessing/omg/__init__.py
+datasets/preprocessing/omg/identity.py
+datasets/preprocessing/omg/metadata.py
+datasets/preprocessing/omg/sequences.py
+datasets/preprocessing/omg/validation.py
+datasets/preprocessing/omg/crossover.py
+tools/build_omg_canonical_metadata.py
+tests/test_omg_canonical_metadata.py
 ```
 
-The existing or regenerated general audit output should also remain under `reports/`, for example:
+The CLI entry point is **`python -m tools.build_omg_canonical_metadata`** and accepts `--dataset-root`, `--reports-dir`, and the optional strict `--require-source-independent` flag. This is the implemented entry point, superseding the earlier proposed `datasets/preprocessing/omg_preprocessor.py` for the canonical metadata milestone.
+
+Current generated outputs:
 
 ```text
-reports/omg_statistics.json
+reports/omg_canonical_metadata.csv
+reports/omg_canonicalization_summary.json
+reports/omg_sequence_summary.csv
+reports/omg_validation_issues.csv
+reports/omg_source_partition_crossover.csv
+reports/omg_largest_source_summary.json
 ```
 
-The implementation must not fabricate numeric summaries when those generated artifacts are absent. Counts should be inserted into this report only from the actual machine-generated outputs.
+The earlier `reports/omg_outlier_491.json` is **obsolete**. Historical files may still exist locally, but are not authoritative current outputs. A separate `reports/omg_true_trajectories.csv` has **not been demonstrated as generated**; the existing `reports/omg_true_trajectory_report.json` is an earlier source-level diagnostic. Distinguish these accordingly.
 
----
+`reports/*.csv` is ignored by the current Git configuration. A report existing locally is not evidence that it is committed. Before committing any generated CSV, confirm its allowed provenance and size and explicitly decide whether to force-add it.
 
 ## 10. Decision log
 
@@ -304,7 +296,10 @@ The implementation must not fabricate numeric summaries when those generated art
 | Broad Phase 2A investigation | Closed | The major structural risks are known. |
 | Canonical metadata before feature extraction | Frozen | Identity and sequence boundaries must be reliable before decoding or encoding media. |
 | Preserve official available partitions | Frozen | Prevents leakage and avoids inventing unavailable splits. |
-| Group by partition, source, and sequence | Frozen | One source can contain multiple OMG sequences. |
+| Group by partition, source, and sequence | Frozen | One source can contain multiple OMG sequences; source-level 491-row aggregation is not one OMG sequence. |
+| Official split source-independent | Not established | 23 source IDs cross train/validation, seven with interval-overlap flags; no shared OMG sequence IDs. |
+| Canonicalization deterministic | Verified locally | Two repeated runs produced matching SHA256 hashes for the original five outputs; the updated patch has three passing unit tests. |
+| Legacy `omg_outlier_491.json` | Retired | Replaced by largest-source summary and dedicated crossover CSV. |
 | Utterance basename as primary key | Rejected | Basenames are not globally unique. |
 | Delete all overlaps | Rejected | Non-identical overlaps are dataset evidence and require diagnosis. |
 | Availability equals local usability | Rejected | Local path and decodability require independent verification. |
@@ -316,92 +311,73 @@ The implementation must not fabricate numeric summaries when those generated art
 
 ---
 
-## 11. Phase 2A completion assessment
+## 11. Phase 2A completion and Phase 2B-1 implementation assessment
 
-### Completed
+### Completed and locally verified (29 November 2026)
 
-- inspected the structure of the locally available OMG metadata;
-- established that public release counts cannot substitute for local verified counts;
-- identified source-to-multiple-sequence relationships;
-- identified non-global utterance filenames;
-- identified temporal gaps and overlaps;
-- identified the 491-row outlier;
-- separated recovery status from verified local media usability;
-- preserved available official partition semantics;
-- defined the sequence identity and deterministic ordering policy;
-- established the need to retain original utterance anchors alongside reconstructed trajectories.
+- Phase 2A broad dataset investigation is closed.
+- The locally available CSVs are `D:\Datasets\OMG\omg_TrainVideos.csv` and `D:\Datasets\OMG\omg_ValidationVideos.csv`; these paths are **workstation-specific inputs**, not hard-coded universal paths.
+- Canonicalization retained **3,059 rows**: **2,442 train** and **617 validation**, belonging to **148 source IDs** and **291 `(partition, source_id, sequence_id)` groups**.
+- The CSV preflight found **zero exact duplicate rows, zero duplicate composite identities, zero invalid durations, and zero out-of-range normalized VA labels**.
+- Availability joined to **3,047 rows**, but online availability does not imply downloaded or decoded media. **Verified local media count: 0**.
+- The final canonical summary reports **zero errors** and **2,755 warning records**, so its status is `review_required`.
+- **23 YouTube sources cross train and validation; none share exact OMG sequence IDs; seven sources have at least one cross-partition interval-overlap pair under current timestamp assumptions**.
+- The 491 rows belong to **36 separate OMG sequences**, with a maximum individual sequence length of **78 utterances**.
+- The initial two unit tests passed and two runs of the initial five outputs matched SHA256 hashes. After the crossover update, **three unit tests passed** and the revised canonical summary was generated successfully. A second SHA256 rerun of all six revised outputs has not been supplied and is not claimed here.
+- The new source and test files were **staged** in the latest supplied terminal log. No commit of this code update is evidenced yet; the earlier Phase 2A document commit `f339f0d` was pushed.
 
-### Remaining closure work
+### Remaining before freezing Phase 2B-1
 
-- generate or refresh the concise machine-backed summary counts;
-- export true sequence/trajectory statistics;
-- complete the dedicated 491-row outlier trace;
-- freeze identity normalization in unit tests;
-- verify local media with path and stream checks;
-- record causal text-availability behavior in configuration and tests.
+- Reconcile documentation, remove obsolete report references and obsolete local file if appropriate.
+- Repeat six-output determinism verification on the updated implementation if byte-level reproducibility is required for acceptance.
+- Review the intended source-level evaluation protocol, while preserving official partition provenance.
+- Commit implementation/tests and approved small summaries to `phase2_omg_preprocessing`.
 
-### Phase status
+### Phase boundary
 
-**Phase 2A is considered complete for broad audit and discovery.** The remaining items are bounded acceptance gates for Phase 2B-1, not a return to open-ended dataset investigation.
+**Phase 2A completed. Phase 2B-1 canonical metadata implemented and validated locally, but its documentation/Git checkpoint and source-disjoint evaluation policy are not yet frozen. Phase 2B-2 media verification has not begun.**
 
----
+## 12. Current implementation and next phase
 
-## 12. Approved next phase
+The active working branch is **`phase2_omg_preprocessing`** (actual Git branch name; the older planned `phase_2_omg_preprocessing` is not the branch shown in the terminal).
 
-Proceed on the development branch:
+The implemented CPU-only canonicalization command is:
 
-```text
-phase_2_omg_preprocessing
+```powershell
+python -m tools.build_omg_canonical_metadata `
+    --dataset-root "D:\Datasets\OMG" `
+    --reports-dir reports
 ```
 
-The first implementation milestone is **Phase 2B-1: canonical metadata construction**.
+The implementation does **not** reconstruct PCHIP trajectories, resample to 2 Hz, verify local media, extract pretrained features, generate windows, or train any model. The current metadata checkpoint is not a model-ready dataset.
 
-Initial modules:
+### Acceptance status
 
-```text
-datasets/preprocessing/
-├── omg_preprocessor.py
-└── omg/
-    ├── __init__.py
-    ├── metadata.py
-    ├── sequences.py
-    └── validation.py
+| Gate | Status |
+| --- | --- |
+| Valid 3,059-row canonical metadata, stable identities | Passed in supplied execution |
+| Train/validation partition preserved | Passed |
+| Source-to-sequence grouping and 491 clarification | Passed |
+| Existing three unit tests | Passed |
+| Revised crossover output (23 shared, seven interval-overlap sources) | Passed |
+| No critical metadata validation errors | Passed |
+| SHA256 comparison of original five outputs | Passed |
+| SHA256 comparison of all six revised outputs | Pending |
+| Source-independent evaluation policy | Pending; current official partition is not source-disjoint |
+| Local audiovisual content verification | Pending, next stage |
+| Git commit/push of updated canonicalization code | Not yet evidenced |
 
-tests/
-└── test_omg_canonicalization.py
-```
-
-First authoritative outputs:
-
-```text
-reports/omg_canonical_metadata.csv
-reports/omg_canonicalization_summary.json
-```
-
-### Exit criteria for Phase 2B-1
-
-1. Every retained row has a stable unique `sample_id`.
-2. Every sequence is ordered deterministically.
-3. Official available partitions are retained.
-4. Exact duplicates are handled by a documented rule.
-5. Gaps and non-identical overlaps remain visible as diagnostics.
-6. Missing and unusable media are explicit.
-7. The 491-row outlier has a traceable decision.
-8. Repeated execution produces equivalent canonical outputs.
-9. Unit tests freeze the identity and grouping policies.
-10. No neural feature extraction or trajectory windowing begins until these gates pass.
-
----
+**Next execution milestone: Phase 2B-2, local-media inventory and verification**, after documentation and Git checkpoint closure. Do not confuse a source's availability flag with an existing verified video file.
 
 ## 13. Subsequent execution order
 
-After Phase 2B-1:
+After closing the Phase 2B-1 documentation and Git checkpoint:
 
 1. **Phase 2B-2 - Local-media verification**  
    Verify path existence, decodability, expected audio/video streams, media duration, and annotation endpoint compatibility.
 
 2. **Phase 2B-3 - Sequence and target construction**  
-   Preserve original utterance anchors and implement configurable `utterance_step` and `pchip_2hz` target modes.
+   Preserve original utterance anchors and implement the **already selected PCHIP reconstruction at 2 Hz** (500 ms spacing) through utterance midpoint anchors, with a step-target diagnostic/control where feasible. Document sequence boundaries and fallback behavior; interpolated values remain derived labels.
 
 3. **Phase 2B-4 - Offline multimodal encoding**  
    Extract video, audio, and text embeddings only for canonical, media-verified records; cache provenance with every output.
@@ -455,6 +431,6 @@ This distinction is essential for a defensible comparison across visceral physio
 
 ## 16. Final conclusion
 
-The audit supports proceeding to Phase 2B, but not by implementing a monolithic media-to-feature pipeline. The evidence requires a canonicalization-first approach. Stable identity, deterministic sequence boundaries, official partition preservation, explicit media verification, provenance-preserving target reconstruction, and causal text availability are prerequisites for scientifically valid OMG recognition and forecasting experiments.
+Phase 2A is complete and the Phase 2B-1 canonicalizer now operates on the local train/validation metadata. Its reports establish 3,059 rows, 291 OMG sequences, 148 source IDs, zero critical validation errors and reproducible original outputs. The prior 491-utterance-sequence interpretation has been corrected to source-level aggregation. The current official partition shares 23 source videos across train/validation, seven with timestamp-overlap flags; these require explicit interpretation and an evaluation policy rather than silent repartitioning.
 
-The next implementation is therefore `datasets/preprocessing/omg_preprocessor.py` as a CPU-only orchestration entry point for canonical metadata and validation. Neural feature extraction, PCHIP window generation, manifests, the disk loader, and model training follow only after the Phase 2B-1 exit criteria pass.
+The canonicalization code and crossover report have been exercised successfully, but local audiovisual streams have **not** been verified, and the updated source changes have not yet been shown committed. Finish the documentation and code checkpoint, then verify media and timestamp semantics. Thereafter implement the already selected PCHIP reconstruction on a 2 Hz timeline, extract and align audio/video/text embeddings, create model-ready windows and manifests, and evaluate the frozen shared B1/B2/B3/QSAL fusion frameworks under a common protocol.

@@ -1,0 +1,192 @@
+{
+  "largest_source_group": [
+    {
+      "interpretation": "Source-level aggregation; not one OMG sequence",
+      "sequence_counts": [
+        {
+          "partition": "train",
+          "rows": 5,
+          "sequence_id": "664ea0ccc_1"
+        },
+        {
+          "partition": "train",
+          "rows": 22,
+          "sequence_id": "664ea0ccc_10"
+        },
+        {
+          "partition": "train",
+          "rows": 33,
+          "sequence_id": "664ea0ccc_11"
+        },
+        {
+          "partition": "train",
+          "rows": 29,
+          "sequence_id": "664ea0ccc_13"
+        },
+        {
+          "partition": "train",
+          "rows": 9,
+          "sequence_id": "664ea0ccc_15"
+        },
+        {
+          "partition": "train",
+          "rows": 15,
+          "sequence_id": "664ea0ccc_16"
+        },
+        {
+          "partition": "train",
+          "rows": 11,
+          "sequence_id": "664ea0ccc_17"
+        },
+        {
+          "partition": "train",
+          "rows": 18,
+          "sequence_id": "664ea0ccc_19"
+        },
+        {
+          "partition": "train",
+          "rows": 4,
+          "sequence_id": "664ea0ccc_20"
+        },
+        {
+          "partition": "train",
+          "rows": 18,
+          "sequence_id": "664ea0ccc_21"
+        },
+        {
+          "partition": "train",
+          "rows": 16,
+          "sequence_id": "664ea0ccc_22"
+        },
+        {
+          "partition": "train",
+          "rows": 20,
+          "sequence_id": "664ea0ccc_24"
+        },
+        {
+          "partition": "train",
+          "rows": 24,
+          "sequence_id": "664ea0ccc_26"
+        },
+        {
+          "partition": "train",
+          "rows": 3,
+          "sequence_id": "664ea0ccc_27"
+        },
+        {
+          "partition": "train",
+          "rows": 16,
+          "sequence_id": "664ea0ccc_29"
+        },
+        {
+          "partition": "train",
+          "rows": 14,
+          "sequence_id": "664ea0ccc_3"
+        },
+        {
+          "partition": "train",
+          "rows": 21,
+          "sequence_id": "664ea0ccc_30"
+        },
+        {
+          "partition": "train",
+          "rows": 5,
+          "sequence_id": "664ea0ccc_33"
+        },
+        {
+          "partition": "train",
+          "rows": 15,
+          "sequence_id": "664ea0ccc_35"
+        },
+        {
+          "partition": "train",
+          "rows": 8,
+          "sequence_id": "664ea0ccc_36"
+        },
+        {
+          "partition": "train",
+          "rows": 7,
+          "sequence_id": "664ea0ccc_37"
+        },
+        {
+          "partition": "train",
+          "rows": 10,
+          "sequence_id": "664ea0ccc_38"
+        },
+        {
+          "partition": "train",
+          "rows": 15,
+          "sequence_id": "664ea0ccc_40"
+        },
+        {
+          "partition": "train",
+          "rows": 6,
+          "sequence_id": "664ea0ccc_41"
+        },
+        {
+          "partition": "train",
+          "rows": 17,
+          "sequence_id": "664ea0ccc_42"
+        },
+        {
+          "partition": "train",
+          "rows": 13,
+          "sequence_id": "664ea0ccc_43"
+        },
+        {
+          "partition": "train",
+          "rows": 12,
+          "sequence_id": "664ea0ccc_5"
+        },
+        {
+          "partition": "train",
+          "rows": 5,
+          "sequence_id": "664ea0ccc_6"
+        },
+        {
+          "partition": "train",
+          "rows": 7,
+          "sequence_id": "664ea0ccc_8"
+        },
+        {
+          "partition": "validation",
+          "rows": 8,
+          "sequence_id": "664ea0ccc_14"
+        },
+        {
+          "partition": "validation",
+          "rows": 11,
+          "sequence_id": "664ea0ccc_18"
+        },
+        {
+          "partition": "validation",
+          "rows": 14,
+          "sequence_id": "664ea0ccc_23"
+        },
+        {
+          "partition": "validation",
+          "rows": 25,
+          "sequence_id": "664ea0ccc_25"
+        },
+        {
+          "partition": "validation",
+          "rows": 23,
+          "sequence_id": "664ea0ccc_31"
+        },
+        {
+          "partition": "validation",
+          "rows": 5,
+          "sequence_id": "664ea0ccc_32"
+        },
+        {
+          "partition": "validation",
+          "rows": 7,
+          "sequence_id": "664ea0ccc_34"
+        }
+      ],
+      "source_id": "f7W-4HEGtHk",
+      "source_rows": 491
+    }
+  ],
+  "note": "Source-level count is not a single OMG sequence length."
+}
