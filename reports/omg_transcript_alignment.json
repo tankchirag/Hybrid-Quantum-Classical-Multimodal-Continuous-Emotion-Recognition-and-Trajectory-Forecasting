@@ -1,0 +1,71 @@
+{
+  "note": "Test inventories are diagnostic only; no test data are approved here for training or model selection.",
+  "partitions": [
+    {
+      "annotation_duplicate_keys": 0,
+      "annotation_keys_without_transcript": 0,
+      "annotation_rows": 2442,
+      "annotation_sequence_ids": 231,
+      "annotation_sources": 125,
+      "detected_transcript_delimiter": "comma",
+      "empty_transcript_rows": 56,
+      "matched_unique_keys": 2442,
+      "missing_source_ids": 0,
+      "partition": "train",
+      "status": "identity_join_ready",
+      "transcript_duplicate_keys": 0,
+      "transcript_keys_without_annotation": 0,
+      "transcript_rows": 2442
+    },
+    {
+      "annotation_duplicate_keys": 0,
+      "annotation_keys_without_transcript": 0,
+      "annotation_rows": 617,
+      "annotation_sequence_ids": 60,
+      "annotation_sources": 46,
+      "detected_transcript_delimiter": "comma",
+      "empty_transcript_rows": 8,
+      "matched_unique_keys": 617,
+      "missing_source_ids": 0,
+      "partition": "validation",
+      "status": "review_required",
+      "transcript_duplicate_keys": 0,
+      "transcript_keys_without_annotation": 4,
+      "transcript_rows": 621
+    },
+    {
+      "annotation_duplicate_keys": 0,
+      "annotation_keys_without_transcript": 0,
+      "annotation_rows": 2229,
+      "annotation_sequence_ids": 204,
+      "annotation_sources": 141,
+      "detected_transcript_delimiter": "comma",
+      "empty_transcript_rows": 90,
+      "matched_unique_keys": 2229,
+      "missing_source_ids": 0,
+      "partition": "test_labeled",
+      "status": "review_required",
+      "transcript_duplicate_keys": 0,
+      "transcript_keys_without_annotation": 7,
+      "transcript_rows": 2236
+    },
+    {
+      "annotation_duplicate_keys": 0,
+      "annotation_keys_without_transcript": 0,
+      "annotation_rows": 2214,
+      "annotation_sequence_ids": 203,
+      "annotation_sources": 140,
+      "detected_transcript_delimiter": "comma",
+      "empty_transcript_rows": 90,
+      "matched_unique_keys": 2214,
+      "missing_source_ids": 0,
+      "partition": "test_unlabeled",
+      "status": "review_required",
+      "transcript_duplicate_keys": 0,
+      "transcript_keys_without_annotation": 22,
+      "transcript_rows": 2236
+    }
+  ],
+  "purpose": "Read-only transcript identity alignment",
+  "schema_version": "1.0"
+}

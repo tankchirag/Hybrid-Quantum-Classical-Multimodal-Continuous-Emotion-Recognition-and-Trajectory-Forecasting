@@ -1,0 +1,33 @@
+{
+  "canonical_input": "omg_canonical_metadata.csv",
+  "canonical_rows": 3059,
+  "note": "Extra transcript keys were not introduced as new annotation samples; test partition not consumed.",
+  "output_rows": 3059,
+  "output_sha256": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+  "rows_by_partition": {
+    "train": {
+      "empty": 56,
+      "extra_transcript_keys": 0,
+      "present": 2386,
+      "rows": 2442,
+      "source_transcript_rows": 2442
+    },
+    "validation": {
+      "empty": 8,
+      "extra_transcript_keys": 4,
+      "present": 609,
+      "rows": 617,
+      "source_transcript_rows": 621
+    }
+  },
+  "schema_version": "1.0",
+  "status": "joined",
+  "total_extra_transcript_keys": 4,
+  "transcript_join_identity": [
+    "partition",
+    "source_id",
+    "sequence_id",
+    "utterance_id"
+  ],
+  "unmatched_canonical_rows": 0
+}
