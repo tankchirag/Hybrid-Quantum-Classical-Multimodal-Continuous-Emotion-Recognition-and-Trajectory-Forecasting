@@ -52,6 +52,7 @@ class UnifiedPQC(nn.Module):
         num_qubits: int = 4,
         depth: int = 3,
         device_name: str = "lightning.qubit",
+        diff_method: str | None = None,
     ) -> None:
 
         super().__init__()
@@ -84,10 +85,18 @@ class UnifiedPQC(nn.Module):
             wires=num_qubits,
         )
 
+        qnode_kwargs = {
+            "interface": "torch",
+        }
+
+        # None preserves the original QNode construction.
+        if diff_method is not None:
+            qnode_kwargs["diff_method"] = diff_method
+
         self.qnode = qml.QNode(
             self._circuit,
             self.dev,
-            interface="torch",
+            **qnode_kwargs,
         )
 
     def _circuit(
@@ -104,7 +113,7 @@ class UnifiedPQC(nn.Module):
 
         for i in range(self.num_qubits):
             qml.RY(
-                angles[i],
+                angles[..., i],
                 wires=i,
             )
 
@@ -114,7 +123,7 @@ class UnifiedPQC(nn.Module):
 
             for i in range(self.num_qubits):
                 qml.RY(
-                    angles[i],
+                    angles[..., i],
                     wires=i,
                 )
 
@@ -190,27 +199,24 @@ class UnifiedPQC(nn.Module):
             self.num_qubits,
         )
 
-        outputs = []
+        # PennyLane CPU simulators must receive a consistent CPU tensor set.
+        # torch.Tensor.to() is differentiable: do not detach or clone into a
+        # fresh leaf tensor, otherwise gradients to theta/phi and upstream
+        # angle encoders would be lost.
+        simulator_device = torch.device("cpu")
+        simulator_angles = flat.to(simulator_device)
+        simulator_theta = self.theta.to(simulator_device)
+        simulator_phi = self.phi.to(simulator_device)
 
-        for sample in flat:
-
-            expvals = self.qnode(
-                sample,
-                self.theta,
-                self.phi,
-            )
-
-            outputs.append(
-                torch.stack(expvals)
-            )
-
-        outputs = torch.stack(
-            outputs,
-            dim=0,
+        expvals = self.qnode(
+            simulator_angles,
+            simulator_theta,
+            simulator_phi,
         )
 
-        return outputs.reshape(
-            B,
-            T,
-            self.num_qubits,
-        )
+        # QNodes with multiple measurements return a tuple/list of tensors.
+        # Keep this operation differentiable and restore the caller's device.
+        outputs = torch.stack(expvals, dim=-1)
+        outputs = outputs.to(device=angles.device, dtype=angles.dtype)
+
+        return outputs.reshape(B, T, self.num_qubits)
