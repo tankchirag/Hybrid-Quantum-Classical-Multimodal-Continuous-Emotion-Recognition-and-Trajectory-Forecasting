@@ -7,6 +7,13 @@
 **Status:** Temporal slicing and one adapter sample **verified**; CASE-V1 preprocessing and retrospective whole-subject normalization **frozen for the primary benchmark**. Anti-alias limitations remain acknowledged, not resolved.  
 **Test subjects 26–30:** Remain sealed for model selection and diagnostic tuning.
 
+> **Source-state note (2026-11-30):** The adapter status described below was
+> observed in the earlier audit snapshot. The current adapter and unified
+> runner are tracked and clean at HEAD
+> `a105fc62e6a6ab62dbcc39309225cca0b817ceb3`. This does not establish which
+> adapter revision produced historical checkpoints. No new temporal-alignment
+> investigation was performed for this documentation update.
+
 ## 1. Active research context
 
 - **Phase 1:** CASE physiological emotion recognition (current valence/arousal) and 10-second, 20-step trajectory forecasting.
@@ -44,7 +51,10 @@ Assertions that recognition matched the last observed label passed.
 
 ### Before final benchmark freeze
 
-1. Commit the agreed adapter revision and capture Git commit SHA and config snapshot for every subsequent run.
+1. Use the tracked adapter at current HEAD
+   `a105fc62e6a6ab62dbcc39309225cca0b817ceb3` for future runs and capture the
+   exact source/config provenance in each run record. Do not assume historical
+   checkpoints used this revision.
 2. Add/keep a deterministic regression test covering temporal boundary, target shapes, and complete batch tensors for all four models.
 3. Record the code revision/provenance of old B1/B2 checkpoints; label uncertain earlier experiments as preliminary.
 
@@ -143,8 +153,8 @@ Do not relabel the B2 generalization or future-change forecasting problem as “
 These blockers are independent of the frozen CASE-V1 preprocessing decision:
 
 1. **Adapter and runner provenance**
-   - The working-tree recognition adapter uses `label_history[-1]`, while historical committed/old B1/B2 evaluations may not.
-   - The agreed adapter revision must be committed or otherwise frozen, with Git/config/NPZ hashes recorded for every run.
+   - The tracked adapter uses `label_history[-1]`, while historical B1/B2 evaluations may have used another revision.
+   - Future runs must record Git/config/NPZ hashes and the adapter/runner revision.
    - Historical checkpoints must be labeled by their source adapter revision; they must not be silently pooled with the unified runner.
 
 2. **Authoritative no-history protocol**

@@ -1,26 +1,92 @@
 # Phase 1: CASE Detailed Pipeline Specification
 
-> Implementation Status Note
+> ## Implementation status and scope (verified 2026-11-30)
 >
-> This document describes the original Phase 1 CASE design and
-> intended implementation plan.
+> This file preserves the original Phase 1 design proposal. Its Stage 1A–1I
+> descriptions are not a record of what was implemented. In particular, the
+> proposed `(T, 500)` waveform frames, `T/K/H = 10`, moving-average label
+> decimation, 1D-CNN frame encoder, fixed 1–20/21–25/26–30 split, and history-
+> conditioned primary model do **not** describe the current CASE-V1 four-method
+> benchmark.
 >
-> During actual development several engineering adaptations were
-> required to align the CASE dataset with the framework's universal
-> training pipeline, history subsystem, forecasting subsystem,
-> configuration system, and quantum model implementations.
+> The current source-level implementation and its research boundaries are
+> summarized below and in the linked audit records. The completion report
+> retains earlier integration/test claims as historical claims; it is not
+> evidence that the frozen four-method benchmark is complete.
 >
-> Therefore this document should be interpreted as the original
-> architectural specification rather than the final implementation
-> record.
->
-> The authoritative record of what was actually implemented,
-> validated, benchmarked and deployed is:
->
-> docs/phase1_case_completion_report.md
->
-> Any discrepancies between this specification and implementation
-> should be resolved in favor of the completion report.
+> - [CASE temporal/preprocessing audit](../audits/CASE_Phase1_Temporal_and_Preprocessing_Audit_2026-11-28.md)
+> - [CASE physiology investigation](../audits/CASE_Physiological_Preprocessing_Investigation_2026-11-28.md)
+> - [Four-method readiness and provenance record](../audits/CASE_V1_Four_Method_Benchmark_Readiness_2026-11-28.md)
+> - [CASE dataset specification](../datasets/case_dataset_spec.md)
+
+## Current CASE-V1 implementation (source-verified 2026-11-30)
+
+| Stage | Implemented behavior |
+|---|---|
+| Raw input and calibration | `CaseAuthorPipeline` reads the DAQ and joystick text files, converts time/physiology units and annotation values, attaches video IDs, and removes rows with video ID 0. |
+| Regridding | `CaseInterpolator` linearly interpolates physiology onto a 1-ms grid and annotations onto a 50-ms grid. `CaseHarmonizer` then directly linearly interpolates physiology and valence/arousal onto a 500-ms (2-Hz) grid. The configured label boxcar is not used as a physiological anti-alias filter. |
+| Normalization and labels | `SubjectNormalizer` computes per-channel z-score statistics over the full subject dataframe before window creation/video export. `LabelScaler` maps the converted `[0.5, 9.5]` labels to `[-1, 1]`. |
+| Stored windows | A window contains `X: (120, 8)`, `label_history: (120, 2)`, and `y: (20, 2)`. At 2 Hz these represent a 60-second observed context and 10-second future trajectory. NPZ archives store those arrays plus names/IDs and processing metadata. |
+| Training adapter | Each CASE channel is split into its own `(T, 1)` modality stream. Recognition targets are the final observed valence/arousal; forecast targets are the 20 labels immediately following the observed window. |
+| Modality representation | Registered modality encoders use the temporal-convolution stack on 120-step, low-rate channel streams and produce 128-D embeddings per modality and time step. These convolutions operate across the 2-Hz sequence; they are not CNNs over 500 raw samples per 500-ms frame. The inputs do not preserve validated ECG/BVP/EMG waveform morphology. |
+| Fusion and temporal model | B1 uses classical attention fusion; B2 uses projected concatenation; B3 uses PQC fusion; QSAL uses PQC-based Q/K/V with Gaussian attention. Each feeds the common Transformer encoder-decoder and recognition/forecast heads. |
+| Primary comparison policy | `training/train_case_four_method_cv.py` disables both history modules for all four methods, validates the final-observed recognition target and 20-step forecast, and uses the development folds over participants 1–25. Participants 26–30 remain sealed. The ordinary method YAMLs still enable ground-truth history by default; they are not equivalent to this no-history protocol unless overridden. |
+
+CASE-V1 is a retrospective, full-subject-normalized representation. Direct
+2-Hz interpolation has no explicit physiological anti-alias filter; possible
+aliasing and loss of rapid signal content are acknowledged limitations whose
+effect on performance is unquantified. These are frozen methodology
+disclosures, not resolved preprocessing issues. No CASE-V2 regeneration is
+required or authorized for the primary comparison.
+
+The four-method runner and CASE adapter are tracked and clean at the source
+checkout inspected for this update: branch `research/b2-generalisation`,
+HEAD `a105fc62e6a6ab62dbcc39309225cca0b817ceb3`. This current source state
+does not establish the provenance of older checkpoints.
+
+### Source pointers
+
+- Processing order and subject/video normalization boundary:
+  [case_processor.py](../../datasets/processors/case_processor.py#L93),
+  [case_processor.py](../../datasets/processors/case_processor.py#L147),
+  [case_processor.py](../../datasets/processors/case_processor.py#L232).
+- Unit conversion and video-zero filtering:
+  [case_author_pipeline.py](../../datasets/preprocessing/case_author_pipeline.py#L84),
+  [case_author_pipeline.py](../../datasets/preprocessing/case_author_pipeline.py#L144),
+  [case_author_pipeline.py](../../datasets/preprocessing/case_author_pipeline.py#L198).
+- 1-ms / 50-ms grids and linear interpolation:
+  [case_interpolator.py](../../datasets/preprocessing/case_interpolator.py#L47),
+  [case_interpolator.py](../../datasets/preprocessing/case_interpolator.py#L63),
+  [case_interpolator.py](../../datasets/preprocessing/case_interpolator.py#L84).
+- Direct 2-Hz interpolation, full-subject z-score, label scaling and temporal
+  boundaries:
+  [case_harmonizer.py](../../datasets/preprocessing/case_harmonizer.py#L124),
+  [subject_normalizer.py](../../datasets/preprocessing/subject_normalizer.py#L68),
+  [label_scaler.py](../../datasets/preprocessing/label_scaler.py#L79),
+  [temporal_contract.py](../../datasets/preprocessing/temporal_contract.py#L170).
+- NPZ arrays and training targets:
+  [npz_exporter.py](../../datasets/export/npz_exporter.py#L44),
+  [case_training_adapter.py](../../datasets/adapters/case_training_adapter.py#L75),
+  [case_training_adapter.py](../../datasets/adapters/case_training_adapter.py#L93).
+- Low-rate modality encoding and the four fusion implementations:
+  [temporal_conv_encoder.py](../../models/encoders/temporal_conv_encoder.py#L69),
+  [classical_fusion.py](../../models/fusion/classical_fusion.py#L173),
+  [unified_concat_fusion.py](../../models/fusion/unified_concat_fusion.py#L23),
+  [pqc_fusion.py](../../models/fusion/pqc_fusion.py#L116),
+  [qsal_fusion.py](../../models/fusion/qsal_fusion.py#L152).
+- No-history protocol enforcement and run defaults:
+  [train_case_four_method_cv.py](../../training/train_case_four_method_cv.py#L27),
+  [train_case_four_method_cv.py](../../training/train_case_four_method_cv.py#L91),
+  [train_case_four_method_cv.py](../../training/train_case_four_method_cv.py#L243).
+
+## Status of the original blueprint below
+
+The detailed stages that follow are retained as design history. Treat their
+specific proposed shapes, split, downsampling method, history policy, losses,
+and training matrix as proposals unless the implementation summary above or
+an audit explicitly confirms them. In particular, the original `T=10`,
+`K=10`, `H=10` plan is superseded for CASE by 120 observed steps and 20 future
+steps.
 
 ## Phase 1 — Visceral Domain Pipeline (CASE)
 
@@ -271,6 +337,10 @@ Running this pipeline produces the following empirical benchmark table for your 
 
 # Phase 1 Implementation Deviations and Engineering Notes
 
+The source-aligned implementation table near the beginning of this document
+supersedes any incompatible claim in this retained design history. The
+original Stage 1A–1I pipeline was not implemented exactly as written.
+
 The final implementation remained faithful to the
 scientific objectives of Phase 1 while introducing
 several engineering adaptations based on actual
@@ -341,7 +411,7 @@ HistoryEncoder
     ->
 HistoryInjection
 
-validated for:
+reported in historical integration tests for:
 
 - B1
 - B2
@@ -383,7 +453,7 @@ Working implementations:
 - Baseline B3
 - QSAL
 
-validated through:
+reported in historical integration tests through:
 
 Forward Pass
 Loss
@@ -420,7 +490,11 @@ See:
 
 docs/phase1_case_completion_report.md
 
-### Git Branch & Workspace Discipline
+### Historical Git Branch & Workspace Plan
+
+The following commands describe an earlier plan and are not current
+repository instructions. Do not execute them as part of the current
+documentation update.
 Following your project convention, keep the integration branch clean[cite: 30]:
 1. Current working branch: synthetic-multimodal-framework (contains the verified baseline and synthetic TSST code)[cite: 30].
 2. Create and switch to the Phase 1 branch[cite: 30].

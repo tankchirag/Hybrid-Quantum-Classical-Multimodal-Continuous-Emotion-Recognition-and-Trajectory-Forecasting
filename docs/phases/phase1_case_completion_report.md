@@ -1,29 +1,51 @@
 # Phase 1 Completion Report: CASE Integration and Benchmark Pipeline
 
+> ## Source synchronization and status boundary (2026-11-30)
+>
+> This report contains a mixture of the original implementation plan and
+> historical integration/test claims. It should not be read as proof that the
+> current CASE-V1 four-method scientific benchmark is complete. The current
+> source trace is summarized in [phase1_case.md](phase1_case.md) and
+> [case_dataset_spec.md](../datasets/case_dataset_spec.md); detailed decisions
+> and limitations are in the dated CASE audits.
+>
+> Source-verified CASE-V1 facts: model input is 8 channels sampled at 2 Hz,
+> stored in windows of `(120, 8)`; targets are 20 future VA steps. The model
+> receives each channel as a low-rate scalar sequence, not `(T, 500)` waveform
+> frames. Physiology is directly interpolated without an explicit anti-alias
+> filter and normalized with full-subject statistics. For the frozen primary
+> B1/B2/B3/QSAL comparison, the unified runner disables ground-truth VA
+> history; standard method YAMLs still enable history unless explicitly
+> overridden. Development folds use participants 1–25; participants 26–30
+> remain sealed.
+>
+> The current unified runner and CASE adapter are tracked and clean at HEAD
+> `a105fc62e6a6ab62dbcc39309225cca0b817ceb3`. Historical smoke/training/runtime
+> claims below are not source-provenance evidence for old checkpoints and do
+> not establish a matched four-method CV result. Do not copy raw CASE files to
+> HPC, regenerate CASE-V1, or infer online validity from this report.
+
 ## Executive Summary
 
 Phase 1 focused on integrating the **Continuous Affect Simulation Environment (CASE)** dataset into the Hybrid Quantum-Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting framework and validating all proposed architectures under a unified experimental pipeline.
 
 Unlike the original implementation plan, the actual integration process required substantial adaptation due to discoveries made during repository inspection, dataset auditing, preprocessing validation, configuration standardization, model compatibility testing, and history-conditioning integration.
 
-The final outcome is:
+The historical integration report recorded the following. Interpret status
+as integration evidence reported at the time, not as current four-method
+benchmark completion:
 
-| Component | Status |
+| Component | Historical report status / current interpretation |
 |------------|----------|
-| CASE Dataset Audit | ✅ Complete |
-| CASE Dataset Loader | ✅ Complete |
-| CASE Manifest Pipeline | ✅ Complete |
-| CASE History Conditioning | ✅ Complete |
-| Baseline B1 | ✅ Complete |
-| Baseline B2 | ✅ Complete |
-| Baseline B3 | ✅ Complete |
-| QSAL | ✅ Complete |
-| Unified Training Pipeline | ✅ Complete |
-| Forward Validation | ✅ Complete |
-| Loss Validation | ✅ Complete |
-| Backward Validation | ✅ Complete |
-| End-to-End Training Validation | ✅ Complete |
-| Speed Benchmarking | ✅ Complete |
+| CASE Dataset Audit | Reported complete; see dated audit evidence and source caveats |
+| CASE Dataset Loader | Implemented; current adapter contract described below and in the dataset spec |
+| CASE Manifest Pipeline | Historical artifacts reported; current primary protocol is grouped five-fold development CV |
+| CASE History Conditioning | Components exist; enabled history is not part of the frozen primary four-method protocol |
+| Baseline B1 / B2 / B3 / QSAL | Model wrappers and fusion implementations exist; integration claims do not establish a matched result |
+| Unified Training Pipeline | Runner is tracked at the inspected HEAD; old artifact provenance and complete experiment ledger remain unresolved |
+| Forward / loss / backward validation | Historical tests reported; current smoke artifacts are separate from full training evidence |
+| End-to-end training validation | Historical per-model runs reported; not equivalent to full matched grouped CV |
+| Speed benchmarking | Historical measurements below lack enough provenance for current performance claims |
 
 ---
 
@@ -84,11 +106,14 @@ Annotation Device:
 
 - Continuous joystick
 
-Raw Label Range:
+Raw source joystick range (prior inventory):
 
 ```text
-[0.5, 9.5]
+approximately [-26225, 26225]
 ```
+
+`CaseAuthorPipeline` converts the source values to `[0.5, 9.5]`; the
+subsequent label scaler maps them to `[-1, 1]`.
 
 Annotation Rate:
 
@@ -191,50 +216,22 @@ before normalization.
 
 ## Stage 1
 
-Dataset Cleaning
-
-Removed:
-
-```text
-Video IDs:
-10
-11
-12
-```
-
-Retained:
-
-```text
-1–8
-```
-
-(emotional stimulus segments)
+`CaseAuthorPipeline` attaches the metadata-derived video ID and removes rows
+with video ID `0`. The dataset configuration declares videos 1–8 included and
+10–12 excluded, but that declaration is not by itself proof that every
+preprocessing/export entry point enforces the same video policy. The export
+path processes a requested video after subject-level normalization.
 
 ---
 
 ## Stage 2
 
-Session-Based Normalization
-
-Applied channel-wise z-score normalization.
-
-For every subject:
-
-```text
-mean(channel)
-std(channel)
-```
-
-computed over emotional trials only.
-
-Output:
-
-```text
-zero mean
-unit variance
-```
-
-physiological signals.
+`SubjectNormalizer` applies channel-wise z-score normalization over the full
+harmonized subject dataframe supplied to it. In the current processor this
+happens before video filtering/window generation. This is retrospective
+normalization; it is not a past-only online transform. Do not claim that the
+normalization is computed only on a particular video unless a separate
+implementation path proves that.
 
 ---
 
@@ -260,38 +257,27 @@ using linear scaling.
 
 ## Stage 4
 
-Temporal Alignment
-
-Annotation stream:
-
-```text
-20 Hz
-```
-
-↓
-
-```text
-2 Hz
-```
-
-using moving-average decimation.
-
-This matched emotional annotations with the framework's temporal contract.
+Temporal alignment uses interpolation, not the boxcar decimator described in
+the original design. The code first linearly interpolates physiology onto a
+1-ms grid and annotations onto a 50-ms grid, then directly linearly
+interpolates both streams onto a 500-ms (2-Hz) grid. No explicit physiological
+anti-alias filter is applied. The boxcar anti-alias setting in configuration
+is under label resampling and must not be reported as filtering physiology.
 
 ---
 
 # 6. Synchronization Strategy
 
-Final synchronized temporal specification:
+Source rates and model-input rate are distinct:
 
-| Component | Frequency |
-|------------|------------|
-| Physiology | 1000 Hz |
-| Labels Raw | 20 Hz |
-| Labels Processed | 2 Hz |
-| Observation Rate | 2 Hz |
+| Stage | Frequency |
+|---|---:|
+| Raw physiology | 1000 Hz |
+| Raw joystick annotation | approximately 20 Hz |
+| CASE-V1 harmonized inputs and labels | 2 Hz (500 ms per step) |
 
-This became the universal CASE reference timeline.
+This is the CASE-V1 timeline, not evidence that the high-frequency physiology
+waveforms survive in model inputs.
 
 ---
 
@@ -299,19 +285,20 @@ This became the universal CASE reference timeline.
 
 Final implementation:
 
-## Observation Window
+## Observed context
 
 ```text
 T = 120
 ```
 
-Corresponding to:
+Corresponding to 60 seconds of observed context:
 
 ```text
 60 seconds
 ```
 
-of history context.
+of input context. This is 120 low-rate values per physiological channel, not
+500 samples per time step.
 
 ---
 
@@ -331,49 +318,45 @@ future trajectory prediction.
 
 ---
 
-## History Window
+## Stored label history
 
-History subsystem:
+The NPZ and adapter retain:
 
 ```text
 K = 120
 ```
 
-continuous emotion samples.
+observed VA labels. Their presence does not mean they are model inputs in the
+frozen primary benchmark; the four-method runner disables the history
+encoder/injection modules.
 
 ---
 
 # 8. Subject Isolation Strategy
 
-To eliminate information leakage:
+The frozen primary development protocol uses five-fold grouped
+cross-validation over participants 1–25. Each fold holds out one disjoint
+group of five participants for validation and trains on the other 20.
+Participants 26–30 are sealed for final testing and are not accessed by the
+development runner.
 
-## Train
-
-```text
-Subjects 1–20
-```
-
-## Validation
-
-```text
-Subjects 21–25
-```
-
-## Test
-
-```text
-Subjects 26–30
-```
-
-No subject appears in multiple partitions.
-
-This guarantees subject-independent evaluation.
+The static 1–20 training / 21–25 validation / 26–30 test partition described
+in the historical plan is not the primary four-method protocol. Do not use
+that partition to describe current grouped-CV results.
 
 ---
 
 # 9. Manifest Generation
 
-Generated:
+The current grouped-CV runner consumes a fold manifest and per-fold train and
+validation manifests. Its default fold manifest is
+`runs/case_b2_cv_folds/20261126/fold_manifest.json`; the fold verifier
+provides the training and validation participant IDs. The unified runner
+does not access the sealed test participants.
+
+These static train/validation/test manifest names are retained from the
+historical integration report and are not the current runner's per-fold
+manifest contract:
 
 ```text
 case_train_manifest.csv
@@ -389,21 +372,35 @@ Purpose:
 
 ---
 
-# 10. Universal CASE Dataset Contract
+# 10. CASE Training Adapter Contract
 
-Final loader output standardized to:
+The CASE adapter maps each NPZ window to the shared training batch contract:
 
 ```python
 {
     "modalities": {...},
     "continuous_labels": {...},
+    "discrete_labels": {},
     "recognition_targets": {...},
     "forecast_targets": {...},
     "metadata": {...}
 }
 ```
 
-This enabled complete compatibility with:
+The source-backed per-window input shapes are:
+
+```text
+X               (120, 8)   -> eight modality tensors, each (120, 1)
+label_history   (120, 2)   -> observed valence/arousal
+y               (20, 2)    -> next 20 valence/arousal points
+```
+
+The adapter exposes eight `(120, 1)` modality streams, continuous observed
+label history, the final observed VA point as recognition targets, and `y`
+as the 20-step forecast target. The unified primary runner disables
+ground-truth-history model modules; `continuous_labels` being present in a
+batch does not mean they are injected as model inputs. This adapter supports
+integration with:
 
 - B1
 - B2
@@ -417,6 +414,14 @@ without model-specific dataset logic.
 # 11. History Conditioning Integration
 
 A unified history subsystem was integrated.
+
+This is an available model capability, not the primary CASE-V1 benchmark
+input policy. The frozen four-method runner sets both `history.enabled` and
+`history_encoder.enabled` false, then checks that no history encoder or
+injection module is constructed. Existing `configs/case_b1.yaml`,
+`case_b2.yaml`, `case_b3.yaml`, and `case_qsal.yaml` enable history by default;
+using those configurations without the unified runner/overrides would define
+a different experiment.
 
 Pipeline:
 
@@ -463,6 +468,12 @@ Final ratio:
 ---
 
 # 12. Architecture Integration Results
+
+The following PASS statements are historical integration claims. They do
+not demonstrate equivalent data/history policy, complete grouped CV, or
+scientific superiority. The current primary comparison uses a no-ground-truth-
+history policy for all four methods; method-specific smoke and training
+evidence must be tracked separately.
 
 ## Baseline B1
 
@@ -552,7 +563,17 @@ Status:
 
 # 13. Unified Validation Protocol
 
-Every architecture passed:
+The historical validation list mixes component checks and training checks.
+The original report claimed that all four models passed its validation
+stages; this documentation update does not reproduce those runs or attribute
+them to the current source revision.
+The current four-method runner uses an MSE-only objective and checks finite
+forward/backward results, trainable fusion gradients, parameter registration,
+the final-observed recognition target, the 20-step forecast, and complete
+validation before selecting a checkpoint. Do not describe CCC/RMSE evaluation
+as the training loss for that runner.
+
+Historical report claim:
 
 ## Stage A
 
@@ -601,6 +622,12 @@ checkpointing
 
 # 14. Computational Benchmark
 
+The timings below are historical reported measurements. Their exact source
+revision, no-history policy, batch/sequence accounting, synchronization
+method, and hardware provenance are not established in this report. They are
+not current matched B1/B2/B3/QSAL measurements and must not be used for a
+performance claim or compute-budget decision without reproducing the profile.
+
 Measured using:
 
 ```text
@@ -622,50 +649,58 @@ Observations:
 
 ### B2
 
-Fastest architecture.
+The historical report described B2 as fastest. This was not verified as a
+matched current-run measurement.
 
-Suitable for extensive experimentation.
+Do not use this statement to infer current compute suitability.
 
 ### B3
 
-Significant quantum simulation cost.
+The historical report attributed a higher cost to quantum simulation.
+Comparability and current cost have not been established here.
 
 Approximately:
 
 ```text
-38× slower
+38× slower in the historical measurements above
 ```
 
-than B2.
+than B2 in those reported measurements.
 
 ### QSAL
 
-Highest computational cost.
+The historical report described QSAL as the highest-cost method; current
+compute cost has not been measured in this documentation update.
 
 Approximately:
 
 ```text
-81× slower
+81× slower in the historical measurements above
 ```
 
-than B2.
+than B2 in those reported measurements.
 
 ---
 
 # 15. Key Lessons Learned
 
-The original implementation plan was correct conceptually but underestimated:
+The historical integration report identified these implementation concerns:
 
 - configuration incompatibilities
 - model-specific assumptions
 - history subsystem integration complexity
 - quantum simulation overhead
 
-The final implementation provides a substantially more robust and reusable framework.
+Those historical observations are not evidence of matched performance or
+scientific superiority. The current CASE-V1 pipeline and primary runner are
+specified in the source-verified summary at the beginning of this report.
 
 ---
 
 # 16. Deliverables Produced
+
+The following items were listed as historical integration deliverables;
+this list is not a current inventory or verification of generated artifacts.
 
 ## Dataset
 
@@ -711,46 +746,37 @@ train_case_qsal.py
 
 # 17. Phase 1 Outcome
 
-All planned architectures successfully integrated into the CASE benchmark environment.
+**Qualified status:** CASE data/model integration and historical component
+validation were reported complete. The reproducible, matched B1/B2/B3/QSAL
+CASE-V1 benchmark is a separate outcome and is not established by this
+completion report. Refer to the dated [four-method readiness report](../audits/CASE_V1_Four_Method_Benchmark_Readiness_2026-11-28.md)
+for source-provenance gates and the current readiness decision.
+
+The historical report records all four architecture integrations as completed.
+The current source confirms wrappers and fusion implementations are present,
+but the status below distinguishes integration from a reproducible scientific
+benchmark.
 
 Final status:
 
 ```text
-CASE Dataset
-✅
-
-Baseline B1
-✅
-
-Baseline B2
-✅
-
-Baseline B3
-✅
-
-QSAL
-✅
-
-History Subsystem
-✅
-
-Forecasting Pipeline
-✅
-
-Training Pipeline
-✅
-
-Benchmark Pipeline
-✅
+CASE-V1 data/model integration: historically reported complete
+B1/B2/B3/QSAL model implementations: present
+Current primary no-history runner: tracked at HEAD a105fc62; run provenance still incomplete
+Matched four-method grouped CV: not established by this report
+Participants 26–30: sealed for development
 ```
 
-Phase 1 is therefore considered:
+The original integration milestone may be considered complete, but the
+primary scientific four-method comparison must not be described as complete
+until its source/data provenance, all required folds, and matched evaluations
+are recorded.
 
-# ✅ COMPLETE
+# Integration milestone: historically reported complete
 
 ---
 
-# 18. Recommended Phase 2
+# 18. Phase 2 reuse boundary
 
 Next target:
 
@@ -759,7 +785,7 @@ Phase 2
 OMG Emotion Challenge Dataset
 ```
 
-Reuse without modification:
+Potentially reusable after OMG-specific interface validation:
 
 ```text
 History Engine
@@ -781,4 +807,11 @@ Manifest Generation
 Dataset Loader
 ```
 
-All model architectures should remain frozen during Phase 2 to ensure a scientifically valid cross-dataset comparison.
+The model/fusion definitions are candidates for reuse, not verified OMG
+components. Each of B1, B2, B3, and QSAL requires an OMG batch-contract and
+forward/backward smoke test. Keep target definitions, label-history policy,
+splits, optimization budget, validation rule, and checkpoint objective
+matched across methods. Any required architecture adaptation must be
+documented and controlled rather than hidden under a claim that the CASE
+architecture works unchanged. The current [Phase 2 OMG blueprint](phase2_omg.md)
+records its assumptions as proposals, not implementation facts.

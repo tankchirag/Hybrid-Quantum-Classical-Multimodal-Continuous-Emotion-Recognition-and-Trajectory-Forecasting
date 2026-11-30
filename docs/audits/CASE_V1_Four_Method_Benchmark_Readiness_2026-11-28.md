@@ -12,11 +12,26 @@
 
 **No-GO** for proceeding directly to five-fold full training.
 
+> **Current-source addendum (2026-11-30):** Sections 2 and 14 below describe
+> the repository snapshot inspected on 2026-11-28 (HEAD
+> `6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb`). The current checkout is branch
+> `research/b2-generalisation`, HEAD
+> `a105fc62e6a6ab62dbcc39309225cca0b817ceb3`. The CASE adapter and unified
+> four-method runner are now tracked and clean at that HEAD; the historical
+> statement that the runner is untracked is no longer current. This resolves
+> the source-tracking issue for the present checkout, not the provenance gap
+> for older checkpoints or run artifacts. The current runner's protocol
+> ledger still does not hash every input-critical source (including the CASE
+> adapter and all fusion/quantum implementations), so old results must not be
+> treated as reproducible from the current HEAD without matching run records.
+> This addendum is a source-state update, not a new performance audit or
+> training run.
+
 The frozen CASE-V1 scientific protocol is consistent with the unified runner. Existing B1 Fold 1 and B2 Fold 1 runs share a unified runner, fold manifest, seed and MSE checkpoint objective. B3 and QSAL have passed smoke tests but do not have comparable completed unified Fold 1 runs.
 
-The primary remaining blockers are:
+The primary blockers identified in the 2026-11-28 repository snapshot were:
 
-- the unified runner and most four-method supporting files are untracked in the current worktree;
+- the unified runner and most four-method supporting files were untracked in that snapshot (the current-source addendum above records that tracking is now resolved);
 - the runner's artifact ledger does not hash the CASE adapter or all fusion/quantum source files;
 - the exact source revision/provenance of existing B1/B2 run artifacts is therefore not fully reproducible;
 - B3/QSAL need bounded matched pilot measurements before full training;
@@ -177,7 +192,10 @@ The protocols do not hash:
 - SLURM job ID and GPU allocation;
 - actual NPZ SHA-256 set.
 
-The adapter is now uncommitted and recognized as the source of the current final-observation target. Therefore exact historical provenance is not established.
+At the 2026-11-28 audit snapshot, the adapter was uncommitted and was identified
+as the source of the final-observation target. It is tracked at the
+2026-11-30 HEAD noted above; this does not establish which source revision
+produced historical checkpoints.
 
 **Classification:**
 
@@ -500,13 +518,12 @@ These commands contain `--train --epochs 3` and are not to be submitted until ex
 
 ## 14. Genuine blocking issues
 
-1. **Unified runner is untracked and has no committed provenance freeze.**
-2. **Artifact ledger omits the adapter and key fusion/quantum source hashes.**
-3. **NPZ and environment provenance are not captured in existing B1/B2 protocols.**
-4. **B3/QSAL full unified CASE-V1 runs are absent.**
-5. **Three epochs are only a fixed preliminary budget.**
-6. **Patience differs in saved B1/B2 configs and would need standardization beyond three epochs.**
-7. **Existing B1/B2 evaluation scripts and trajectory scripts are partly B2-specific.**
+1. **Historical run artifacts do not contain a complete source/provenance freeze.** The current runner and adapter are tracked at the 2026-11-30 HEAD, but the runner's artifact ledger omits the adapter and key fusion/quantum source hashes.
+2. **NPZ and environment provenance are not captured in existing B1/B2 protocols.**
+3. **B3/QSAL full unified CASE-V1 runs are absent.**
+4. **Three epochs are only a fixed preliminary budget.**
+5. **Patience differs in saved B1/B2 configs and would need standardization beyond three epochs.**
+6. **Existing B1/B2 evaluation scripts and trajectory scripts are partly B2-specific.**
 
 ## 15. Acknowledged non-blocking limitations
 

@@ -15,6 +15,25 @@ Technische Hochschule Ingolstadt (THI)
 Prof. Dr. Ignacio Alvarez  
 Vanchha Chandrayan
 
+> **Implementation-status clarification (2026-11-30):** This roadmap is a
+> research plan, not an implementation or results record. CASE-V1 is the
+> frozen retrospective Phase 1 representation. Its current inputs are eight
+> directly interpolated, full-subject-normalized scalar channels at 2 Hz; the
+> CASE window is 120 observed steps and 20 future VA steps. The primary
+> B1/B2/B3/QSAL runner disables ground-truth VA history. The grouped
+> development protocol uses participants 1–25 and keeps participants 26–30
+> sealed. See the [CASE implementation specification](../phases/phase1_case.md),
+> [CASE dataset specification](../datasets/case_dataset_spec.md), and
+> [benchmark readiness report](../audits/CASE_V1_Four_Method_Benchmark_Readiness_2026-11-28.md).
+> Phase 2 OMG has completed local canonical metadata and transcript auditing,
+> media recovery and per-utterance basic eligibility (2,035/3,059 eligible),
+> and config-driven midpoint PCHIP reconstruction at 2 Hz (46,098 samples,
+> 291 groups, six tests passed). These findings come from user-run output;
+> PCHIP work is not yet confirmed committed. Audiovisual feature extraction,
+> gap and alignment audits, OMG T/K/H selection, split policy, shared adapter
+> and four-method training remain pending. Historical plans below are not
+> evidence that these future steps are complete.
+
 ---
 
 # 1. Executive Summary
@@ -216,15 +235,19 @@ All datasets must expose the identical batch interface.
 ```python
 batch = {
     "modalities": {...},
-    "history_continuous": ...,
-    "history_discrete": ...,
+    "continuous_labels": ...,
+    "discrete_labels": ...,
     "recognition_targets": ...,
-    "forecasting_targets": ...
+    "forecast_targets": ...,
+    "metadata": ...
 }
 ```
 
-Downstream modules must never know
-which dataset produced the batch.
+This reflects the current CASE adapter's batch keys, not a fully verified
+OMG loader contract. For CASE's frozen primary runner, the history label
+sequence can be present in `continuous_labels` while history-consuming model
+modules remain disabled. Confirm the OMG batch and history policy before
+reusing this interface.
 
 ---
 
@@ -241,12 +264,12 @@ Visceral / Physiological Affect
 ```text
 ECG
 BVP
-EDA
-RESP
-TEMP
-EMG_ZYG
-EMG_CORR
-EMG_TRAP
+GSR (electrodermal activity)
+RSP
+SKT
+EMG-ZYGO
+EMG-CORU
+EMG-TRAP
 ```
 
 ### Targets
@@ -259,9 +282,14 @@ Arousal
 ### Annotation Type
 
 ```text
-True Continuous Trajectories
-20 Hz
+Raw continuous joystick annotations: approximately 20 Hz
+CASE-V1 model targets after harmonization: 2 Hz
 ```
+
+CASE-V1 contains full-subject-normalized scalar channel values directly
+interpolated to 2 Hz, not high-resolution waveform frames or validated
+ECG/BVP/EMG morphology. It is retrospective; anti-aliasing impact is
+unquantified. Refer to the CASE audits for the frozen decision.
 
 ---
 
@@ -292,8 +320,21 @@ Emotion Category
 ```text
 Utterance-Level Labels
 +
-Continuous PCHIP Reconstruction
+Continuous PCHIP Reconstruction (2-Hz targets implemented locally; audiovisual feature synchronization pending)
 ```
+
+---
+
+### Verified OMG development snapshot (2026-11-30)
+
+- Canonical labeled train/validation utterances: **3,059**, grouped into **291** distinct `(partition, sequence_id)` sequences. Transcript joins were audited.
+- Available local media: **99/148** sources; **98** pass first-seconds stream decoding and whole-source annotation-coverage checks; one local source is 17.7 s shorter than its maximum annotation endpoint.
+- Per-utterance basic eligibility: **2,035** eligible (1,692 train; 343 validation), **1,019** missing media and **5** exceeding the source's local duration. These samples are only *basic* eligible, not timestamp-alignment verified.
+- Offline VA targets: **46,098** retrospectively reconstructed PCHIP samples on the 2-Hz grid (**37,155 train; 8,943 validation**); **six** PCHIP tests passed. No train/validation cross-sequence spline fitting. PCHIP labels are not native dense annotations and cannot serve as privileged causal history inputs.
+- The current `configs/datasets/omg_trajectory.yaml` controls sample frequency; OMG observation `T`, stored history `K`, forecast `H`, stride, gap policy and evaluation prefixes **remain undecided**. The historical `10/10/10` proposal must not be restored. CASE-V1's `120/120/20` is CASE-specific.
+- Shared framework reuse gate: test the exact CASE-style batch keys, modality registry/token order, encoder projection, fusion output shapes, no-ground-truth-label-history policy, optimizer/evaluation provenance and **forward/backward** behavior independently for B1/B2/B3/QSAL; do not assume past CASE integration proves OMG compatibility. The official test partition remains sealed and train/validation source-ID crossover must be addressed.
+
+**Current OMG source modules**: `datasets/preprocessing/omg/` (canonical metadata, transcripts, media recovery/verification/eligibility, target reconstruction), thin commands in `tools/media/` and `tools/preprocessing/`, and unit tests in `tests/`. Dataset-specific components must be implemented via these folders and existing `datasets/adapters/`, `datasets/loaders/`, `datasets/sampling/`, `datasets/manifests/` interfaces rather than added as special cases to fusion/transformer models.
 
 ---
 

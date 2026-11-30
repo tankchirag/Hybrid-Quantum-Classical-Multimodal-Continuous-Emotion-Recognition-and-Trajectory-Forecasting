@@ -1,8 +1,21 @@
 # Temporal Framework Contract
 
+> **Implementation synchronization (2026-11-30):** The common temporal
+> representation currently verified in CASE is 2 Hz (500 ms per step), but
+> observation/history/forecast lengths are not universal frozen values.
+> CASE-V1 uses 120 observed steps (60 s) and 20 future VA steps (10 s).
+> CASE stores 120 aligned label-history steps, but the frozen primary
+> B1/B2/B3/QSAL runner does not feed those labels into the model. > OMG **targets** have now been generated on a configurable 2-Hz grid
+> (46,098 PCHIP-reconstructed samples across 291 partition/sequence groups,
+> six passing unit tests); OMG model-input **T/K/H windows remain unfrozen**.
+> See the [CASE source-aligned specification](../phases/phase1_case.md) and
+> [OMG blueprint status note](../phases/phase2_omg.md).
+
 ## Purpose
 
-This document defines the official temporal contract adopted throughout the thesis.
+This document records the shared temporal representation and
+dataset-specific task configurations. It does not impose identical T/K/H
+values on every dataset.
 
 Whereas `emotion_temporal_resolution.md` explains *why* a 2 Hz emotional representation was selected, this document specifies the operational parameters used during preprocessing, dataset generation, multimodal learning, recognition, forecasting, and evaluation.
 
@@ -15,31 +28,43 @@ The objective is to establish a consistent temporal framework that is shared acr
 - Baseline B3
 - QSAL
 
-This document is considered the single source of truth for all temporal parameters used throughout the experimental pipeline.
+The CASE audit and dataset specification are authoritative for CASE-V1.
+OMG canonicalization, transcript integration, media-eligibility auditing and
+config-driven target reconstruction have been executed locally. OMG T/K/H,
+source-disjoint evaluation and audiovisual synchronization remain unapproved.
 
 ---
 
-# 1. Frozen Temporal Contract
+# 1. Shared representation and dataset-specific settings
 
 ```yaml
 temporal:
   frequency_hz: 2.0
   step_duration_sec: 0.5
 
-dataset:
-  observation_window_t: 10
-  history_window_k: 10
-  forecast_horizon_h: 10
-  stride: 1
+case_v1:
+  observation_steps: 120
+  observation_seconds: 60
+  stored_label_history_steps: 120
+  primary_model_uses_label_history: false
+  forecast_steps: 20
+  forecast_seconds: 10
+  stride_steps: 1
+
+omg:
+  targets_status: reconstructed_locally_not_native_frame_ground_truth
+  targets_frequency_hz: 2.0
+  target_reconstruction: utterance_midpoint_pchip
+  observation_steps: null  # to be selected after feasibility and gap audit
+  label_history_steps: null  # labels not a primary causal model input
+  forecast_steps: null
+  stride_steps: null
 
 continuous_labels:
   - valence
   - arousal
 
-discrete_labels:
-  case: []
-  omg:
-    - emotion_class
+case_discrete_labels: []
 ```
 
 ---
@@ -61,33 +86,39 @@ Meaning:
 500 ms
 ```
 
-The framework therefore represents emotional state trajectories at:
+CASE-V1 therefore represents emotional state trajectories at:
 
 ```text
 2 emotional states per second
 ```
 
-This frequency is shared across all datasets after preprocessing and harmonization.
+OMG **does** currently produce retrospective VA target samples at 2 Hz with
+config-driven PCHIP; its audio/video/text **feature timeline alignment is not
+yet verified**. Do not equate smooth reconstructed samples with independent
+frame annotations or give model inputs access to future-label information.
 
 ---
 
-## 2.2 Observation Window (T)
+## 2.2 CASE-V1 observation window (T)
 
 ```yaml
-observation_window_t: 10
+observation_window_t: 120
 ```
 
 Meaning:
 
 ```text
-10 steps
+120 steps
 ×
 0.5 seconds
 =
-5.0 seconds
+60 seconds
 ```
 
-The model observes the previous five seconds of multimodal sensory evidence before generating recognition and forecasting outputs.
+The CASE-V1 model receives 60 seconds of eight physiological channels,
+represented by 120 scalar samples per channel. It does not receive 500 raw
+physiology samples per temporal step. Do not copy this length to OMG without
+dataset-specific validation.
 
 Sources of sensory evidence may include:
 
@@ -104,85 +135,79 @@ depending on dataset availability.
 
 ---
 
-## 2.3 History Window (K)
+## 2.3 Stored label history and model input policy (K)
 
 ```yaml
-history_window_k: 10
+case_stored_label_history_steps: 120
+case_primary_label_history_input: false
 ```
 
 Meaning:
 
 ```text
-10 steps
+120 steps
 ×
 0.5 seconds
 =
-5.0 seconds
+60 seconds
 ```
 
-The history subsystem receives five seconds of previous affective trajectory information.
+The CASE NPZ and adapter retain the observed VA sequence. It is used to
+derive the recognition target from the final observed sample. In the frozen
+primary four-method protocol, the model does not consume ground-truth VA
+history; the runner disables the history encoder and injection for all four
+methods. History-conditioned experiments are a separate ablation.
 
-Example:
+Alignment:
 
 ```text
-Valence(t−5s : t)
-
-Arousal(t−5s : t)
+observed VA: indices [s, s + 120)
+recognition: index s + 119
+forecast:    indices [s + 120, s + 140)
 ```
 
-The objective is to provide sufficient temporal context for estimating:
+If an explicitly history-conditioned ablation is run, the stored sequence
+could provide context for estimating:
 
 - emotional momentum
 - temporal trends
 - affective velocity
 - affective acceleration
 
-while avoiding excessive dependence on distant emotional history.
+These are possible model uses, not the no-history primary protocol.
 
 ---
 
-## 2.4 Forecast Horizon (H)
+## 2.4 CASE-V1 forecast horizon (H)
 
 ```yaml
-forecast_horizon_h: 10
+forecast_horizon_h: 20
 ```
 
 Meaning:
 
 ```text
-10 steps
+20 steps
 ×
 0.5 seconds
 =
-5.0 seconds
+10.0 seconds
 ```
 
-The forecasting subsystem predicts emotional trajectories up to five seconds into the future.
+The CASE-V1 forecast head predicts 20 future valence/arousal steps. The first
+forecast point immediately follows the last observed point. OMG forecast
+length remains to be defined from its data and target protocol. At 2 Hz, the
+OMG reconstructed sequence length distribution has median 120 frames; only
+146/291 reach 120 frames, 127/291 reach 140 and 46/291 reach 260. Any OMG
+window policy must explicitly address gaps, effective span and causal history.
 
-Importantly:
+The single CASE-V1 model output covers all 20 points. Evaluation may report
+the full trajectory and selected prefixes; prefix metrics do not require
+training separate models.
 
 ```text
-Only a single model is trained.
+prefixes 4, 6, 10, and 20 (full horizon)
 ```
-
-The system does not train separate forecasting models for:
-
-```text
-H = 4
-H = 6
-H = 10
-```
-
-Instead, one model predicts:
-
-```text
-t+1
-t+2
-...
-t+10
-```
-
-simultaneously.
 
 ---
 
@@ -206,13 +231,13 @@ Example:
 
 ```text
 Window 1:
-0.0s → 15.0s
+0.0s → 70.0s
 
 Window 2:
-0.5s → 15.5s
+0.5s → 70.5s
 
 Window 3:
-1.0s → 16.0s
+1.0s → 71.0s
 ```
 
 This maximizes training sample density while preserving temporal continuity.
@@ -221,18 +246,21 @@ This maximizes training sample density while preserving temporal continuity.
 
 # 3. Evaluation Horizons
 
-Although the forecasting model predicts all future steps up to:
+The CASE-V1 model outputs the full 20-step future trajectory. Optional prefix
+metrics may be calculated for:
 
 ```text
-H = 10
+4, 6, 10, and 20 steps
 ```
 
-performance is reported at three primary forecasting horizons.
+Performance may be reported at prefixes of 4, 6, 10, and 20 steps. The
+prespecified primary checkpoint objective and complete-horizon result must
+remain distinguishable from additional prefix metrics.
 
-## Short-Term Horizon
+## Short-Term Prefix
 
 ```yaml
-H: 4
+prefix_steps: 4
 ```
 
 Meaning:
@@ -241,14 +269,14 @@ Meaning:
 2.0 seconds
 ```
 
-Represents immediate emotional anticipation.
+Represents a 2-second prefix of the 10-second CASE-V1 forecast.
 
 ---
 
-## Medium-Term Horizon
+## Medium-Term Prefix
 
 ```yaml
-H: 6
+prefix_steps: 6
 ```
 
 Meaning:
@@ -257,16 +285,19 @@ Meaning:
 3.0 seconds
 ```
 
-Represents the primary operational forecasting horizon used throughout the thesis.
+Represents a 3-second prefix. Whether this is the primary operational horizon
+is a research decision, not a fact established by implementation.
 
-This horizon aligns with typical proactive intervention and driver-state adaptation timescales discussed within intelligent transportation and affective systems literature.
+The 3-second operational interpretation is a proposal. Any literature-based
+claim that it matches intervention or driver-state timescales must be
+supported with appropriate sources in the thesis.
 
 ---
 
-## Long-Term Horizon
+## Long-Term Prefix
 
 ```yaml
-H: 10
+prefix_steps: 10
 ```
 
 Meaning:
@@ -275,7 +306,7 @@ Meaning:
 5.0 seconds
 ```
 
-Represents long-range emotional trajectory forecasting.
+Represents a 5-second prefix of the 10-second CASE-V1 forecast.
 
 This horizon evaluates whether emotional momentum persists over extended future intervals.
 
@@ -303,7 +334,10 @@ OMG:
 Valence + Arousal
 ```
 
-This creates a shared affective space across both benchmark datasets.
+The local OMG canonicalization and PCHIP pipeline has produced valence/arousal
+targets from author utterance annotations, sampled at 2 Hz. This validates
+the *implemented reconstruction*, not physical ground-truth sampling accuracy
+or source-video temporal alignment.
 
 ---
 
@@ -326,14 +360,16 @@ discrete_labels:
   - emotion_class
 ```
 
-Used only as an optional auxiliary classification task.
-
-It is not part of the primary thesis evaluation protocol.
+The OMG metadata/transcripts have been audited, but categorical emotion labels
+remain optional and are **not yet part of the frozen benchmark target contract**.
+Do not silently enable an auxiliary classification head.
 
 ---
-# 5. Scientific Basis for Temporal Parameters
+# 5. Temporal design rationale and evidence limits
 
-Although the scientific rationale for selecting a 2 Hz emotional representation is discussed in detail within `emotion_temporal_resolution.md`, the present section summarizes the reasoning behind the adopted temporal parameters.
+The following rationale records the design motivation, not proof that the
+selected frequency or window lengths are optimal. Any literature-based
+physiological or cognitive claim must be supported by citations in the thesis.
 
 ## 5.1 Operational Frequency
 
@@ -348,7 +384,8 @@ The selected temporal resolution corresponds to:
 1 timestep = 500 ms
 ```
 
-This operating frequency was selected because:
+Earlier design notes motivated this rate with the following claims; verify
+each against cited literature before using it as scientific justification:
 
 - Cognitive appraisal typically occurs over 500–1500 ms.
 - Conscious emotional awareness develops over several hundred milliseconds to seconds.
@@ -356,135 +393,138 @@ This operating frequency was selected because:
 - Cardiac affective regulation occurs on multi-second timescales.
 - Continuous affective computing systems commonly employ temporally smoothed affect trajectories rather than raw annotation frequencies.
 
-Consequently, 2 Hz provides an appropriate compromise between physiological realism, annotation reliability, forecasting utility, and cross-dataset compatibility.
+CASE-V1 uses 2 Hz to align the current data representation and task. It does
+not preserve rapid ECG/BVP/EMG morphology; its physiological adequacy is an
+acknowledged, unquantified limitation. Cross-dataset use requires separately
+verified synchronization.
 
 ---
 
-## 5.2 Observation Window Selection
+## 5.2 CASE-V1 observation window
 
 ```yaml
-observation_window_t: 10
+observation_window_t: 120
 ```
 
 Equivalent duration:
 
 ```text
-5.0 seconds
+60.0 seconds
 ```
 
-A five-second observation window was selected because it is sufficiently long to capture:
-
-- complete electrodermal responses,
-- short-term affective context,
-- facial expression evolution,
-- speech prosody variation,
-- conversational emotional cues.
-
-Shorter windows risk losing important emotional context, whereas substantially longer windows increase computational complexity and may incorporate irrelevant historical information.
+The current CASE-V1 input context is 60 seconds. This is a frozen
+implementation choice, not a demonstrated optimal context. The original
+five-second context proposal is not the implemented CASE window and its
+rationale does not establish that 60 seconds is optimal. Evaluate alternatives
+only as separately predeclared ablations.
 
 ---
 
-## 5.3 History Window Selection
+## 5.3 Stored label-history length and input policy
 
 ```yaml
-history_window_k: 10
+stored_label_history_steps: 120
+primary_model_uses_history: false
 ```
 
 Equivalent duration:
 
 ```text
-5.0 seconds
+60.0 seconds
 ```
 
-The history subsystem receives previous affective state trajectories.
+CASE-V1 stores 120 aligned observed labels for target alignment and
+recognition supervision. The frozen primary benchmark does not provide these
+ground-truth labels as model inputs.
 
-A five-second affective history was selected to allow estimation of:
+If history conditioning is evaluated separately, it may investigate:
 
 - emotional momentum,
 - trajectory trends,
 - affective velocity,
 - affective acceleration.
 
-Longer histories provide diminishing returns while increasing the risk that unrelated emotional events influence current predictions.
+No claim about diminishing returns or history capacity is established by the
+current implementation.
 
 ---
 
-## 5.4 Forecast Horizon Selection
+## 5.4 CASE-V1 forecast horizon
 
 ```yaml
-forecast_horizon_h: 10
+forecast_horizon_h: 20
 ```
 
 Equivalent duration:
 
 ```text
-5.0 seconds
+10.0 seconds
 ```
 
-A five-second forecasting horizon was selected because it represents a practical compromise between predictive difficulty and forecasting reliability.
+The current CASE-V1 target contains 20 future points (10 seconds). This is
+the frozen task definition, not evidence that a 10-second forecast is
+predictable or operationally optimal.
 
-Shorter horizons provide limited operational value, whereas substantially longer horizons become increasingly uncertain due to the non-stationary nature of emotional processes and external environmental influences.
-
-Consequently, a 5-second prediction interval was considered sufficiently long to demonstrate anticipatory affective modeling while remaining scientifically plausible.
-Forecast horizons substantially beyond five seconds become increasingly uncertain due to non-stationary human behavior and external environmental influences.
-
-The chosen horizon therefore provides a balance between predictive usefulness and forecasting reliability.
+The original five-second justification is retained as design history only;
+it does not match the implemented 10-second CASE target.
 
 ---
 
-## 5.5 Evaluation Horizons
+## 5.5 Evaluation prefixes
 
-Although optimization is performed over the full future trajectory:
+The CASE-V1 runner trains and selects using the full 20-step future
+trajectory. Additional reporting may include prefixes:
 
 ```text
-H = 10
+4, 6, 10, and 20 steps
 ```
 
-performance is reported at three operational scales:
+Supplementary reporting may use these prefixes:
 
-| Horizon | Duration | Interpretation |
+| Prefix | Duration | Interpretation |
 |----------|----------|---------------|
-| H = 4 | 2.0 s | Short-term anticipation |
-| H = 6 | 3.0 s | Primary operational horizon |
-| H = 10 | 5.0 s | Long-term trajectory prediction |
+| 4 steps | 2.0 s | Short-term prefix |
+| 6 steps | 3.0 s | Medium-term prefix |
+| 10 steps | 5.0 s | Half of the CASE-V1 forecast |
+| 20 steps | 10.0 s | Full CASE-V1 trajectory |
 
-This enables analysis of forecasting performance across progressively more challenging prediction intervals.
+Report prefixes as supplementary metrics unless a separate primary horizon is
+pre-registered. Prefix selection alone does not establish forecasting skill.
 ---
 
 
 # 6. Scientific Justification Summary
 
-| Parameter | Frozen Value | Physical Meaning |
+| Parameter | CASE-V1 setting | Meaning / status |
 |------------|------------|------------|
-| Frequency | 2 Hz | One emotional state every 500 ms |
-| Observation Window (T) | 10 steps | 5 seconds sensory context |
-| History Window (K) | 10 steps | 5 seconds affective history |
-| Forecast Horizon (H) | 10 steps | 5 seconds future prediction |
-| Stride | 1 step | 500 ms shift |
-| Continuous Labels | Valence, Arousal | Common representation across CASE and OMG |
-| Discrete Labels | None (CASE) / Emotion Class (OMG) | Auxiliary task only |
+| Frequency | 2 Hz | One harmonized sample every 500 ms |
+| Observation context (T) | 120 steps | 60 seconds of eight scalar channel streams |
+| Stored label history (K) | 120 steps | 60 seconds, retained for target alignment; not a primary model input |
+| Forecast horizon (H) | 20 steps | 10 seconds of future valence/arousal |
+| Stride | 1 step | 500-ms shift |
+| Continuous labels | Valence, arousal | Scaled to `[-1, 1]` in CASE-V1 |
+| Discrete labels | None for CASE | OMG optional class task not enabled in the benchmark contract |
 
 ---
 
 # 7. Architectural Interpretation
 
-The forecasting framework operates according to the following logic:
+The frozen CASE-V1 primary path operates according to the following logic:
 
 ```text
-Past Sensory Context
+CASE-V1 physiology (8 x 2-Hz channels)
         │
         ▼
  Observation Window
-      T = 10
-      (5 sec)
+      T = 120
+      (60 sec)
         │
         ▼
  Multimodal Fusion
         │
         ▼
- History Adapter
-      K = 10
-      (5 sec)
+ History input: disabled
+ (primary benchmark)
         │
         ▼
  Temporal Transformer
@@ -495,32 +535,35 @@ Past Sensory Context
         ├───────────────┐
         ▼               ▼
  Current State     Future Trajectory
- Prediction        H = 10
-                   (5 sec)
+ Prediction        H = 20
+                   (10 sec)
 ```
 
 ---
 
 # 8. Experimental Freeze Statement
 
-The temporal methodology is considered frozen upon adoption of the following parameters:
+The current CASE-V1 temporal task is frozen as:
 
 ```yaml
 frequency_hz: 2.0
-
-observation_window_t: 10
-
-history_window_k: 10
-
-forecast_horizon_h: 10
-
-stride: 1
+step_duration_seconds: 0.5
+observation_steps: 120
+stored_label_history_steps: 120
+primary_model_uses_label_history: false
+forecast_steps: 20
+stride_steps: 1
 
 continuous_labels:
   - valence
   - arousal
 ```
 
-Subsequent experiments must preserve this configuration unless an explicit ablation study is being conducted.
+This freeze applies to CASE-V1, not OMG. The OMG 2-Hz **retrospective target
+reconstruction is implemented and tested**, while OMG T/K/H, stride,
+permitted history sources, annotation gaps and audio/video/text synchronization
+remain open. The primary four-method comparison should match the existing
+CASE no-ground-truth-history information-access rule unless explicitly
+designated as a separate matched ablation.
 
-Any modification to these parameters constitutes a new temporal hypothesis and must therefore be reported separately.
+Any modification to CASE-V1 parameters is a separately labeled ablation.
