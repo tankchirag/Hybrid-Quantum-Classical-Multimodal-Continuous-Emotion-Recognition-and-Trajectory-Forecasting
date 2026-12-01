@@ -51,5 +51,13 @@ class QualityAuditTests(unittest.TestCase):
                       candidates=[dict(name='trial',observation_steps=0,forecast_steps=1,stride_steps=1)])
 
 
+    def test_single_central_dataset_config(self):
+        from tools.audit.audit_omg_trajectories import load_config
+        frequency, gap, candidates = load_config(Path(__file__).resolve().parents[1] / "configs/datasets/omg.yaml")
+        self.assertEqual(frequency, 2.0)
+        self.assertEqual(gap, 10.0)
+        self.assertEqual([x["name"] for x in candidates], [
+            "short_40_10", "medium_60_20", "case_reference_120_20", "extended_120_40"])
+
 if __name__ == '__main__':
     unittest.main()

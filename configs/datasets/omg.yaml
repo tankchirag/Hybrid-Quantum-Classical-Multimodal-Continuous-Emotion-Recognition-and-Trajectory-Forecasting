@@ -1,191 +1,57 @@
 # ==========================================================
-# OMG-Emotion Dataset
-#
-# One Minute Gradual Emotion Dataset
-#
-# Phase 2 Audit Configuration
-#
-# Single source of truth for
-# Phase 2 preprocessing,
-# auditing,
-# manifest generation,
-# feature extraction,
-# synchronization and
-# forecasting.
+# OMG-Emotion — Phase 2 dataset configuration
+# Central source of truth for OMG dataset-level preprocessing and audits.
+# Mirrors configs/datasets/case.yaml; model-specific settings stay in
+# configs/ and experimental settings in configs/experiments/.
+# This configuration DOES NOT approve a final OMG T/K/H/stride.
 # ==========================================================
 
 dataset:
-
-  name: "omg"
-
-  version: "phase2_audit"
-
-  benchmark: true
-
-  description: >
-    One Minute Gradual Emotion Dataset (OMG).
-    Context-aware multimodal emotion dataset
-    containing utterance-level video, audio,
-    transcripts and valence-arousal annotations.
-
-# ==========================================================
-# Dataset Paths
-# ==========================================================
-
-paths:
-
-  dataset_root: "D:/Datasets/OMG"
-
-# ==========================================================
-# Native OMG Structure
-# ==========================================================
-
-source_data:
-
-  train_csv: "omg_TrainVideos.csv"
-
-  validation_csv: "omg_ValidationVideos.csv"
-
-  train_transcripts: "omg_TrainTranscripts.csv"
-
-  validation_transcripts: "omg_ValidationTranscripts.csv"
-
-  detailed_annotations_dir: "DetailedAnnotation"
-
-# ==========================================================
-# Modalities
-# ==========================================================
+  name: omg_emotion
+  phase: 2
+  target_origin: retrospective_utterance_interpolation
 
 modalities:
-
   video: true
-
   audio: true
-
   text: true
 
-# ==========================================================
-# Continuous Labels
-# ==========================================================
-
 continuous_labels:
-
   - valence
-
   - arousal
 
-# ==========================================================
-# Discrete Labels
-# ==========================================================
+# Reconstructed target grid; OMG native labels are utterance-level.
+temporal:
+  frequency_hz: 2.0
 
-discrete_labels:
+# Existing tested Phase 2B-3 policy; algorithm still owns validation.
+reconstruction:
+  interpolation: pchip
+  anchors: utterance_midpoints
+  extrapolate: false
+  grouping: [partition, sequence_id]
 
-  - emotion
+# Read-only Phase 2B-4 diagnostic, not model hyperparameter selection.
+trajectory_audit:
+  gap_threshold_seconds: 10.0
+  diagnostic_candidates:
+    - {name: short_40_10, observation_steps: 40, forecast_steps: 10, stride_steps: 1}
+    - {name: medium_60_20, observation_steps: 60, forecast_steps: 20, stride_steps: 1}
+    - {name: case_reference_120_20, observation_steps: 120, forecast_steps: 20, stride_steps: 1}
+    - {name: extended_120_40, observation_steps: 120, forecast_steps: 40, stride_steps: 1}
 
-# ==========================================================
-# Annotation Model
-# ==========================================================
+# Protocol decision is pending media-aware and source-disjoint feasibility.
+windowing:
+  status: pending_audit
+  observation_steps: null
+  stored_label_history_steps: null
+  forecast_steps: null
+  stride_steps: null
 
-annotations:
-
-  type: "utterance_level"
-
-  contextual: true
-
-  expected_annotators: 5
-
-  gold_standard_available: true
-
-  individual_annotations_available: true
-
-# ==========================================================
-# Harmonization
-# ==========================================================
-
-harmonization:
-
-  enabled: false
-
-  target_sampling_rate_hz: 2
-
-  target_period_ms: 500
-
-# ==========================================================
-# Future Label Reconstruction
-# ==========================================================
-
-label_reconstruction:
-
-  enabled: false
-
-  method: "pchip"
-
-  output_rate_hz: 2
-
-# ==========================================================
-# History
-# ==========================================================
-
-history:
-
-  enabled: true
-
-  length_seconds: 5
-
-  length_steps: 10
-
-# ==========================================================
-# Forecasting
-# ==========================================================
-
-forecasting:
-
-  enabled: true
-
-  horizon_seconds: 5
-
-  horizon_steps: 10
-
-# ==========================================================
-# Normalization
-# ==========================================================
-
-normalization:
-
-  enabled: false
-
-  strategy: "none"
-
-  scope: "none"
-
-# ==========================================================
-# Dataset Audit
-# ==========================================================
-
-audit:
-
-  export_statistics: true
-
-  export_histograms: true
-
-  export_label_distributions: true
-
-  export_transcript_statistics: true
-
-  export_annotation_statistics: true
-
-# ==========================================================
-# Export
-# ==========================================================
-
-export:
-
-  format: "json"
-
-# ==========================================================
-# Reproducibility
-# ==========================================================
+splits:
+  original_partition_field: partition
+  source_group_field: source_id
+  source_disjoint_protocol: pending_audit
 
 reproducibility:
-
   seed: 42

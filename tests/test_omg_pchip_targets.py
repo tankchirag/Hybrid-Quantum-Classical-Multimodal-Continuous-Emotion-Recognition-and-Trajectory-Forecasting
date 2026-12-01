@@ -76,5 +76,15 @@ class PchipTests(unittest.TestCase):
             self.run_rows([r("train", "a", 1, 1, 3, .3)])
 
 
+    def test_single_central_dataset_config(self):
+        import yaml
+        from tools.preprocessing.build_omg_pchip_targets import load_config
+        config_path = Path(__file__).resolve().parents[1] / "configs/datasets/omg.yaml"
+        cfg = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+        self.assertEqual(cfg["dataset"]["name"], "omg_emotion")
+        self.assertEqual(load_config(config_path), 2.0)
+        self.assertIsNone(cfg["windowing"]["observation_steps"])
+        self.assertIsNone(cfg["windowing"]["forecast_steps"])
+
 if __name__ == "__main__":
     unittest.main()
