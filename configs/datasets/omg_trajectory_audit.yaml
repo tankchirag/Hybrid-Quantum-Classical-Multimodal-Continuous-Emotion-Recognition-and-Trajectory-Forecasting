@@ -1,0 +1,10 @@
+# Read-only sensitivity analysis: NOT an OMG model/window configuration.
+frequency_hz: 2.0
+gap_threshold_seconds: 10.0
+# T observation plus H future; K is stored within T (CASE convention).
+# These diagnostic candidates do not approve any T/H values for OMG.
+diagnostic_candidates:
+  - {name: short_40_10, observation_steps: 40, forecast_steps: 10, stride_steps: 1}
+  - {name: medium_60_20, observation_steps: 60, forecast_steps: 20, stride_steps: 1}
+  - {name: case_reference_120_20, observation_steps: 120, forecast_steps: 20, stride_steps: 1}
+  - {name: extended_120_40, observation_steps: 120, forecast_steps: 40, stride_steps: 1}
