@@ -52,6 +52,10 @@ splits:
   original_partition_field: partition
   source_group_field: source_id
   source_disjoint_protocol: pending_audit
+  # Audit choices only. Retain original partition metadata; quarantine conflicting rows.
+  diagnostic_source_policies:
+    - validation_priority
+    - train_priority
 
 reproducibility:
   seed: 42
