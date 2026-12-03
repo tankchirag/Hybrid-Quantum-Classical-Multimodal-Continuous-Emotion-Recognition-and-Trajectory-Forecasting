@@ -59,3 +59,23 @@ splits:
 
 reproducibility:
   seed: 42
+
+
+# ==========================================================
+# Phase 2C — Offline multimodal feature extraction
+# Pilot configuration; not yet a finalized training protocol.
+# ==========================================================
+
+offline_features:
+  source_policy: validation_priority
+  device: cpu
+
+  pilot_sequences_per_partition: 1
+  pilot_max_steps_per_sequence: 80
+
+  audio_context_seconds: 2.0
+
+  models:
+    video: affectnet_resnet18_checkpoint_pending
+    audio: facebook/wav2vec2-base-960h
+    text: sentence-transformers/all-MiniLM-L6-v2
