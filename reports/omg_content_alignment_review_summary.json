@@ -1,12 +1,12 @@
 {
   "audit": "phase2b8_sampled_content_alignment_review",
   "available_transcripts": 291,
-  "decisions_sha256": "2c8f3a1c4f3366160ca244e1e975f047b277aef4d1962eb782d2a20840cd7cdd",
+  "decisions_sha256": "62c3704783350a2d4749cf1409734d3ea73796ffb293cdad461581bc6de28f4c",
   "human_verdict_counts": {
-    "match": 0,
+    "match": 23,
     "mismatch": 0,
-    "uncertain": 0,
-    "unreviewed": 297
+    "uncertain": 1,
+    "unreviewed": 273
   },
   "limitations": [
     "No sampled interval is semantically verified without a human review decision.",
@@ -17,7 +17,7 @@
   ],
   "missing_transcripts": 6,
   "review_queue_sha256": "b1a48d1935fef20b47eeab78be69889509928a2e1512545ee479adace076d08f",
-  "reviewed_samples": 0,
+  "reviewed_samples": 24,
   "sampled_intervals": 297,
   "schema_version": "1.0",
   "source_files": {
