@@ -1,7 +1,7 @@
 # Temporal Window Selection and Cross-Dataset Justification: CASE vs. OMG-Emotion
 
-**Thesis:** Hybrid Quantum–Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting  
-**Record date:** 2026-12-03  
+**Thesis:** Hybrid Quantumâ€“Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting
+**Record date:** 2026-12-03
 **Status:** Updated after five-setting 2 Hz annotation-support sweep; **T=10, H=10 provisionally selected for OMG** on development feasibility only, **not approved as model-ready training setting**. CASE setting recorded from completed implementation.
 
 ## 1. Decision summary
@@ -28,7 +28,7 @@ These facts motivate starting at `T=10,H=10` for OMG, testing alternate temporal
 
 ### Why not copy CASE 120/120/20 into OMG?
 
-At 2 Hz, CASE `T=120,H=20` requires a continuous *70-second input-plus-future span*. Long spans are expensive to extract for video/audio and can be rare across annotation gaps, source cuts, and incomplete recovered media. A historic OMG sequence-length analysis recorded **291 sequences** ranging **17–999 2-Hz frames**, median **120 frames**, with **146/291** at least **120 frames**; that was a *different preselection statistic*, not a count of gap-free, face-visible, prediction-ready windows. Therefore, a median total sequence duration of 60 s does **not** establish feasibility of a contiguous 70 s `T=120,H=20` window. Equally, a 5 s observation may truncate a speaker's linguistic context. We therefore require development-only sensitivity checks rather than rigid transfer.
+At 2 Hz, CASE `T=120,H=20` requires a continuous *70-second input-plus-future span*. Long spans are expensive to extract for video/audio and can be rare across annotation gaps, source cuts, and incomplete recovered media. A historic OMG sequence-length analysis recorded **291 sequences** ranging **17â€“999 2-Hz frames**, median **120 frames**, with **146/291** at least **120 frames**; that was a *different preselection statistic*, not a count of gap-free, face-visible, prediction-ready windows. Therefore, a median total sequence duration of 60 s does **not** establish feasibility of a contiguous 70 s `T=120,H=20` window. Equally, a 5 s observation may truncate a speaker's linguistic context. We therefore require development-only sensitivity checks rather than rigid transfer.
 
 ### What is genuinely comparable across datasets?
 
@@ -78,7 +78,7 @@ For fair *architecture* comparisons, preselect ONE primary OMG `(T,H)` using **t
 3. Audio/video/text mask availability at actual forecast cutoffs is measured, including completed-utterance text latency, and missingness policies are shared across fusion variants.
 4. Determine whether PCHIP or other reconstructed forecast targets accurately represent the intended evaluation semantics; document interpolation uncertainty, anchor spacing and a native utterance-level evaluation alongside 2 Hz trajectory metrics when feasible.
 5. Choose the simplest setting with sufficient development coverage and acceptable, repeatable validation behavior; freeze split, seed, chosen T/K/H/stride, checkpoint hashes and metric definitions **before final test**.
-6. Evaluate uncertainty by **independent source**, not by naïvely treating heavily overlapping windows as independent observations. Use source-level aggregation or source-cluster bootstrap confidence intervals.
+6. Evaluate uncertainty by **independent source**, not by naÃ¯vely treating heavily overlapping windows as independent observations. Use source-level aggregation or source-cluster bootstrap confidence intervals.
 
 **Important limitation:** The existing window-support tool counts original annotation spans; it **does not assess K** and cannot distinguish real 2 Hz observed VA truth from reconstructed labels. Its results cannot be used to approve the final forecasting target protocol.
 
@@ -107,7 +107,7 @@ Five values were tested with the **same source-disjoint 60-train/15-internal-val
 4. Review joint VA distribution and speaker overlap; ensure no source appears in more than one partition.
 5. Freeze candidate manifests and the selected parameter configuration before model tuning or local-test evaluation.
 
-**Faculty defense statement:** “Although CASE and OMG share a common 2 Hz representation and four fusion comparators, they do not have equivalent temporal supervision or recovered-media continuity. In an identical source-disjoint development split, a 60-second history plus 10-second horizon had potential annotation support in only ten training and four validation recordings, while a five-second history plus five-second horizon retained fifty-one training and all fifteen validation recordings. We therefore provisionally use the shorter OMG task and hold all fusion models to the same settings. This is a feasibility-motivated choice, not a claim that five seconds is optimal; actual sensory coverage and retrospective-target limitations are separately evaluated.”
+**Faculty defense statement:** â€œAlthough CASE and OMG share a common 2 Hz representation and four fusion comparators, they do not have equivalent temporal supervision or recovered-media continuity. In an identical source-disjoint development split, a 60-second history plus 10-second horizon had potential annotation support in only ten training and four validation recordings, while a five-second history plus five-second horizon retained fifty-one training and all fifteen validation recordings. We therefore provisionally use the shorter OMG task and hold all fusion models to the same settings. This is a feasibility-motivated choice, not a claim that five seconds is optimal; actual sensory coverage and retrospective-target limitations are separately evaluated.â€
 
 **Audit provenance:** `reports/omg_temporal_sweep_T10_H10/summary.json`, `..._T20_H10/summary.json`, `..._T10_H20/summary.json`, `..._T20_H20/summary.json`, `..._T120_H20/summary.json`; reported output from the user's Windows environment on 2026-12-03. Canonical SHA-256 `8224835a4b7bd2618ae37cd984e03876f8b994e7b165a2d59587cd249057f6bc`; candidate manifest SHA-256 `d08a60fcfd6cf37848319e216af6430c55358768603223719ccee6b104d544f3`.
 
@@ -143,22 +143,22 @@ foreach ($setting in $settings) {
 
 ## 8. Possible faculty questions and precise responses
 
-**Q. Why aren't T/H the same for CASE and OMG?**  
+**Q. Why aren't T/H the same for CASE and OMG?**
 **A.** They share the temporal *unit* and model interface, but CASE has continuous physiological annotations, whereas OMG's ground truth is utterance-level and its recovered intervals are fragmented. The experimental lengths are selected according to causal availability and source-independent usable coverage; equal token counts across fundamentally different temporal supervision would not automatically be a fairer experiment.
 
-**Q. Is a 5-second OMG window enough to model an entire utterance?**  
+**Q. Is a 5-second OMG window enough to model an entire utterance?**
 **A.** Not necessarily. It is an initial short-context candidate. We must test 10-second observations and per-utterance coverage on development sources; full utterance transcripts are available only after utterance end, and a short T cannot guarantee access to the completed utterance.
 
-**Q. Does your OMG 5-second forecast use true continuous annotated labels?**  
+**Q. Does your OMG 5-second forecast use true continuous annotated labels?**
 **A.** No. It is evaluated against 2 Hz reconstructed reference trajectories derived from utterance-level annotations, with uncertainty and retrospective construction disclosed. A native utterance-level complementary evaluation is desirable.
 
-**Q. Why K=0 for OMG if CASE stores K=120?**  
+**Q. Why K=0 for OMG if CASE stores K=120?**
 **A.** CASE's completed primary model did not consume its stored K labels. For OMG, interpolated previous-label positions can already encode future annotation anchors and are not legitimate online input. The primary models can therefore be compared without ground-truth history; any K=10 ablation must use genuinely inference-available estimates with an explicitly causal protocol.
 
-**Q. Can you compare CASE's 10-second forecast score to OMG's 5-second score directly?**  
+**Q. Can you compare CASE's 10-second forecast score to OMG's 5-second score directly?**
 **A.** No: both dataset domain and forecast horizon differ. We report each domain separately, with any common lead-time comparison labeled as a secondary controlled analysis.
 
-**Q. Why are there thousands of windows if relatively few sources remain?**  
+**Q. Why are there thousands of windows if relatively few sources remain?**
 **A.** A stride of one 2 Hz step generates highly overlapping windows. Training density increases but evaluation independence is determined by source groups, not window count; metrics and intervals must be source-aware.
 
 ## 9. Provenance and amendments
@@ -167,5 +167,5 @@ foreach ($setting in $settings) {
 - Historical OMG design: `phase2_omg.md` specified `T=10,K=10,H=10`, but subsequent synchronized contract `temporal_framework_contract_UPDATED.md` marked the OMG setting **undecided** pending validation.
 - Current source-disjoint OMG candidate: `datasets/manifests/omg/candidate_v1/` and `reports/omg_split_candidate_v1_audit.json`; 60/15/24 sources, 821/204/343 basic eligible utterances.
 - Latest source-level temporal audit: `reports/omg_source_temporal_detail_v1/summary.json`; provided by user on 2026-12-03; T=10,H=10,stride=1 at 2 Hz.
-- Current 80-step feature diagnostic: `datasets/omg_feature_cache_dan_video_pilot/` — pilot only, not final-window masks or full-corpus face-coverage audit.
+- Current 80-step feature diagnostic: `datasets/omg_feature_cache_dan_video_pilot/` â€” pilot only, not final-window masks or full-corpus face-coverage audit.
 - **Decision ownership:** OMG **provisional T=10/H=10 choice has development-only feasibility evidence; final approval is pending**. Update this record with the development-only parameter sweep, approval signatures/criteria, frozen configuration, and eventual model-ready window validation. Never edit the original CASE run values to match OMG.
