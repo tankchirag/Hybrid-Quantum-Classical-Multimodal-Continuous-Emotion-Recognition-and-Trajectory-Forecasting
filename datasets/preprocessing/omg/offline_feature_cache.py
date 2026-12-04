@@ -107,13 +107,16 @@ def load_sequences(enriched_csv, eligibility_csv, policy='validation_priority', 
 
 def make_grid(utterances, hz, max_steps):
     """2-Hz token END timestamps within selected observed annotations, no extrapolation."""
-    if hz <= 0 or max_steps < 1:
-        raise ValueError('positive hz and max_steps required')
+    if hz <= 0 or (max_steps is not None and max_steps < 1):
+        raise ValueError('positive hz and optional positive max_steps required')
     first = min(x['start'] for x in utterances)
     last = max(x['end'] for x in utterances)
     step = 1.0 / hz
     # Grid starts after first half-second, keeping token at/before available observations.
-    raw = first + step * np.arange(1, max_steps + 1, dtype=np.float64)
+    n_steps = max(0, int(np.floor((last - first) * hz + 1e-8)))
+    if max_steps is not None:
+        n_steps = min(n_steps, max_steps)
+    raw = first + step * np.arange(1, n_steps + 1, dtype=np.float64)
     return raw[raw <= last + 1e-8]
 
 
@@ -220,8 +223,10 @@ def build_features(utterances, backbone, hz, max_steps, audio_context_seconds=2.
                     ok, frame = cap.read()
                     if ok and frame is not None:
                         rgb = cv2.cvtColor(frame,cv2.COLOR_BGR2RGB)
-                        features['video'][idx] = backbone.encode_video(rgb)
-                        masks['video'][idx] = True
+                        encoded = backbone.encode_video(rgb)
+                        if encoded is not None:
+                            features['video'][idx] = encoded
+                            masks['video'][idx] = True
                 if 'audio' in dims:
                     audio_start = max(0.,float(t - audio_context_seconds))
                     if float(t) > audio_start:
@@ -249,7 +254,55 @@ def build_features(utterances, backbone, hz, max_steps, audio_context_seconds=2.
     return arrays
 
 
-def pilot_plan(enriched_csv, eligibility_csv, cfg):
+def read_candidate_source_assignments(path):
+    """Strictly load the candidate's source partition; never infer from original label."""
+    with Path(path).open(encoding='utf-8-sig', newline='') as f:
+        reader = csv.DictReader(f)
+        required = {'source_id', 'assigned_partition'}
+        if not required.issubset(set(reader.fieldnames or [])):
+            raise ValueError(f'candidate source manifest missing {sorted(required)}')
+        result = {}
+        for row in reader:
+            sid = (row['source_id'] or '').strip()
+            part = (row['assigned_partition'] or '').strip()
+            if not sid or sid in result:
+                raise ValueError(f'missing or duplicate candidate source_id {sid!r}')
+            if part not in {'train', 'validation', 'test', 'excluded'}:
+                raise ValueError(f'unrecognized candidate assignment for {sid}: {part}')
+            result[sid] = part
+    if not result:
+        raise ValueError('empty source candidate manifest')
+    return result
+
+
+def development_sequences(groups, source_candidate):
+    """Select ONLY original-train media assigned to train/internal validation.
+
+    Original official-validation sources are never admitted to development,
+    even if a corrupt candidate manifest assigns them to train/validation.
+    """
+    assignments = read_candidate_source_assignments(source_candidate)
+    selected = {}
+    for (original_part, sid, seq_id), utts in groups.items():
+        if sid not in assignments:
+            raise ValueError(f'eligible source absent from candidate manifest: {sid}')
+        part = assignments[sid]
+        if original_part == 'validation':
+            if part != 'test':
+                raise ValueError(f'official validation source {sid} not sealed as test')
+            continue
+        if part == 'test':
+            raise ValueError(f'official train source {sid} improperly assigned to test')
+        if part == 'excluded':
+            continue
+        if part not in ('train', 'validation'):
+            raise ValueError('unrecognized development assignment')
+        selected[(part, sid, seq_id)] = utts
+    if {key[1] for key in selected if key[0]=='train'} & {key[1] for key in selected if key[0]=='validation'}:
+        raise AssertionError('candidate source reused across development partitions')
+    return dict(sorted(selected.items()))
+
+def pilot_plan(enriched_csv, eligibility_csv, cfg, source_split_candidate=None):
     """Check real input joining/selection without importing any pretrained dependencies."""
     spec = cfg['offline_features']
     policy = spec['source_policy']
@@ -257,10 +310,13 @@ def pilot_plan(enriched_csv, eligibility_csv, cfg):
     if not enabled:
         raise ValueError('at least one active OMG modality is required')
     count = int(spec['pilot_sequences_per_partition'])
-    steps = int(spec['pilot_max_steps_per_sequence'])
-    if count < 1 or steps < 1:
+    raw_steps = spec['pilot_max_steps_per_sequence']
+    steps = None if raw_steps is None else int(raw_steps)
+    if count < 1 or (steps is not None and steps < 1):
         raise ValueError('pilot limits must be positive')
     groups = load_sequences(enriched_csv, eligibility_csv, policy, require_text='text' in enabled)
+    if source_split_candidate is not None:
+        groups = development_sequences(groups, source_split_candidate)
     selected = []
     for p in ('train','validation'):
         candidates = [(k, rows) for k, rows in groups.items()
@@ -269,7 +325,11 @@ def pilot_plan(enriched_csv, eligibility_csv, cfg):
         selected.extend(candidates[:count])
     if not selected:
         raise ValueError('no eligible local source media for pilot')
-    return selected, {'source_policy':policy, 'enabled_modalities':list(enabled),
+    return selected, {'source_policy':policy, 'experimental_partition_policy': (
+                          'candidate_source_disjoint_development_only' if source_split_candidate is not None
+                          else 'original_partition_pilot_includes_original_validation'),
+                      'source_split_candidate_sha256': (sha256(source_split_candidate) if source_split_candidate is not None else None),
+                      'enabled_modalities':list(enabled),
                       'max_steps_per_sequence':steps,
                       'sequences':[{'partition':key[0],'source_id':key[1],
                                     'sequence_id':key[2],'eligible_utterances':len(rows),
@@ -278,14 +338,15 @@ def pilot_plan(enriched_csv, eligibility_csv, cfg):
                                            'media_eligibility':sha256(eligibility_csv)}}
 
 
-def cache_pilot(enriched_csv, eligibility_csv, output_dir, cfg, backbone_factory=None):
+def cache_pilot(enriched_csv, eligibility_csv, output_dir, cfg, backbone_factory=None, source_split_candidate=None):
     """Build a few actual sequence caches; input rows are never modified."""
     spec = cfg['offline_features']
-    chosen, plan = pilot_plan(enriched_csv, eligibility_csv, cfg)
+    chosen, plan = pilot_plan(enriched_csv, eligibility_csv, cfg, source_split_candidate=source_split_candidate)
     policy = plan['source_policy']
     enabled = tuple(plan['enabled_modalities'])
     hz = float(cfg['temporal']['frequency_hz'])
-    max_steps = int(spec['pilot_max_steps_per_sequence'])
+    raw_max_steps = spec['pilot_max_steps_per_sequence']
+    max_steps = None if raw_max_steps is None else int(raw_max_steps)
     if not chosen:
         raise ValueError('no eligible local source media for pilot')
     backbone = backbone_factory(spec['models'],spec['device'],enabled) if backbone_factory else FrozenBackbones(spec['models'],spec['device'],enabled)
@@ -318,16 +379,26 @@ def cache_pilot(enriched_csv, eligibility_csv, output_dir, cfg, backbone_factory
     summary = {
         'schema_version':'1.0','stage':'phase2c_offline_feature_cache_pilot',
         'status':'feature_cache_only_no_training_windows',
-        'source_policy':policy,'enabled_modalities':list(enabled),
+        'source_policy':policy,'experimental_partition_policy':plan['experimental_partition_policy'],
+        'source_split_candidate_sha256':plan['source_split_candidate_sha256'],
+        'enabled_modalities':list(enabled),
         'excluded_modalities':[m for m in MODALITIES if m not in enabled],
         'model_ids':backbone.models,'feature_dims':backbone.dims,
         'sampling_frequency_hz':hz,'sequences':len(manifest),
         'by_partition':{p:sum(r['partition']==p for r in manifest) for p in ('train','validation')},
         'input_sha256':{'enriched':sha256(enriched_csv),'media_eligibility':sha256(eligibility_csv)},
         'manifest_sha256':sha256(manifest_path),
+        'visual_extractor_provenance': (
+            {'checkpoint_sha256': backbone.extractors['video'].checkpoint_sha256,
+             'preprocessing': backbone.extractors['video'].preprocessing,
+             'temporal_policy': 'single_frame_at_each_2hz_token_not_final_pooled_frames'}
+            if 'video' in enabled and hasattr(backbone, 'extractors') else None
+        ),
         'warnings':['Full-utterance text only becomes available at its end timestamp.',
-                    'If video is excluded, cache is a TWO-modality engineering pilot, not the final three-modality benchmark.',
-                    'AffectNet face-cropped video features remain pending checkpoint approval.',
+                    'If video is excluded, cache is a TWO-modality engineering pilot, not the final three-modality benchmark.'
+                    if 'video' not in enabled else
+                    'DAN visual cache is a SINGLE-FRAME 2Hz ENGINEERING PILOT; multi-frame pooling and detector coverage are not validated.',
+                    'Face detection misses are masked; do not assume all frames contain usable faces.',
                     'Feature masks describe extraction success and causal availability, not human-verified content alignment.',
                     'No labels, retrospective PCHIP interpolation or model training occur here.',
                     'Pilot feature caches are NOT final model-ready windows.']

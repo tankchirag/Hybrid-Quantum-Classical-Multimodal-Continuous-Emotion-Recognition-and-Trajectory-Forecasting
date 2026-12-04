@@ -100,6 +100,8 @@ Design Goals
 """
 
 from __future__ import annotations
+from models.encoders.feature_input_factory import build_feature_input, extract_from_batch
+
 
 from types import SimpleNamespace
 
@@ -637,13 +639,7 @@ class BaselineB3(nn.Module):
         # ==================================================
 
         self.extractors = (
-            MultimodalFeatureExtractorsV2(
-                embedding_dim=
-                self.embedding_dim,
-
-                modalities=
-                self.modalities,
-            )
+            build_feature_input(config=config, embedding_dim=self.embedding_dim, modalities=self.modalities)
         )
 
         # ==================================================
@@ -767,9 +763,7 @@ class BaselineB3(nn.Module):
         # ----------------------------------
 
         embeddings = (
-            self.extractors(
-                modalities
-            )
+            extract_from_batch(self.extractors, batch)
         )
 
         # ----------------------------------

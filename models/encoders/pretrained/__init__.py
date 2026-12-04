@@ -13,9 +13,9 @@ class FrozenBackbones:
             raise ValueError(f'Unsupported modalities: {sorted(unknown)}')
         self.models = {k: models[k] for k in self.enabled}
         self.extractors = {}
-        # Fail before downloading models if an unapproved visual model is selected.
+        # Visual checkpoint is strictly verified before inference.
         if 'video' in self.enabled:
-            AffectNetResNet18Extractor(models['video'], device=device)
+            self.extractors['video'] = AffectNetResNet18Extractor(models['video'], device=device)
         if 'audio' in self.enabled:
             self.extractors['audio'] = Wav2Vec2Extractor(models['audio'], device=device)
         if 'text' in self.enabled:

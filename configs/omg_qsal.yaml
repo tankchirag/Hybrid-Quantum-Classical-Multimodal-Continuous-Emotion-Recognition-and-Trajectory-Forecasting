@@ -1,0 +1,21 @@
+# OMG development pilot; references the existing CASE model architecture.
+# Does not edit the referenced CASE file and writes no checkpoint.
+run_type: one_optimizer_step_pilot
+model: qsal
+base_model_config: configs/case_qsal.yaml
+window_dir: datasets/omg_native_va_windows_dev_pilot_config_v2
+partition: train
+seed: 2026
+batch_size: 4
+require_missing_observation: true
+recognition_target_policy: last_observed_step
+missing_observation_encoding: learned
+optimizer:
+  name: adamw
+  lr: 0.0001
+  weight_decay: 0.0
+gradient_clip: 1.0
+loss:
+  alpha: 0.2
+  recognition_weight: 1.0
+  forecast_weight: 1.0
