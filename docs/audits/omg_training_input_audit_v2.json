@@ -1,0 +1,54 @@
+{
+  "audit": "omg_development_training_input_adapter",
+  "timestamp_utc": "2026-12-04T18:11:19.972854+00:00",
+  "window_dir": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "status": "PASS",
+  "benchmark_approval": false,
+  "model_forward_validated": false,
+  "partitions": [
+    {
+      "partition": "train",
+      "windows": 1517,
+      "T": 10,
+      "H": 10,
+      "feature_dims": {
+        "video": 512,
+        "audio": 768,
+        "text": 384
+      },
+      "observed_history_positions": {
+        "video": 13421,
+        "audio": 15170,
+        "text": 15065
+      },
+      "missing_history_positions": {
+        "video": 1749,
+        "audio": 0,
+        "text": 105
+      },
+      "adapter_validation": "PASS"
+    },
+    {
+      "partition": "validation",
+      "windows": 345,
+      "T": 10,
+      "H": 10,
+      "feature_dims": {
+        "video": 512,
+        "audio": 768,
+        "text": 384
+      },
+      "observed_history_positions": {
+        "video": 3294,
+        "audio": 3450,
+        "text": 3405
+      },
+      "missing_history_positions": {
+        "video": 156,
+        "audio": 0,
+        "text": 45
+      },
+      "adapter_validation": "PASS"
+    }
+  ]
+}
