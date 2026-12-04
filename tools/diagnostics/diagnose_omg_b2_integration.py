@@ -87,7 +87,51 @@ def run(args):
         collate_fn=omg_case_collate,
     )
 
-    batch = next(iter(loader))
+    # Select a reproducible batch that contains missing observations.
+    # Do not assume the first sequential batch has missing frames.
+    missing_index = None
+
+    for index in range(len(dataset)):
+        sample = dataset[index]
+
+        has_missing = any(
+            bool((~sample["inputs"][f"{m}_mask"]).any().item())
+            for m in ("video", "audio", "text")
+        )
+
+        if has_missing:
+            missing_index = index
+            break
+
+    if missing_index is None:
+        raise AssertionError(
+            "No missing-observation window exists in training partition"
+        )
+
+    selected_indices = [missing_index]
+
+    for index in range(len(dataset)):
+        if len(selected_indices) >= args.batch_size:
+            break
+
+        if index != missing_index:
+            selected_indices.append(index)
+
+    # Reuse the production DataLoader and collate implementation.
+    from torch.utils.data import Subset
+
+    selected_loader = DataLoader(
+        Subset(dataset, selected_indices),
+        batch_size=args.batch_size,
+        shuffle=False,
+        num_workers=0,
+        collate_fn=omg_case_collate,
+    )
+
+    batch = next(iter(selected_loader))
+
+    print("Selected dataset indices:", selected_indices)
+    print("Missing-observation sample index:", missing_index)
 
     assert not batch["continuous_labels"]
     assert not batch["discrete_labels"]

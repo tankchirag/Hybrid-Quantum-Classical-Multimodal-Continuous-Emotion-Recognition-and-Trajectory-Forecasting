@@ -1,0 +1,75 @@
+{
+  "audit": "omg_b2_full_model_integration",
+  "timestamp_utc": "2026-12-04T20:33:19.774672+00:00",
+  "config": "/hpc/home/chandrayan/projects/thesis-omg-phase2/configs/omg_b2_full_dev.yaml",
+  "window_dir": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "git_commit": "74bfd9d5d6df1d8d94e53c1914e2e9e141687d3e",
+  "status": "FULL_MODEL_FORWARD_PREFLIGHT_PASS",
+  "model": "BaselineB2",
+  "train_windows": 1517,
+  "batch_size": 2,
+  "device": "cpu",
+  "history_enabled": false,
+  "optimizer_coverage": {
+    "trainable_parameter_tensors": 154,
+    "optimizer_parameter_tensors": 154,
+    "missing_parameters": [],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": true
+  },
+  "output_shapes": {
+    "recognition": {
+      "continuous": {
+        "valence": [
+          2
+        ],
+        "arousal": [
+          2
+        ]
+      },
+      "discrete": {}
+    },
+    "forecasting": {
+      "continuous": {
+        "valence": [
+          2,
+          10
+        ],
+        "arousal": [
+          2,
+          10
+        ]
+      },
+      "discrete": {}
+    },
+    "encoder_outputs": [
+      2,
+      10,
+      256
+    ],
+    "decoder_outputs": [
+      2,
+      10,
+      256
+    ],
+    "tokens": [
+      2,
+      10,
+      3,
+      128
+    ],
+    "fused": [
+      2,
+      10,
+      256
+    ],
+    "history_state": "NoneType",
+    "history_enabled": "bool"
+  },
+  "missing_positions_tested": 5,
+  "hidden_feature_invariance": true,
+  "structural_attention_masking_verified": false,
+  "backward_and_loss_verified": false,
+  "training_approved": false
+}
