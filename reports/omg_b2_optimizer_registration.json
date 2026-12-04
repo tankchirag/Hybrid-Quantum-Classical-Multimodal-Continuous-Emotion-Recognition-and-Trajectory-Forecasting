@@ -1,0 +1,30 @@
+{
+  "audit": "omg_b2_optimizer_registration",
+  "timestamp_utc": "2026-12-04T20:16:45.527819+00:00",
+  "git_commit": "560bb6e4ebbae8e4a6893be346be3cfa0cb41640",
+  "seed": 2026,
+  "scope": "B2 concatenation fusion submodule",
+  "early_optimizer": {
+    "trainable_parameter_tensors": 4,
+    "optimizer_parameter_tensors": 2,
+    "missing_parameters": [
+      "to_transformer.bias",
+      "to_transformer.weight"
+    ],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": false
+  },
+  "corrected_optimizer": {
+    "trainable_parameter_tensors": 4,
+    "optimizer_parameter_tensors": 4,
+    "missing_parameters": [],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": true
+  },
+  "fusion_weight_updated": true,
+  "status": "SUBMODULE_TEST_PASS",
+  "full_model_verified": false,
+  "training_approved": false
+}
