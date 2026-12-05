@@ -32,7 +32,11 @@ export PYTHONUNBUFFERED=1
 echo "=== CASE-V2 FORECAST-ONLY ABLATION ==="
 echo "MODE=$MODE JOB=$SLURM_JOB_ID"
 date -Is
-git rev-parse HEAD
+if command -v git >/dev/null 2>&1; then
+    git rev-parse HEAD
+else
+    echo "NOTE: git unavailable on compute node; source commit recorded at submission."
+fi
 
 ARGS=()
 
