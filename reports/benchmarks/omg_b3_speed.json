@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "model": "b3",
+  "method_class": "BaselineB3",
+  "timestamp_utc": "2026-12-04T22:46:31.839761+00:00",
+  "git_commit": "e9c31cf6c867ededecb8dbca77e2871d890210c3",
+  "slurm_job_id": "12212",
+  "config": "/hpc/home/chandrayan/projects/thesis-omg-phase2/configs/omg_b3_full_dev.yaml",
+  "gpu": "NVIDIA RTX A6000",
+  "batch_size": 8,
+  "train_windows": 1517,
+  "validation_windows": 345,
+  "train_batches_per_epoch": 190,
+  "validation_batches_per_epoch": 44,
+  "warmup_train_steps": 1,
+  "measured_train_steps": 5,
+  "measured_validation_steps": 3,
+  "train_step": {
+    "median_seconds": 0.06210050894878805,
+    "mean_seconds": 0.06098736496642232,
+    "min_seconds": 0.056418712018057704,
+    "max_seconds": 0.0643518929136917,
+    "samples": 5
+  },
+  "validation_step": {
+    "median_seconds": 0.027753666043281555,
+    "mean_seconds": 0.026896519353613257,
+    "min_seconds": 0.022589663974940777,
+    "max_seconds": 0.03034622804261744,
+    "samples": 3
+  },
+  "train_loss_samples": [
+    4.331432342529297,
+    4.200932502746582,
+    4.072352409362793,
+    4.257315635681152,
+    4.270666122436523
+  ],
+  "validation_loss_samples": [
+    4.321557998657227,
+    4.417318344116211,
+    4.111588478088379
+  ],
+  "optimizer": {
+    "name": "adamw",
+    "lr": 0.0003,
+    "weight_decay": 1e-05
+  },
+  "scheduler": {
+    "name": "reduce_on_plateau",
+    "factor": 0.5,
+    "patience": 3,
+    "min_lr": 1e-06
+  },
+  "pqc": {
+    "enabled": true,
+    "num_qubits": 4,
+    "depth": 3,
+    "shots": null,
+    "backend": "default.qubit",
+    "diff_method": "backprop",
+    "encoding": "angle",
+    "entanglement": "strong"
+  },
+  "qsal": null,
+  "optimizer_coverage": {
+    "trainable_parameter_tensors": 157,
+    "optimizer_parameter_tensors": 157,
+    "missing_parameters": [],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": true
+  },
+  "estimated_training_seconds_per_epoch": 11.799096700269729,
+  "estimated_validation_seconds_per_epoch": 1.2211613059043884,
+  "estimated_train_plus_validation_seconds_per_epoch": 13.020258006174117,
+  "estimated_minutes_per_epoch": 0.21700430010290195,
+  "projected_epochs": 20,
+  "estimated_projected_hours": 0.07233476670096732,
+  "peak_cuda_memory_gib": 0.14976739883422852,
+  "estimate_excludes": [
+    "model and data initialization",
+    "validation metrics calculation",
+    "checkpoint serialization",
+    "scheduler and early-stopping overhead",
+    "SLURM queue time",
+    "run-to-run hardware contention"
+  ],
+  "held_out_test_access": false,
+  "scientific_training_run": false
+}
