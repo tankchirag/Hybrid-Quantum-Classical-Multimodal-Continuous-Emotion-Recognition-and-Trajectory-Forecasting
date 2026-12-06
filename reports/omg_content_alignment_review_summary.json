@@ -1,0 +1,29 @@
+{
+  "audit": "phase2b8_sampled_content_alignment_review",
+  "available_transcripts": 291,
+  "decisions_sha256": "faab5ecb971eeedb9dc5a9aa0b6919fd8d69af92be656fa822d0879ee87408a3",
+  "human_verdict_counts": {
+    "match": 25,
+    "mismatch": 0,
+    "uncertain": 1,
+    "unreviewed": 271
+  },
+  "limitations": [
+    "No sampled interval is semantically verified without a human review decision.",
+    "Even all-match sampled intervals never certify unsampled utterances or whole sources.",
+    "Transcript timestamps are utterance-level; word boundaries have not been independently aligned.",
+    "Do not promote this output to temporal_alignment_verified or use it as a final manifest.",
+    "Review queue includes source media paths and transcripts: keep it in protected local reports."
+  ],
+  "missing_transcripts": 6,
+  "review_queue_sha256": "b1a48d1935fef20b47eeab78be69889509928a2e1512545ee479adace076d08f",
+  "reviewed_samples": 26,
+  "sampled_intervals": 297,
+  "schema_version": "1.0",
+  "source_files": {
+    "eligibility_csv": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+    "enriched_csv": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+    "sampled_csv": "37b175ff6905aa6d1986ca68f4e3374bfc5d5f8750297851be29bcde44a190f4"
+  },
+  "unique_sources": 99
+}

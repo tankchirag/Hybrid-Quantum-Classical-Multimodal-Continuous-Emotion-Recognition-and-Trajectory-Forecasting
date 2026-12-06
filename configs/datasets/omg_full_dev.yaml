@@ -1,0 +1,84 @@
+# OMG FULL-DEVELOPMENT EXTRACT: derived from original OMG dataset config.
+# Development partitions only. Leave local test excluded.
+# None/null means full annotated media duration; finite integer means pilot cap.
+# ==========================================================
+# OMG-Emotion — Phase 2 dataset configuration
+# Central source of truth for OMG dataset-level preprocessing and audits.
+# Mirrors configs/datasets/case.yaml; model-specific settings stay in
+# configs/ and experimental settings in configs/experiments/.
+# This configuration DOES NOT approve a final OMG T/K/H/stride.
+# ==========================================================
+
+dataset:
+  name: omg_emotion
+  phase: 2
+  target_origin: retrospective_utterance_interpolation
+
+modalities:
+  video: true
+  audio: true
+  text: true
+
+continuous_labels:
+  - valence
+  - arousal
+
+# Reconstructed target grid; OMG native labels are utterance-level.
+temporal:
+  frequency_hz: 2.0
+
+# Existing tested Phase 2B-3 policy; algorithm still owns validation.
+reconstruction:
+  interpolation: pchip
+  anchors: utterance_midpoints
+  extrapolate: false
+  grouping: [partition, sequence_id]
+
+# Read-only Phase 2B-4 diagnostic, not model hyperparameter selection.
+trajectory_audit:
+  gap_threshold_seconds: 10.0
+  diagnostic_candidates:
+    - {name: short_40_10, observation_steps: 40, forecast_steps: 10, stride_steps: 1}
+    - {name: medium_60_20, observation_steps: 60, forecast_steps: 20, stride_steps: 1}
+    - {name: case_reference_120_20, observation_steps: 120, forecast_steps: 20, stride_steps: 1}
+    - {name: extended_120_40, observation_steps: 120, forecast_steps: 40, stride_steps: 1}
+
+# Protocol decision is pending media-aware and source-disjoint feasibility.
+windowing:
+  status: pending_audit
+  observation_steps: null
+  stored_label_history_steps: null
+  forecast_steps: null
+  stride_steps: null
+
+splits:
+  original_partition_field: partition
+  source_group_field: source_id
+  source_disjoint_protocol: pending_audit
+  # Audit choices only. Retain original partition metadata; quarantine conflicting rows.
+  diagnostic_source_policies:
+    - validation_priority
+    - train_priority
+
+reproducibility:
+  seed: 42
+
+
+# ==========================================================
+# Phase 2C — Offline multimodal feature extraction
+# Pilot configuration; not yet a finalized training protocol.
+# ==========================================================
+
+offline_features:
+  source_policy: validation_priority
+  device: cpu
+
+  pilot_sequences_per_partition: 1
+  pilot_max_steps_per_sequence: null
+
+  audio_context_seconds: 2.0
+
+  models:
+    video: D:/Datasets/pretrained_weights/affecnet7_epoch6_acc0.6569.pth
+    audio: facebook/wav2vec2-base-960h
+    text: sentence-transformers/all-MiniLM-L6-v2

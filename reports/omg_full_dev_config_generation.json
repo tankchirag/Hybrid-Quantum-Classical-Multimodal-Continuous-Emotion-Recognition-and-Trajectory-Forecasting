@@ -1,0 +1,86 @@
+{
+  "audit": "omg_full_development_configuration_generation",
+  "status": "PASS",
+  "training_approved": false,
+  "dataset": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "methods": [
+    {
+      "method": "b1",
+      "source": "configs/case_b1.yaml",
+      "source_sha256": "66c57e02a0480569aed085432ad0528fc7276c4e913fc5037bec8186241cd259",
+      "output": "configs/omg_b1_full_dev.yaml",
+      "output_sha256": "0a39653aae0ad06da90dc8c84fa9f79671652f81c1182bbc26047e5f131b17b5",
+      "status": "CONFIGURATION_VALIDATED",
+      "benchmark_approved": false,
+      "inherited_controls": [
+        "recognition_head",
+        "forecast_head",
+        "training",
+        "optimizer",
+        "scheduler",
+        "loss"
+      ]
+    },
+    {
+      "method": "b2",
+      "source": "configs/case_b2.yaml",
+      "source_sha256": "909ed42b35e041e62cf3806e508d61c9891455a46720b407dba36367567eb4b8",
+      "output": "configs/omg_b2_full_dev.yaml",
+      "output_sha256": "34f53987a0f67bf2fbf7664a73116658e6d0a80887bb4bbe84eddfcdbc32f65d",
+      "status": "CONFIGURATION_VALIDATED",
+      "benchmark_approved": false,
+      "inherited_controls": [
+        "recognition_head",
+        "forecast_head",
+        "training",
+        "optimizer",
+        "scheduler",
+        "loss"
+      ]
+    },
+    {
+      "method": "b3",
+      "source": "configs/case_b3.yaml",
+      "source_sha256": "38d9331643bd55b3820b425f386133b8c4c6fa7a116df132516628ade04cff20",
+      "output": "configs/omg_b3_full_dev.yaml",
+      "output_sha256": "8239508961d2af1d3d5e8372c3d93cc8f8ffab5e9b084f3330a904d6c0a2a740",
+      "status": "CONFIGURATION_VALIDATED",
+      "benchmark_approved": false,
+      "inherited_controls": [
+        "pqc",
+        "recognition_head",
+        "forecast_head",
+        "training",
+        "optimizer",
+        "scheduler",
+        "loss"
+      ]
+    },
+    {
+      "method": "qsal",
+      "source": "configs/case_qsal.yaml",
+      "source_sha256": "6c96186e67f2bbc3dd02be1ae5301f7d0d70f59e8c3fa627ebb76935268c4ee5",
+      "output": "configs/omg_qsal_full_dev.yaml",
+      "output_sha256": "e32999edd69857f411d817f5433282e2c172030f800d1d095f8e5af6ce177fdf",
+      "status": "CONFIGURATION_VALIDATED",
+      "benchmark_approved": false,
+      "inherited_controls": [
+        "qsal",
+        "recognition_head",
+        "forecast_head",
+        "training",
+        "optimizer",
+        "scheduler",
+        "loss"
+      ]
+    }
+  ],
+  "open_checks": [
+    "End-to-end observation-mask behavior",
+    "B2 lazy optimizer parameter registration",
+    "B1/B2/B3/QSAL forward and loss compatibility",
+    "Quantum-specific runtime and gradient integration",
+    "Full development training runner",
+    "Pretrained encoder checkpoint provenance"
+  ]
+}

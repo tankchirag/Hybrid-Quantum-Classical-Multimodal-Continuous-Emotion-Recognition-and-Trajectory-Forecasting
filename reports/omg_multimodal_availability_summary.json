@@ -1,0 +1,86 @@
+{
+  "audit": "phase2b6_transcript_media_source_availability",
+  "inputs": {
+    "canonical": {
+      "file": "reports\\omg_canonical_metadata.csv",
+      "sha256": "8224835a4b7bd2618ae37cd984e03876f8b994e7b165a2d59587cd249057f6bc"
+    },
+    "enriched_transcripts": {
+      "file": "reports\\omg_canonical_metadata_with_transcripts.csv",
+      "sha256": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8"
+    },
+    "media_eligibility": {
+      "file": "reports\\omg_utterance_media_eligibility.csv",
+      "sha256": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3"
+    }
+  },
+  "limitations": [
+    "Availability only, NOT temporally verified audiovisual or word-level transcript alignment.",
+    "A full utterance transcript must not be used before its end_time for causal forecasting.",
+    "No gap-aware candidate windows evaluated here; consult Phase 2B-5 for window counts.",
+    "No source transfers or changes to original partition metadata.",
+    "Not a final training manifest and not evidence of working feature extraction."
+  ],
+  "output_csv": "omg_multimodal_availability_by_sample.csv",
+  "output_csv_sha256": "2b3c232fb9f66903737b4bcd40f664d559068cab5be1b818a0c11dae51acb417",
+  "policies": {
+    "train_priority": {
+      "by_partition": {
+        "train": {
+          "basic_candidate_sequences": 142,
+          "basic_candidate_sources": 86,
+          "basic_three_modality_candidates": 1652,
+          "canonical_rows": 2442,
+          "retained_rows": 2442
+        },
+        "validation": {
+          "basic_candidate_sequences": 13,
+          "basic_candidate_sources": 13,
+          "basic_three_modality_candidates": 100,
+          "canonical_rows": 617,
+          "retained_rows": 225
+        }
+      },
+      "counts": {
+        "basic_availability_only": 1752,
+        "basic_three_modality_candidates": 1752,
+        "canonical_rows": 3059,
+        "missing_basic_media": 854,
+        "missing_media_and_text": 17,
+        "missing_transcript": 44,
+        "retained_rows": 2667,
+        "source_conflict_quarantined": 392
+      }
+    },
+    "validation_priority": {
+      "by_partition": {
+        "train": {
+          "basic_candidate_sequences": 84,
+          "basic_candidate_sources": 75,
+          "basic_three_modality_candidates": 994,
+          "canonical_rows": 2442,
+          "retained_rows": 1341
+        },
+        "validation": {
+          "basic_candidate_sequences": 33,
+          "basic_candidate_sources": 24,
+          "basic_three_modality_candidates": 337,
+          "canonical_rows": 617,
+          "retained_rows": 617
+        }
+      },
+      "counts": {
+        "basic_availability_only": 1331,
+        "basic_three_modality_candidates": 1331,
+        "canonical_rows": 3059,
+        "missing_basic_media": 572,
+        "missing_media_and_text": 18,
+        "missing_transcript": 37,
+        "retained_rows": 1958,
+        "source_conflict_quarantined": 1101
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "source_overlap_count": 23
+}

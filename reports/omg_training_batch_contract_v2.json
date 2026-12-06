@@ -1,0 +1,40 @@
+{
+  "audit": "omg_development_training_batch_contract",
+  "timestamp_utc": "2026-12-04T20:41:41.542773+00:00",
+  "git_commit": "eb70a055195c2f460600656d31216e6856ac1d7d",
+  "window_dir": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "recognition_policy": "last_observed_history_step",
+  "forecast_policy": "full_native_future_horizon",
+  "ground_truth_VA_predictor_history": false,
+  "test_partition_accessed": false,
+  "full_training_approved": false,
+  "status": "PASS",
+  "partitions": [
+    {
+      "partition": "train",
+      "windows": 1517,
+      "batches": 95,
+      "recognition_target_shape_per_dimension": "[B]",
+      "forecast_target_shape_per_dimension": "[B,10]",
+      "missing_observation_positions": {
+        "video": 1749,
+        "audio": 0,
+        "text": 105
+      },
+      "status": "PASS"
+    },
+    {
+      "partition": "validation",
+      "windows": 345,
+      "batches": 22,
+      "recognition_target_shape_per_dimension": "[B]",
+      "forecast_target_shape_per_dimension": "[B,10]",
+      "missing_observation_positions": {
+        "video": 156,
+        "audio": 0,
+        "text": 45
+      },
+      "status": "PASS"
+    }
+  ]
+}

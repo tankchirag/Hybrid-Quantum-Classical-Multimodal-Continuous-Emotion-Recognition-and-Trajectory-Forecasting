@@ -52,6 +52,30 @@ splits:
   original_partition_field: partition
   source_group_field: source_id
   source_disjoint_protocol: pending_audit
+  # Audit choices only. Retain original partition metadata; quarantine conflicting rows.
+  diagnostic_source_policies:
+    - validation_priority
+    - train_priority
 
 reproducibility:
   seed: 42
+
+
+# ==========================================================
+# Phase 2C — Offline multimodal feature extraction
+# Pilot configuration; not yet a finalized training protocol.
+# ==========================================================
+
+offline_features:
+  source_policy: validation_priority
+  device: cpu
+
+  pilot_sequences_per_partition: 1
+  pilot_max_steps_per_sequence: 80
+
+  audio_context_seconds: 2.0
+
+  models:
+    video: D:/Datasets/pretrained_weights/affecnet7_epoch6_acc0.6569.pth
+    audio: facebook/wav2vec2-base-960h
+    text: sentence-transformers/all-MiniLM-L6-v2

@@ -1,0 +1,149 @@
+{
+  "audit": "omg_model_training_readiness_preflight",
+  "timestamp_utc": "2026-12-04T20:13:49.023636+00:00",
+  "git_commit": "e23b7abcaec436d4e4916fdfdd0c0b27179711ed",
+  "configuration_status": "PASS",
+  "model_training_status": "NOT_YET_APPROVED",
+  "configurations": [
+    {
+      "method": "b1",
+      "config": "configs/omg_b1_full_dev.yaml",
+      "sha256": "0a39653aae0ad06da90dc8c84fa9f79671652f81c1182bbc26047e5f131b17b5",
+      "status": "CONFIGURATION_CHECK_PASS",
+      "epochs": 2,
+      "batch_size": 8,
+      "max_train_batches": 2,
+      "max_val_batches": 2,
+      "patience": 10,
+      "optimizer": {
+        "name": "adamw",
+        "lr": 0.0003,
+        "weight_decay": 1e-05
+      },
+      "scheduler": {
+        "name": "reduce_on_plateau",
+        "factor": 0.5,
+        "patience": 3,
+        "min_lr": 1e-06
+      },
+      "loss": {
+        "alpha": 0.2,
+        "recognition_weight": 1.0,
+        "forecast_weight": 1.0
+      },
+      "bounded_pilot_settings": true,
+      "training_approved": false
+    },
+    {
+      "method": "b2",
+      "config": "configs/omg_b2_full_dev.yaml",
+      "sha256": "34f53987a0f67bf2fbf7664a73116658e6d0a80887bb4bbe84eddfcdbc32f65d",
+      "status": "CONFIGURATION_CHECK_PASS",
+      "epochs": 100,
+      "batch_size": 8,
+      "max_train_batches": null,
+      "max_val_batches": null,
+      "patience": 15,
+      "optimizer": {
+        "name": "adamw",
+        "lr": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "scheduler": {
+        "name": "reduce_on_plateau",
+        "factor": 0.5,
+        "patience": 4,
+        "min_lr": 1e-06
+      },
+      "loss": {
+        "alpha": 0.2,
+        "recognition_weight": 1.0,
+        "forecast_weight": 1.0
+      },
+      "bounded_pilot_settings": false,
+      "training_approved": false
+    },
+    {
+      "method": "b3",
+      "config": "configs/omg_b3_full_dev.yaml",
+      "sha256": "8239508961d2af1d3d5e8372c3d93cc8f8ffab5e9b084f3330a904d6c0a2a740",
+      "status": "CONFIGURATION_CHECK_PASS",
+      "epochs": 2,
+      "batch_size": 8,
+      "max_train_batches": 2,
+      "max_val_batches": 2,
+      "patience": 10,
+      "optimizer": {
+        "name": "adamw",
+        "lr": 0.0003,
+        "weight_decay": 1e-05
+      },
+      "scheduler": {
+        "name": "reduce_on_plateau",
+        "factor": 0.5,
+        "patience": 3,
+        "min_lr": 1e-06
+      },
+      "loss": {
+        "alpha": 0.2,
+        "recognition_weight": 1.0,
+        "forecast_weight": 1.0
+      },
+      "bounded_pilot_settings": true,
+      "training_approved": false
+    },
+    {
+      "method": "qsal",
+      "config": "configs/omg_qsal_full_dev.yaml",
+      "sha256": "e32999edd69857f411d817f5433282e2c172030f800d1d095f8e5af6ce177fdf",
+      "status": "CONFIGURATION_CHECK_PASS",
+      "epochs": 2,
+      "batch_size": 8,
+      "max_train_batches": 2,
+      "max_val_batches": 2,
+      "patience": 10,
+      "optimizer": {
+        "name": "adamw",
+        "lr": 0.0003,
+        "weight_decay": 1e-05
+      },
+      "scheduler": {
+        "name": "reduce_on_plateau",
+        "factor": 0.5,
+        "patience": 3,
+        "min_lr": 1e-06
+      },
+      "loss": {
+        "alpha": 0.2,
+        "recognition_weight": 1.0,
+        "forecast_weight": 1.0
+      },
+      "bounded_pilot_settings": true,
+      "training_approved": false
+    }
+  ],
+  "b2_optimizer_preflight": {
+    "status": "OPTIMIZER_REGISTRATION_RISK_CONFIRMED",
+    "output_shape": [
+      2,
+      10,
+      256
+    ],
+    "optimizer_created_before_forward_missing_parameters": [
+      "to_transformer.weight",
+      "to_transformer.bias"
+    ],
+    "optimizer_created_after_forward_missing_parameters": [],
+    "recommended_action": "Initialize all lazy parameters before optimizer creation and add a complete-parameter-registration assertion",
+    "scope": "B2 fusion submodule only",
+    "full_B2_model_verified": false
+  },
+  "pending": [
+    "Full model construction and mask contract",
+    "Complete optimizer parameter registration",
+    "Recognition and forecasting shape/loss validation",
+    "B1/B3/QSAL quantum and classical forward/backward integration",
+    "Controlled GPU integration pilots",
+    "Encoder checkpoint provenance verification"
+  ]
+}

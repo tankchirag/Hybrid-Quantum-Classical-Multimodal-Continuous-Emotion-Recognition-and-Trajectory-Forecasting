@@ -1,0 +1,26 @@
+schema_version: 1
+
+experiment_id: omg_native_va_full_dev_candidate_v2
+
+stage: development_pilot
+
+source_split_policy: candidate_source_disjoint_development_only
+target_policy: retrospective_utterance_span_assignment_no_PCHIP
+input_policy: history_features_and_masks_only_no_VA_history_no_future_features
+
+inputs:
+  cache_manifest: omg_feature_cache_full_dev_v1/pilot_cache_manifest.csv
+  source_split_candidate: manifests/omg/candidate_v1/source_split_candidate.csv
+  enriched_csv: metadata/omg_canonical_metadata_with_transcripts.csv
+  eligibility_csv: metadata/omg_utterance_media_eligibility.csv
+
+windows:
+  T: 10
+  H: 10
+  K_input: 0
+  stride_steps: 1
+  sampling_hz: 2.0
+  min_valid_history_steps_per_modality: 5
+
+outputs:
+  directory: omg_native_va_windows_full_dev_candidate_v2

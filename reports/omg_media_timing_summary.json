@@ -1,0 +1,25 @@
+{
+  "audit": "phase2b7_media_temporal_integrity",
+  "clock_status_counts": {
+    "stream_clock_metadata_consistent": 99
+  },
+  "content_alignment_verified_count": 0,
+  "eligible_sources": 99,
+  "eligible_utterances": 2035,
+  "limitations": [
+    "Stream-clock metadata and sampled decode are diagnostics, not semantic source/annotation alignment.",
+    "ffmpeg exit 0 does not prove that the correct words or expressions were present.",
+    "Unseen intervals may have corruption; full-file decode was not performed.",
+    "No timing offset is applied and existing eligibility/target/split files are never modified.",
+    "All temporal_alignment_verified fields remain false until independently reviewed."
+  ],
+  "parameters": {
+    "decode_seconds": 0.5,
+    "max_clock_offset_seconds": 0.5,
+    "samples_per_source": 3
+  },
+  "sampled_decode_pass": 297,
+  "sampled_intervals": 297,
+  "schema_version": "1.0",
+  "source_eligibility_csv_sha256": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3"
+}

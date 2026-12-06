@@ -1,0 +1,44 @@
+{
+  "audit": "omg_cached_feature_projector_masking",
+  "timestamp_utc": "2026-12-04T19:49:42.205189+00:00",
+  "window_dir": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "partition": "train",
+  "sample_index": 20,
+  "seed": 2026,
+  "status": "PASS",
+  "results": [
+    {
+      "mode": "zero",
+      "status": "PASS",
+      "missing_positions_in_sample": {
+        "video": 5,
+        "audio": 0,
+        "text": 0
+      },
+      "hidden_feature_invariance": true
+    },
+    {
+      "mode": "learned",
+      "status": "PASS",
+      "missing_positions_in_sample": {
+        "video": 5,
+        "audio": 0,
+        "text": 0
+      },
+      "hidden_feature_invariance": true
+    }
+  ],
+  "verified_scope": [
+    "Projector consumes boolean observation masks",
+    "Missing raw feature values cannot alter projected output",
+    "Zero missing-observation encoding",
+    "Learned missing-observation embedding replacement"
+  ],
+  "not_verified": [
+    "B1/B2/B3/QSAL end-to-end mask semantics",
+    "Structural fusion or attention masking",
+    "Trainer loss and gradient integration",
+    "Benchmark readiness"
+  ],
+  "benchmark_approval": false
+}
