@@ -1,0 +1,248 @@
+{
+  "contract": "historical_full_record_normalized_v1",
+  "resampling_unit": "participant",
+  "bootstrap_draws": 10000,
+  "interpretation": "Descriptive for five development participants; model fit held fixed",
+  "contrasts": [
+    {
+      "candidate": "physiology_ridge_changes",
+      "reference": "physiology_ridge_hold_zero_change",
+      "task": "current_anchor_displacement",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": 0.00017565900214322336,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -0.00015740617078150582,
+      "maximum_group_difference": 0.0006185081947533647,
+      "descriptive_bootstrap_percentile_95": [
+        -6.983946915156283e-05,
+        0.0004211574734380096
+      ]
+    },
+    {
+      "candidate": "physiology_ridge_changes",
+      "reference": "physiology_ridge_hold_zero_change",
+      "task": "current_anchor_displacement",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": -4.775088852010077e-05,
+      "groups_with_lower_error": 1,
+      "minimum_group_difference": -0.0012193429343848247,
+      "maximum_group_difference": 0.00031538482436850677,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0006428630674009623,
+        0.00028131502228079377
+      ]
+    },
+    {
+      "candidate": "physiology_ridge_changes",
+      "reference": "blocked_rotate_ridge_changes",
+      "task": "current_anchor_displacement",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": 5.547116836691515e-05,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -0.00030191097709435233,
+      "maximum_group_difference": 0.00031703541089580806,
+      "descriptive_bootstrap_percentile_95": [
+        -0.00016700678705999105,
+        0.0002591539946679606
+      ]
+    },
+    {
+      "candidate": "physiology_ridge_changes",
+      "reference": "blocked_rotate_ridge_changes",
+      "task": "current_anchor_displacement",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": -0.0004075812164413896,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -0.0017891575429832551,
+      "maximum_group_difference": 0.00015702119953689138,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0011336683421416982,
+        8.108504037094167e-05
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "recognition",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": 0.030868721290820578,
+      "groups_with_lower_error": 1,
+      "minimum_group_difference": -0.004512491632241364,
+      "maximum_group_difference": 0.12709094385336903,
+      "descriptive_bootstrap_percentile_95": [
+        0.00031605985974737517,
+        0.08018133308857214
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "recognition",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": 0.0016091663014943317,
+      "groups_with_lower_error": 1,
+      "minimum_group_difference": -0.009822804475671187,
+      "maximum_group_difference": 0.005339995432457299,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0041966842412081914,
+        0.004983061789884671
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "forecast",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": 0.028545661273374788,
+      "groups_with_lower_error": 1,
+      "minimum_group_difference": -0.009013128565186428,
+      "maximum_group_difference": 0.12352229869835354,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0024911723438682505,
+        0.07693648657302017
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "forecast",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": 0.0021496704375917252,
+      "groups_with_lower_error": 1,
+      "minimum_group_difference": -0.008669788058997027,
+      "maximum_group_difference": 0.006964233215191712,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0034943521370656198,
+        0.005797442990395784
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": 0.00026272481691076114,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -0.0002332149881690386,
+      "maximum_group_difference": 0.0006413564199810647,
+      "descriptive_bootstrap_percentile_95": [
+        -5.5248989774645114e-05,
+        0.0005806986235961674
+      ]
+    },
+    {
+      "candidate": "video_phase_plus_physiology",
+      "reference": "video_phase_ridge_shortcut",
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": -7.35196696081427e-05,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -0.0012090259982593353,
+      "maximum_group_difference": 0.0003983035265680652,
+      "descriptive_bootstrap_percentile_95": [
+        -0.0006515892844681621,
+        0.00032588609547884174
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "recognition",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": -0.0343294553406843,
+      "groups_with_lower_error": 3,
+      "minimum_group_difference": -0.1913550605669584,
+      "maximum_group_difference": 0.11882376247294907,
+      "descriptive_bootstrap_percentile_95": [
+        -0.12332650337585646,
+        0.06278079044808801
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "recognition",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": -0.046237376615340074,
+      "groups_with_lower_error": 3,
+      "minimum_group_difference": -0.11106574586543418,
+      "maximum_group_difference": 0.0853270851574737,
+      "descriptive_bootstrap_percentile_95": [
+        -0.10938562777356986,
+        0.031123292153066685
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "forecast",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": -0.03442215880676535,
+      "groups_with_lower_error": 3,
+      "minimum_group_difference": -0.183180171058079,
+      "maximum_group_difference": 0.13459295325127796,
+      "descriptive_bootstrap_percentile_95": [
+        -0.1258672121530185,
+        0.06649409479221577
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "forecast",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": -0.05530594075152044,
+      "groups_with_lower_error": 3,
+      "minimum_group_difference": -0.16654209097615225,
+      "maximum_group_difference": 0.11817251905178058,
+      "descriptive_bootstrap_percentile_95": [
+        -0.14249453312482277,
+        0.04615434792828295
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "groups": 5,
+      "macro_mse_difference": -1.6420258686367095e-06,
+      "groups_with_lower_error": 3,
+      "minimum_group_difference": -7.597684051343159e-06,
+      "maximum_group_difference": 4.8031685215069175e-06,
+      "descriptive_bootstrap_percentile_95": [
+        -6.000562650603381e-06,
+        2.716510913329962e-06
+      ]
+    },
+    {
+      "candidate": "offline_b2_v2",
+      "reference": "offline_b2_v1",
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "groups": 5,
+      "macro_mse_difference": 3.5848564445357426e-06,
+      "groups_with_lower_error": 2,
+      "minimum_group_difference": -4.3472252919392156e-07,
+      "maximum_group_difference": 1.1443920241341332e-05,
+      "descriptive_bootstrap_percentile_95": [
+        2.930101808668647e-07,
+        7.733335347594703e-06
+      ]
+    }
+  ]
+}

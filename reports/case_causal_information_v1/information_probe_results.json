@@ -1,0 +1,14 @@
+{
+  "input_contract": "historical_full_record_normalized_v1",
+  "ridge_alpha": 100,
+  "normalization_fit": "train features only",
+  "observations_are_overlapping": true,
+  "validation_subjects": 5,
+  "train_subjects": 20,
+  "quantiles_selected_after_scoring_for_display_only": true,
+  "forecast_steps": 20,
+  "interval_seconds": 0.5,
+  "primary_change_reference": "zero displacement on identical development keys",
+  "anchor_contract": "current target used only for supervision, metrics and oracle diagnostics",
+  "blocked_control": "rotate training feature sequence within each subject/video, seed 42"
+}

@@ -1,0 +1,84 @@
+{
+  "status": "historical_only_preflight_pass",
+  "seed": 42,
+  "config_sha256": "8d4a145bb6ea1c2d97a31cdabc969f67b8102cc93c3f6f6e4741b620394780e9",
+  "causal_manifest_sha256": null,
+  "arms": {
+    "offline_v1": {
+      "trainable_parameters": 8215876,
+      "cpu_examples": 3,
+      "optimizer_registration": "pass"
+    },
+    "offline_v2": {
+      "trainable_parameters": 8123204,
+      "cpu_examples": 3,
+      "optimizer_registration": "pass"
+    }
+  },
+  "splits": {
+    "train": {
+      "historical_windows": 28400,
+      "matched_windows": 28400,
+      "retention_fractions_sorted": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matched_key_sha256": "54d410602cdb81ae64389667b19e313b956d74778c2cabfe747eb71836d1d29f",
+      "legacy_scalar_manifest_sha256": "c30d47c216862bf3403009a687b118e294d35222d059c816c871042b17bffa37",
+      "legacy_waveform_manifest_sha256": "3fcb46c02fd221d755547d0b7977df5652ae26c7c602732fcd4871449fba6155"
+    },
+    "validation": {
+      "historical_windows": 7100,
+      "matched_windows": 7100,
+      "retention_fractions_sorted": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matched_key_sha256": "9af5509d156fb2f3f795fcc371280c961350fb049d6352526b9ae648ea2c2e62",
+      "legacy_scalar_manifest_sha256": "f92079882135544fc1e1210377da9e7aa3d41c0ced52f1a17c0e5e9cf8a0c0b3",
+      "legacy_waveform_manifest_sha256": "133bbc96068b94d279c69008c6e76993e3dd65d8b3ee7b105f18afc0db843221"
+    }
+  },
+  "schedule": {
+    "1": {
+      "sha256": "a67b7ef17661bbd3b78b75d41e20b300d8497a86b411f38118130ce2b1ce3e69",
+      "batches": 3620
+    },
+    "2": {
+      "sha256": "243e5743956892fbc23d7ffe57ade966198c1a4305cf0cbf3c284227678bc720",
+      "batches": 3620
+    },
+    "3": {
+      "sha256": "d1253026ef771a25220917749d85b02cc1524fb34f046f6a2bb9ef50f3843b23",
+      "batches": 3620
+    }
+  },
+  "source_sha256": {
+    "training/case_causal_matched_b2.py": "a1f3fda515b9375025e97c835d89c2c2cbbc1b0e74c361b6a5feab41fc4f3b34",
+    "training/train_case_b2_fixed_mse_safe.py": "7f8a0fbbb8778c7b5e4f5cf65ed4710c79eee0a4721107cbde2f8827c39487fe",
+    "models/wrappers/case_v2_b2.py": "66ff898e2ea21070f80c17460c9af91a49b5149ebc5744b9671b7bad6a6cdf83",
+    "training/train_case_b2_fixed_no_history.py": "48e7132a5f43cc66cf61e4161c55623bf3261d8367a0a1994a7bdf192ba6f68f"
+  },
+  "device": "cpu"
+}

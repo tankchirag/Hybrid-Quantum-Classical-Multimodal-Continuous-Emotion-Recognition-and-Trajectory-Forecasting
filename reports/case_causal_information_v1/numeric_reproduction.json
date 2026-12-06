@@ -1,0 +1,16 @@
+{
+  "byte_identical_reports": [
+    "data_provenance.json",
+    "forecast_baseline_comparison.csv",
+    "forecast_displacement_metrics.csv",
+    "forecast_horizon_metrics.csv",
+    "historical_modality_distribution.csv",
+    "information_probe_results.json",
+    "replay/replay_baseline_comparison.csv",
+    "replay/replay_horizon_metrics.csv",
+    "replay/replay_provenance.json",
+    "replay/replay_subject_metrics.csv",
+    "subject_macro_metrics.csv"
+  ],
+  "historical_preflight_reproduced": true
+}

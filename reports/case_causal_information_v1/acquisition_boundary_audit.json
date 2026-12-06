@@ -1,0 +1,47 @@
+{
+  "status": "blocked",
+  "raw_recordings_opened": false,
+  "sealed_subject_paths_checked": false,
+  "candidate_raw_locations": [
+    {
+      "candidate_root_name": "raw",
+      "development_daq_paths_present": 0
+    },
+    {
+      "candidate_root_name": "datasets",
+      "development_daq_paths_present": 0
+    },
+    {
+      "candidate_root_name": "raw",
+      "development_daq_paths_present": 0
+    }
+  ],
+  "trusted_acquisition_manifest_supplied": false,
+  "legacy_sources": {
+    "train": {
+      "sha256": "3fcb46c02fd221d755547d0b7977df5652ae26c7c602732fcd4871449fba6155",
+      "subject_video_pairs": 160,
+      "candidate_windows": 28400
+    },
+    "validation": {
+      "sha256": "133bbc96068b94d279c69008c6e76993e3dd65d8b3ee7b105f18afc0db843221",
+      "subject_video_pairs": 40,
+      "candidate_windows": 7100
+    }
+  },
+  "legacy_timestamps": "derived 2 Hz frame ends on the retrospective aligned timeline",
+  "raw_timestamp_units_expected_by_existing_calibration": "seconds converted to milliseconds",
+  "raw_timestamp_units_verified_from_source_recordings": false,
+  "missing_or_unverified": [
+    "development DAQ files for the exact historical recordings and original DAQ clock",
+    "each participant/video acquisition start and end on the same DAQ clock",
+    "provenance for online availability of boundaries; retrospective labels are insufficient",
+    "timestamp synchronization and correspondence to the matched target/tick archives"
+  ],
+  "not_executed": [
+    "real support-age scan",
+    "coverage under maximum support age",
+    "causal dataset export",
+    "paired real normalization and resampling shifts"
+  ]
+}
