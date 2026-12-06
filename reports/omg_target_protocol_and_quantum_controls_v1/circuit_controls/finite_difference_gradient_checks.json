@@ -1,0 +1,98 @@
+{
+  "trainable": {
+    "output_variance": 0.1758672411510568,
+    "within_batch_output_variance": 0.17147474533411444,
+    "directions": {
+      "input": {
+        "autodiff": -0.7666052801552563,
+        "finite_difference": -0.7666052802446365,
+        "abs_error": 8.938016993198517e-11,
+        "gradient_norm": 3.750634730857565
+      },
+      "theta": {
+        "autodiff": 0.28140509300698124,
+        "finite_difference": 0.28140509303886674,
+        "abs_error": 3.1885494244932033e-11,
+        "gradient_norm": 2.964120309346594
+      },
+      "phi": {
+        "autodiff": 0.0037089081457024747,
+        "finite_difference": 0.003708908036248459,
+        "abs_error": 1.0945401572939883e-10,
+        "gradient_norm": 0.25796614241806604
+      }
+    }
+  },
+  "frozen": {
+    "output_variance": 0.1758672411510568,
+    "within_batch_output_variance": 0.17147474533411444,
+    "directions": {
+      "input": {
+        "autodiff": -0.7666052801552563,
+        "finite_difference": -0.7666052802446365,
+        "abs_error": 8.938016993198517e-11,
+        "gradient_norm": 3.750634730857565
+      },
+      "theta": {
+        "frozen": true
+      },
+      "phi": {
+        "frozen": true
+      }
+    }
+  },
+  "nonentangling": {
+    "output_variance": 0.4965905760874567,
+    "within_batch_output_variance": 0.49658773166892795,
+    "directions": {
+      "input": {
+        "autodiff": 0.4942827817548972,
+        "finite_difference": 0.4942827814824468,
+        "abs_error": 2.7245039557755035e-10,
+        "gradient_norm": 6.932319485734144
+      },
+      "theta": {
+        "autodiff": 0.27088598539806147,
+        "finite_difference": 0.2708859853595147,
+        "abs_error": 3.854677688153174e-11,
+        "gradient_norm": 5.646220047475301
+      },
+      "phi": {
+        "autodiff": 0.018896790998496026,
+        "finite_difference": 0.018896790937583674,
+        "abs_error": 6.09123515515897e-11,
+        "gradient_norm": 0.10987363270986422
+      }
+    }
+  },
+  "classical": {
+    "output_variance": 0.10672533293325913,
+    "within_batch_output_variance": 0.06264187156724281,
+    "directions": {
+      "input": {
+        "autodiff": 0.12593700430134241,
+        "finite_difference": 0.12593700430829635,
+        "abs_error": 6.953937425890899e-12,
+        "gradient_norm": 2.0677699148092645
+      },
+      "gain": {
+        "autodiff": 0.21032271429742994,
+        "finite_difference": 0.21032271428911284,
+        "abs_error": 8.317097011101282e-12,
+        "gradient_norm": 1.6931001367676157
+      },
+      "projection.weight": {
+        "autodiff": 0.43146548008970725,
+        "finite_difference": 0.4314654800885442,
+        "abs_error": 1.163069640597314e-12,
+        "gradient_norm": 4.450333439768599
+      },
+      "projection.bias": {
+        "autodiff": -0.5425757623422627,
+        "finite_difference": -0.5425757623411798,
+        "abs_error": 1.0829115382193777e-12,
+        "gradient_norm": 1.7307131700267882
+      }
+    }
+  }
+}

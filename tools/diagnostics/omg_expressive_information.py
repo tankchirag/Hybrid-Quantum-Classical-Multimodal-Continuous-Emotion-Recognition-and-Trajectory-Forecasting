@@ -106,7 +106,7 @@ class Split:
         return np.any(self.owner[:, 10:] != self.owner[:, 9:10], axis=1)
 
 
-def load_data(root, window_dir):
+def load_data(root, window_dir, *, observe=None):
     summary = read_json(window_dir / "summary.json")
     config = read_json(window_dir / "effective_config.json")
     effective = config["effective_configuration"]
@@ -179,6 +179,8 @@ def load_data(root, window_dir):
                     if (not np.array_equal(d[f"{m}_history"], frozen[f"{m}_features"][history_idx])
                             or not np.array_equal(d[f"{m}_mask"], frozen[f"{m}_mask"][history_idx])):
                         raise ValueError("Historical window features or masks differ from frozen cache")
+            if observe is not None:
+                observe(row["partition"], pair, t, utterances, labels, d)
             blocks = {m: feature_blocks(d[f"{m}_history"], d[f"{m}_mask"]) for m in MODS}
             masks = np.stack([d[f"{m}_mask"] for m in MODS], 1)
             keys = [(*pair, int(i), float(c)) for i, c in zip(starts, t[:, 9])]

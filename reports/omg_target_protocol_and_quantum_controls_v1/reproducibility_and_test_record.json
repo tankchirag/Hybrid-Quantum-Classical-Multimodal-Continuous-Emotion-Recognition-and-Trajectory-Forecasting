@@ -1,0 +1,26 @@
+{
+  "base_git_commit": "bfc6d0a7e608bbcbf2d49c8ab0b8d6ab555b0f3e",
+  "python": "3.13 existing project virtual environment",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "torch": "2.15.0+cu132",
+  "pennylane": "0.45.1",
+  "pytest": "9.2.0",
+  "cuda_visible_devices": "",
+  "test_selection": [
+    "tests/test_omg_*.py",
+    "tests/test_case_v2_*.py",
+    "tests/test_pretrained_encoders_compatibility.py"
+  ],
+  "passed": 177,
+  "failed": 0,
+  "exit_code": 0,
+  "elapsed_seconds": 6.12,
+  "byte_identical_matched_numeric_csvs": [
+    "horizons.csv",
+    "pooled.csv",
+    "source_groups.csv",
+    "strata.csv",
+    "train_source_cv.csv"
+  ]
+}
