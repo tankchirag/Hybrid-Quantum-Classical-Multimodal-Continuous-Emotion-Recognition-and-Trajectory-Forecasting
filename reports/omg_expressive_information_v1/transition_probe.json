@@ -1,0 +1,10 @@
+{
+  "target": "any different utterance owner after cutoff within 5 seconds",
+  "method": "clipped source-balanced ridge; history means and half-window contrasts",
+  "train_rate": 0.4871456822676335,
+  "validation_rate": 0.463768115942029,
+  "brier": 0.3509291631339616,
+  "training_rate_brier": 0.2492337611849178,
+  "source_macro_brier": 0.35752440614264597,
+  "training_rate_source_macro_brier": 0.24596856198608733
+}

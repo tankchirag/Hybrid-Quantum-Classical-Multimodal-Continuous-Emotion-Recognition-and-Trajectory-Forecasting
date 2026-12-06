@@ -1,0 +1,19 @@
+{
+  "protocol": "3 train-source-exclusive folds; source-macro MSE; seed 42",
+  "selection": {
+    "recognition": {
+      "design": "all",
+      "alpha": 1000,
+      "recognition": 0.09804210283149985,
+      "forecast": 0.10108267400619346
+    },
+    "forecast": {
+      "design": "all",
+      "alpha": 1000,
+      "recognition": 0.09804210283149985,
+      "forecast": 0.10108267400619346
+    }
+  },
+  "validation_used_for_selection": false,
+  "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31"
+}
