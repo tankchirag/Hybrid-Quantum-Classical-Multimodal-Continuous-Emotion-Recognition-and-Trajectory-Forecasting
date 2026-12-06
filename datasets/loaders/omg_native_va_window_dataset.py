@@ -49,7 +49,7 @@ class OMGNativeVAWindowDataset(Dataset):
                                  "cutoff_time", "start_index"}}.
     """
 
-    def __init__(self, window_dir: str | Path, partition: str, *, verify_hashes: bool = True):
+    def __init__(self, window_dir: str | Path, partition: str, *, verify_hashes: bool = True, verify_other_development_payloads: bool = True):
         if partition not in ("train", "validation"):
             raise ValueError("Only development train/validation partitions are permitted")
         self.root = Path(window_dir).resolve(strict=True)
@@ -95,6 +95,11 @@ class OMGNativeVAWindowDataset(Dataset):
             if sid in source_partition and source_partition[sid] != part:
                 raise ValueError("Source occurs in multiple development partitions")
             source_partition[sid] = part
+        for row in rows:
+            part = row["partition"]
+            sid = row["source_id"]
+            if part != partition and not verify_other_development_payloads:
+                continue
             filename = row["npz_path"]
             file_path = (self.root / filename).resolve(strict=True)
             if file_path.parent != self.root or file_path.suffix != ".npz":

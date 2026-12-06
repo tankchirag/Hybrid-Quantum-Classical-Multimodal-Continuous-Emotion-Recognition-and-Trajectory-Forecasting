@@ -1,0 +1,27 @@
+{
+  "cpu_production_overfit_and_optimizer_pass": [
+    "b1",
+    "b2",
+    "b3",
+    "qsal"
+  ],
+  "cpu_mask_and_weights_only_checkpoint_contract_pass": [
+    "b1",
+    "b2",
+    "b3",
+    "qsal",
+    "b2_residual",
+    "b2_zero_mask"
+  ],
+  "scientific_full_training_ready_methods": [],
+  "technical_gpu_review_candidates": [
+    "b1",
+    "b2",
+    "b3",
+    "qsal"
+  ],
+  "main_protocol": "native retrospective utterance EWE; PCHIP coverage-only sensitivity",
+  "scientific_recommendation": "defer full GPU runs until frozen inner-fold repeats against ridge and recognition hold",
+  "no_full_GPU_or_SLURM_jobs_launched": true,
+  "no_official_or_sealed_data_accessed": true
+}

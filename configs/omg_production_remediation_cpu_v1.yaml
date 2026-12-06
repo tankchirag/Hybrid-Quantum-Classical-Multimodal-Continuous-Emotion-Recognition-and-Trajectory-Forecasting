@@ -1,0 +1,12 @@
+seed: 42
+epochs: 3
+batch_size: 8
+max_windows_per_source: 5
+lr: 0.0003
+delta_weight: 1.0
+overfit_steps: 12
+arms:
+  b1: [direct]
+  b2: [legacy_ccc, direct, recognition, delta, residual, balanced, zero_mask]
+  b3: [direct]
+  qsal: [direct]

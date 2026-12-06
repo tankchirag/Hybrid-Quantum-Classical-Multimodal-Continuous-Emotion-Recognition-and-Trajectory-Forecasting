@@ -1,0 +1,245 @@
+{
+  "git_revision": "0ec36dd59a7e336be6e9b02719a4557db190979d",
+  "runner_sha256": "46f239f19fb46e82e3ec19f99cb3a5c2d3a13f6c67b2aab8ff42e6fc346a517c",
+  "protocol": {
+    "input_sha256": {
+      "cache_manifest": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+      "eligibility": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+      "enriched": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "source_split_candidate": "382042c837189b733c8455605dbb3e80a9e977893ce74d2812e6ce7ffb6d9939"
+    },
+    "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+    "targets": "native 2 Hz retrospective utterance EWE",
+    "history_steps": 10,
+    "forecast_steps": 10,
+    "seconds_per_step": 0.5
+  },
+  "recipe": {
+    "seed": 42,
+    "epochs": 3,
+    "batch_size": 8,
+    "max_windows_per_source": 5,
+    "lr": 0.0003,
+    "delta_weight": 1.0,
+    "overfit_steps": 12,
+    "arms": {
+      "b1": [
+        "direct"
+      ],
+      "b2": [
+        "legacy_ccc",
+        "direct",
+        "recognition",
+        "delta",
+        "residual",
+        "balanced",
+        "zero_mask"
+      ],
+      "b3": [
+        "direct"
+      ],
+      "qsal": [
+        "direct"
+      ]
+    }
+  },
+  "recipe_sha256": "3917729a0d09c42018891ba0e1b74acf501f2a8e839b7f215b434475f7faa705",
+  "training_sources": 33,
+  "inner_validation_sources": 17,
+  "training_windows": 135,
+  "inner_validation_windows": 74,
+  "deterministic": "manual seeds, deterministic data order, one CPU thread",
+  "outer_validation_used": false,
+  "arms": [
+    {
+      "method": "b1",
+      "arm": "direct",
+      "selected_epoch": 3,
+      "criterion": 0.4215244041988349,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 160,
+        "optimizer_parameter_tensors": 160,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "93f6cd9e7542068a63891a7d51a6ddffc1e87b40aaee7be20ee087a67da66a4e",
+      "elapsed_seconds": 11.671226287027821
+    },
+    {
+      "method": "b2",
+      "arm": "legacy_ccc",
+      "selected_epoch": 3,
+      "criterion": 0.37997459748936024,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.5602153489599
+    },
+    {
+      "method": "b2",
+      "arm": "direct",
+      "selected_epoch": 3,
+      "criterion": 0.40942659931807635,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.473140454967506
+    },
+    {
+      "method": "b2",
+      "arm": "recognition",
+      "selected_epoch": 3,
+      "criterion": 0.2072940448343998,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": false,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 9.024694652995095
+    },
+    {
+      "method": "b2",
+      "arm": "delta",
+      "selected_epoch": 3,
+      "criterion": 0.41967796213485953,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.455420412006788
+    },
+    {
+      "method": "b2",
+      "arm": "residual",
+      "selected_epoch": 3,
+      "criterion": 0.41515673045804485,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.463936669984832
+    },
+    {
+      "method": "b2",
+      "arm": "balanced",
+      "selected_epoch": 3,
+      "criterion": 0.43209349232891386,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.499634056002833
+    },
+    {
+      "method": "b2",
+      "arm": "zero_mask",
+      "selected_epoch": 3,
+      "criterion": 0.4095680510024252,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 151,
+        "optimizer_parameter_tensors": 151,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "elapsed_seconds": 11.461454592063092
+    },
+    {
+      "method": "b3",
+      "arm": "direct",
+      "selected_epoch": 2,
+      "criterion": 0.4207229407779628,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 157,
+        "optimizer_parameter_tensors": 157,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "57654435b83188438e270f921e6722222d96d155297c832a94664e4331490aaa",
+      "elapsed_seconds": 13.334372880985029
+    },
+    {
+      "method": "qsal",
+      "arm": "direct",
+      "selected_epoch": 2,
+      "criterion": 0.44106324025173405,
+      "criterion_definition": "sum of global source-macro VA MSE over supervised tasks",
+      "interpretable_forecast": true,
+      "optimizer": {
+        "trainable_parameter_tensors": 156,
+        "optimizer_parameter_tensors": 156,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "elapsed_device": "cpu",
+      "source_config_sha256": "d1ed2ebccf07edf7d53d4281d92016de9bd3a990cb50f022f79a563acc10183e",
+      "elapsed_seconds": 17.875343667925335
+    }
+  ]
+}
