@@ -22,17 +22,17 @@ class AffectNetResNet18Extractor:
     dim = 512
 
     def __init__(self, model_id, device="cpu"):
+        path = Path(model_id)
+        if not path.is_file():
+            raise RuntimeError(
+                f"DAN AffectNet-7 checkpoint required, but missing: {path}. "
+                "Set offline_features.models.video to a local checkpoint path."
+            )
+
         import cv2
         import torch
         from torch import nn
         from torchvision.models import resnet18
-
-        path = Path(model_id)
-        if not path.is_file():
-            raise FileNotFoundError(
-                f"DAN AffectNet-7 checkpoint required, but missing: {path}. "
-                "Set offline_features.models.video to a local checkpoint path."
-            )
         self.checkpoint_sha256 = self._sha256(path)
         checkpoint = torch.load(str(path), map_location="cpu", weights_only=True)
         if not isinstance(checkpoint, dict) or not isinstance(checkpoint.get("model_state_dict"), dict):

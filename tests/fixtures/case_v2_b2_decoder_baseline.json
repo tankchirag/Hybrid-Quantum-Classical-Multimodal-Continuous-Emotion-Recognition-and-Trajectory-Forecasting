@@ -1,0 +1,112 @@
+{
+  "experiment": {
+    "name": "case_controlled_b2_v2",
+    "description": "B2 fixed fusion projection optimizer membership; physiology-only current-time recognition and 20-step forecasting ablation"
+  },
+  "dataset": {
+    "name": "case",
+    "type": "disk",
+    "config_path": "configs/datasets/case.yaml",
+    "root_dir": "datasets/case_processed",
+    "train_split": "train",
+    "val_split": "val",
+    "test_split": "test",
+    "discrete_cardinalities": {}
+  },
+  "modalities": {
+    "ecg": true,
+    "bvp": true,
+    "gsr": true,
+    "rsp": true,
+    "skt": true,
+    "emg_zygo": true,
+    "emg_coru": true,
+    "emg_trap": true
+  },
+  "continuous_labels": [
+    "valence",
+    "arousal"
+  ],
+  "discrete_labels": [],
+  "recognition": {
+    "enabled": true
+  },
+  "forecasting": {
+    "enabled": true,
+    "horizon": 20,
+    "forecast_horizon": 20,
+    "allow_target_prefix_slicing": true
+  },
+  "history": {
+    "enabled": false,
+    "history_length": 120,
+    "use_continuous_history": true,
+    "use_discrete_history": false,
+    "source": "ground_truth",
+    "future_inference_source": "prediction"
+  },
+  "history_encoder": {
+    "enabled": false,
+    "type": "gru",
+    "auto_scale": true,
+    "ratio": 4,
+    "hidden_dim": null,
+    "num_layers": 2,
+    "history_dropout": 0.2,
+    "injection_point": "post_fusion"
+  },
+  "model": {
+    "name": "case_b2",
+    "emb_dim": 128,
+    "fusion_dim": 64,
+    "transformer_dim": 256,
+    "num_heads": 4,
+    "num_layers": 4,
+    "dropout": 0.15
+  },
+  "recognition_head": {
+    "enabled": true
+  },
+  "forecast_head": {
+    "enabled": true
+  },
+  "training": {
+    "batch_size": 8,
+    "epochs": 3,
+    "patience": 15,
+    "gradient_clip": 0.5,
+    "max_train_batches": null,
+    "max_val_batches": null
+  },
+  "optimizer": {
+    "name": "adamw",
+    "lr": 0.0001,
+    "weight_decay": 0.0001
+  },
+  "scheduler": {
+    "name": "reduce_on_plateau",
+    "factor": 0.5,
+    "patience": 4,
+    "min_lr": 1e-06
+  },
+  "loss": {
+    "alpha": 0.2,
+    "recognition_weight": 1.0,
+    "forecast_weight": 1.0,
+    "method": "mse_only"
+  },
+  "runtime": {
+    "device": "cuda",
+    "deterministic": true,
+    "seed": 42,
+    "cuda_determinism_policy": "warn_only_unsupported_ops"
+  },
+  "logging": {
+    "run_dir": "runs/test_case_v2_decoder_depth",
+    "save_best_only": true,
+    "save_history": true,
+    "save_config": true,
+    "log_interval": 20
+  },
+  "validation_selection": "global_sum_of_channel_mse_all_windows"
+}

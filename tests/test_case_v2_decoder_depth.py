@@ -11,9 +11,10 @@ from training.train_case_v2_b2_decoder_depth import (
 )
 
 
-BASELINE = Path(
-    "runs/case_v2/controlled_b2/training/v2/fold_01/"
-    "20261204_221223_151542/config_used.json"
+BASELINE = (
+    Path(__file__).resolve().parent
+    / "fixtures"
+    / "case_v2_b2_decoder_baseline.json"
 )
 
 
