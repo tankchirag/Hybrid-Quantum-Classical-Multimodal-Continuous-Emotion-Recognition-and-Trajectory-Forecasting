@@ -158,7 +158,7 @@ def joint(stats, field):
 
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
-        seed=42,deadline=None):
+        seed=42,deadline=None,*,metric_fn=metrics):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
@@ -228,7 +228,7 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
             pred,truth = collect(ds,rows,domain,model)
             if not all(np.isfinite(p).all() for p in pred):
                 raise FloatingPointError("Nonfinite split predictions")
-            evaluations[name] = metrics(pred,truth,groups)
+            evaluations[name] = metric_fn(pred,truth,groups)
         field = "mse" if domain=="case" else "group_macro_mse"
         if arm=="recognition":
             criterion = sum(evaluations["held"]["recognition"][c][field] for c in ("valence","arousal"))
@@ -254,7 +254,7 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
                                    "optimizer_registration":coverage,"gpu_peak_bytes":torch.cuda.max_memory_allocated()})
 
 
-def references(domain,train,val,fit_rows,inner_rows,fit_groups,val_groups):
+def references(domain,train,val,fit_rows,inner_rows,fit_groups,val_groups,*,metric_fn=metrics):
     x,(r,f) = collect(train,fit_rows,domain)
     z,(now,future) = collect(val,inner_rows,domain)
     mean = np.broadcast_to(r.mean(0),now.shape),np.broadcast_to(f.mean((0,1)),future.shape)
@@ -264,7 +264,7 @@ def references(domain,train,val,fit_rows,inner_rows,fit_groups,val_groups):
     matched = {"mean":mean,"ridge":(rr,rf),
                "ridge_hold":(rr,np.broadcast_to(rr[:,None],future.shape)),
                "privileged_evaluation_oracle":(now,np.broadcast_to(now[:,None],future.shape))}
-    return {name:metrics(pred,(now,future),val_groups) for name,pred in matched.items()}
+    return {name:metric_fn(pred,(now,future),val_groups) for name,pred in matched.items()}
 
 
 def identity(rows, keys, groups):

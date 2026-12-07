@@ -1,0 +1,9 @@
+{
+  "protocol": "final-multiseed-v1",
+  "seeds": [42, 43, 44],
+  "methods": ["b1", "b2", "b3", "qsal"],
+  "batch_size": 8,
+  "objective": "direct joint MSE",
+  "omg": {"epochs": 12, "arm_seconds": 1800, "selection": "source-macro joint MSE", "split_seed": 42, "window_cap_per_source": 128, "decoded_cache_shards": 64},
+  "case": {"epochs": 3, "arm_seconds": 10800, "selection": "pooled joint MSE", "fold": 1, "full_window_coverage": true, "retrospective": true}
+}
