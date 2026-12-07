@@ -103,6 +103,23 @@ def publish(private,out):
                     if len(b)==len(model):
                         effects.append({"method":method,"task":task,"channel":channel,"reference":name,
                                         "seed":"mean","seed_count":len(model),**aggregate_group_effects(model,b)})
+    for method in protocol["methods"]:
+        terms=[(task,c) for task in LEVELS for c in CHANNELS]
+        seed_scores={}
+        for seed in protocol["seeds"]:
+            cells=[grouped.get((method,seed,task,c)) for task,c in terms]
+            if all(cell is not None for cell in cells):
+                seed_scores[seed]=np.sum([cell["anonymous_group_mse"] for cell in cells],axis=0)
+        if not seed_scores:
+            continue
+        for baseline in ("mean","ridge"):
+            base=np.sum([refs[baseline][task][c]["anonymous_group_mse"] for task,c in terms],axis=0)
+            for seed,values in seed_scores.items():
+                effects.append({"method":method,"task":"joint_level","channel":"va",
+                                "reference":baseline,"seed":seed,**paired_interval(values,base)})
+            effects.append({"method":method,"task":"joint_level","channel":"va",
+                            "reference":baseline,"seed":"mean","seed_count":len(seed_scores),
+                            **aggregate_group_effects(list(seed_scores.values()),[base]*len(seed_scores))})
     csv_out(out/"learning_curves.csv",curves)
     csv_out(out/"selected_metrics.csv",selected)
     csv_out(out/"horizons.csv",horizons)
