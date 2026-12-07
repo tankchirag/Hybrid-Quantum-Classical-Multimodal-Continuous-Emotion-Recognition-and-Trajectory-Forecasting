@@ -1,0 +1,338 @@
+{
+  "CASE_historical": {
+    "architecture_results": {
+      "b1": {
+        "forward_and_backward_cpu_seconds": 0.2323149519506842,
+        "largest_fusion_tensor_gradient_norm": 1.499501347541809,
+        "trainable_scalars": 8117956,
+        "weights_MiB": 30.967544555664062,
+        "fp32_adamw_parameter_gradient_moments_lower_bound_MiB": 123.87017822265625,
+        "excludes_activations_and_simulator_workspace": true
+      },
+      "b2": {
+        "forward_and_backward_cpu_seconds": 0.0882451192010194,
+        "largest_fusion_tensor_gradient_norm": 4.264684677124023,
+        "trainable_scalars": 8215876,
+        "weights_MiB": 31.341079711914062,
+        "fp32_adamw_parameter_gradient_moments_lower_bound_MiB": 125.36431884765625,
+        "excludes_activations_and_simulator_workspace": true
+      },
+      "b3": {
+        "forward_and_backward_cpu_seconds": 0.10676533705554903,
+        "largest_fusion_tensor_gradient_norm": 0.47236302495002747,
+        "trainable_scalars": 7930592,
+        "weights_MiB": 30.2528076171875,
+        "fp32_adamw_parameter_gradient_moments_lower_bound_MiB": 121.01123046875,
+        "excludes_activations_and_simulator_workspace": true
+      },
+      "qsal": {
+        "forward_and_backward_cpu_seconds": 0.19274473912082613,
+        "largest_fusion_tensor_gradient_norm": 2.964547634124756,
+        "trainable_scalars": 7979089,
+        "weights_MiB": 30.437808990478516,
+        "fp32_adamw_parameter_gradient_moments_lower_bound_MiB": 121.75123596191406,
+        "excludes_activations_and_simulator_workspace": true
+      }
+    },
+    "sample_count": 1,
+    "history": 120,
+    "forecast": 20,
+    "seconds_per_step": 0.5,
+    "representation": "offline historical CASE-V1 scalar, eight physiological channels",
+    "domain": "subject-disjoint retrospective CASE",
+    "sealed_subject_access": false,
+    "folds": [
+      {
+        "fold": 1,
+        "training_subject_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "validation_subject_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+        "train_file_count": 160,
+        "train_manifest_sha256": "c30d47c216862bf3403009a687b118e294d35222d059c816c871042b17bffa37",
+        "validation_file_count": 40,
+        "validation_manifest_sha256": "f92079882135544fc1e1210377da9e7aa3d41c0ced52f1a17c0e5e9cf8a0c0b3"
+      },
+      {
+        "fold": 2,
+        "training_subject_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "validation_subject_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+        "train_file_count": 160,
+        "train_manifest_sha256": "5e3fcb73a2b69d5d6487646777b95b98bafa7cc34e658b774d9cb8b4d70ae7a7",
+        "validation_file_count": 40,
+        "validation_manifest_sha256": "a05e202ea0830a462b9f6e48bbf82a0bb1fa92c4497a43ed716d91c57ae96bc8"
+      },
+      {
+        "fold": 3,
+        "training_subject_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "validation_subject_ids": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+        "train_file_count": 160,
+        "train_manifest_sha256": "b3f6f98158918761a2e3c2a1fe9a7ad5ef99b4588893a266e8c3755e3ec390b3",
+        "validation_file_count": 40,
+        "validation_manifest_sha256": "52b17a98e4b83bfe5e17524ffbc128438ad1cc023f2fe6b13af769debdb3a0a1"
+      },
+      {
+        "fold": 4,
+        "training_subject_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "validation_subject_ids": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+        "train_file_count": 160,
+        "train_manifest_sha256": "5d845d01c7b01963a02a80fe46f9c86314a08e75fb1018ad797946a39c2d2c4d",
+        "validation_file_count": 40,
+        "validation_manifest_sha256": "6b1da30f5a2f984045934393cbaba3a5e8d23ef4f7afd7b709416cdcc7d00201"
+      },
+      {
+        "fold": 5,
+        "training_subject_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "validation_subject_ids": [
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+        "train_file_count": 160,
+        "train_manifest_sha256": "30d5f4a9a81b69fd1bb5e614532fc7c7dddc90772bc6b1f4c8869acf78ff2dda",
+        "validation_file_count": 40,
+        "validation_manifest_sha256": "d1667093d87874fef3ca34594c991542942f9945dfcda8d01e0006fe5235a75b"
+      }
+    ],
+    "waveform_note": "CASE-V2 waveform wrapper is verified for B2 only. The four-method matrix uses scalar V1."
+  },
+  "OMG_native": {
+    "architecture_results": {
+      "b1": {
+        "architecture": "b1",
+        "arm": "direct",
+        "forced_missing_per_modality": true,
+        "masked_value_invariance": true,
+        "strict_weights_only_in_memory_round_trip": true,
+        "residual_initial_equals_recognition_hold": null,
+        "trainable_scalars": 7844804,
+        "trainable_fp32_adamw_floor_MiB": 119.70220947265625,
+        "cpu_two_example_roundtrip_seconds": 0.2724082819186151,
+        "previous_overfit_armed_elapsed_seconds": 11.671226287027821,
+        "circuit_gradient_and_update": {},
+        "wrapper_source": "models/wrappers/baseline_b1.py"
+      },
+      "b2": {
+        "architecture": "b2",
+        "arm": "direct",
+        "forced_missing_per_modality": true,
+        "masked_value_invariance": true,
+        "strict_weights_only_in_memory_round_trip": true,
+        "residual_initial_equals_recognition_hold": null,
+        "trainable_scalars": 7860804,
+        "trainable_fp32_adamw_floor_MiB": 119.94635009765625,
+        "cpu_two_example_roundtrip_seconds": 0.1934330149088055,
+        "previous_overfit_armed_elapsed_seconds": 11.473140454967506,
+        "circuit_gradient_and_update": {},
+        "wrapper_source": "models/wrappers/baseline_b2.py"
+      },
+      "b3": {
+        "architecture": "b3",
+        "arm": "direct",
+        "forced_missing_per_modality": true,
+        "masked_value_invariance": true,
+        "strict_weights_only_in_memory_round_trip": true,
+        "residual_initial_equals_recognition_hold": null,
+        "trainable_scalars": 7729680,
+        "trainable_fp32_adamw_floor_MiB": 117.945556640625,
+        "cpu_two_example_roundtrip_seconds": 0.23281714785844088,
+        "previous_overfit_armed_elapsed_seconds": 13.334372880985029,
+        "circuit_gradient_and_update": {
+          "fusion.pqc.theta": {
+            "max_gradient_norm": 0.0028526040259748697,
+            "max_parameter_update": 0.002005539834499359
+          },
+          "fusion.pqc.phi": {
+            "max_gradient_norm": 5.101531860418618e-05,
+            "max_parameter_update": 0.0014867773279547691
+          }
+        },
+        "wrapper_source": "models/wrappers/baseline_b3.py"
+      },
+      "qsal": {
+        "architecture": "qsal",
+        "arm": "direct",
+        "forced_missing_per_modality": true,
+        "masked_value_invariance": true,
+        "strict_weights_only_in_memory_round_trip": true,
+        "residual_initial_equals_recognition_hold": null,
+        "trainable_scalars": 7788497,
+        "trainable_fp32_adamw_floor_MiB": 118.84303283691406,
+        "cpu_two_example_roundtrip_seconds": 0.33300283807329834,
+        "previous_overfit_armed_elapsed_seconds": 17.875343667925335,
+        "circuit_gradient_and_update": {
+          "fusion.q_pqc.theta": {
+            "max_gradient_norm": 0.0007528795395046473,
+            "max_parameter_update": 0.0020382627844810486
+          },
+          "fusion.q_pqc.phi": {
+            "max_gradient_norm": 2.816610322042834e-05,
+            "max_parameter_update": 0.0013546273112297058
+          },
+          "fusion.k_pqc.theta": {
+            "max_gradient_norm": 0.0007405544747598469,
+            "max_parameter_update": 0.0017744973301887512
+          },
+          "fusion.k_pqc.phi": {
+            "max_gradient_norm": 1.964679904631339e-05,
+            "max_parameter_update": 0.0015750005841255188
+          },
+          "fusion.v_pqc.theta": {
+            "max_gradient_norm": 0.004188706167042255,
+            "max_parameter_update": 0.0020729675889015198
+          },
+          "fusion.v_pqc.phi": {
+            "max_gradient_norm": 0.0001852697168942541,
+            "max_parameter_update": 0.0018273741006851196
+          }
+        },
+        "wrapper_source": "models/wrappers/qsal.py"
+      }
+    },
+    "history": 10,
+    "forecast": 10,
+    "seconds_per_step": 0.5,
+    "representation": "frozen cached video/audio/text",
+    "outer_payloads_read": false,
+    "inherited_audit_sha256": "32bc7b2dfb8029812748be10a568eb684f56bdcbc2a1ab68137b4772133426ff"
+  },
+  "CASE_prospective": {
+    "training_ready": false,
+    "blocker": "original DAQ and acquisition timing unavailable"
+  },
+  "full_training_executed": false
+}

@@ -215,7 +215,7 @@ def summarize_epoch(model, loader, owners, device):
     }
 
 
-def run_arm(method, arm, cfg, recipe, ds, fit, inner, owners, device, save_dir=None):
+def run_arm(method, arm, cfg, recipe, ds, fit, inner, owners, device, save_dir=None, *, on_selected=None):
     torch.manual_seed(recipe["seed"])
     loader = make_loader(ds,fit,recipe["batch_size"],recipe["seed"])
     initial = copy_batch(next(iter(loader)),device)
@@ -259,6 +259,8 @@ def run_arm(method, arm, cfg, recipe, ds, fit, inner, owners, device, save_dir=N
         if best is None or value < best[0]:
             best = (value,epoch)
             details = [va,h,g,s]
+            if on_selected is not None:
+                on_selected(epoch,model,val,pred)
             if save_dir is not None:
                 torch.save({"model":model.state_dict(),"method":method,"arm":arm,"epoch":epoch,
                             "criterion":value}, save_dir/"best.pt")
@@ -309,7 +311,7 @@ def run(args):
     torch.set_num_threads(1)
     ds = OMGNativeVAWindowDataset(args.window_dir,"train",verify_hashes=True,verify_other_development_payloads=False)
     groups = np.array([item[2] for item in ds.items])
-    inner_mask = group_folds(groups, seed=recipe["seed"])[0]
+    inner_mask = group_folds(groups, seed=recipe.get("split_seed",recipe["seed"]))[0]
     fit_groups, inner_groups = set(groups[~inner_mask]),set(groups[inner_mask])
     fit = rows_for(ds,fit_groups,recipe["max_windows_per_source"])
     inner = rows_for(ds,inner_groups,recipe["max_windows_per_source"])

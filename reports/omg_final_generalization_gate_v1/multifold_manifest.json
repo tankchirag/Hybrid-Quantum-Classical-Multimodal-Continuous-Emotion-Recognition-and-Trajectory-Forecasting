@@ -1,0 +1,91 @@
+{
+  "only_original_training_payloads_read": true,
+  "folds": [
+    {
+      "fold": 1,
+      "fit_sources": 33,
+      "inner_sources": 17,
+      "fit_windows": 135,
+      "inner_windows": 74,
+      "fit_key_sha256": "a4b7f392d0535257575f1fab53a5f27bd4d87985e535f2c7658fb404626fedc8",
+      "inner_key_sha256": "912497fe5dec32e5a4cda5b1a87b9a6dca5559f028d6f8787f385cf3cd03dafa"
+    },
+    {
+      "fold": 2,
+      "fit_sources": 33,
+      "inner_sources": 17,
+      "fit_windows": 129,
+      "inner_windows": 80,
+      "fit_key_sha256": "3b596f50205824032232e1cd281fafe244c35b48df765074ae4f3187a0bba458",
+      "inner_key_sha256": "c565172a522da85619677f5f0745878aaf9a3906b8d6ba33f14dbc00681b8c8d"
+    },
+    {
+      "fold": 3,
+      "fit_sources": 34,
+      "inner_sources": 16,
+      "fit_windows": 154,
+      "inner_windows": 55,
+      "fit_key_sha256": "e3ea715e8790e0d28e4ec44e2a23972bd590e9be07e31a40bf3fea2637edc315",
+      "inner_key_sha256": "8a332ee90692f2dbba69cd470dd5ddbbd12f5bd4c808d887abce2b4be5df6581"
+    }
+  ],
+  "recipe": {
+    "seed": 42,
+    "split_seed": 42,
+    "folds": 3,
+    "epochs": 3,
+    "batch_size": 8,
+    "max_windows_per_source": 5,
+    "lr": 0.0003,
+    "delta_weight": 1.0,
+    "arms": {
+      "b2": [
+        "direct",
+        "legacy_ccc",
+        "recognition"
+      ]
+    }
+  },
+  "recipe_sha256": "fed430a0657e5cc95cac89fe9cf1f310e1f7a1d14419f50771c5bef99a3579ed",
+  "data": {
+    "input_sha256": {
+      "cache_manifest": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+      "eligibility": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+      "enriched": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "source_split_candidate": "382042c837189b733c8455605dbb3e80a9e977893ce74d2812e6ce7ffb6d9939"
+    },
+    "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+    "targets": "native 2 Hz retrospective utterance EWE",
+    "history_steps": 10,
+    "forecast_steps": 10,
+    "seconds_per_step": 0.5
+  },
+  "git_base": "36632fbe1946a62db2e772f4d30bb25a0cfda15f",
+  "code_sha256": {
+    "training/omg_final_generalization_gate.py": "3cd85a069c14c81cbb31573c0e31951f4a1107c60a6b33c7dac06b25dab0a2b1",
+    "training/omg_production_remediation.py": "fbcd4e680766e88226fca55f01c34abf857c1ee6b9abb925ba265acf3f51a4f3",
+    "datasets/loaders/omg_native_va_window_dataset.py": "be5653042aeaca9be88278181336b1433f0c9338c94ef9f9e025f689d03c394f",
+    "tools/diagnostics/omg_protocol_coverage.py": "b3f153526716736216a83143523815a1bc71b4201eb0f392a0e3f31155304d42",
+    "tools/diagnostics/omg_expressive_information.py": "0e7c6d5104d0bc723694475c095ca57b901e584baf743e5485cd763ee0889a67"
+  },
+  "torch_version": "2.15.0+cu132",
+  "threads": 1,
+  "device": "cpu",
+  "byte_identical_in_two_completed_cpu_runs": [
+    "fold_summary.csv",
+    "fold_metrics.csv",
+    "horizon_metrics.csv",
+    "source_metrics.csv",
+    "transition_strata.csv",
+    "oof_paired_effects.json",
+    "learning_curves.json"
+  ],
+  "selected_checkpoint_metadata_equal_except_elapsed": true,
+  "regression": {
+    "passed": 186,
+    "failed": 0,
+    "elapsed_seconds": 6.99,
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_omg_*.py tests/test_case_v2_*.py tests/test_pretrained_encoders_compatibility.py"
+  },
+  "case_fold_manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212"
+}
