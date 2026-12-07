@@ -1,0 +1,10 @@
+JobID|JobName|State|Elapsed|AllocTRES
+9399|case_4m_cv|COMPLETED|00:15:51|billing=4,cpu=4,gres/gpu=1,mem=32G,node=1
+9550|case_4m_cv|COMPLETED|00:24:39|billing=4,cpu=4,gres/gpu=1,mem=32G,node=1
+9661_1|case_quantum_cv|COMPLETED|00:22:13|billing=4,cpu=4,gres/gpu=1,mem=32G,node=1
+9661_2|case_quantum_cv|COMPLETED|01:10:42|billing=4,cpu=4,gres/gpu=1,mem=32G,node=1
+12162|case_v2_b2_f1|COMPLETED|00:12:05|billing=4,cpu=4,gres/gpu:nvidia_a100-pcie-40gb=1,gres/gpu=1,mem=32G,node=1
+12198|omg-b2-gpu-dev|COMPLETED|00:02:39|billing=4,cpu=4,gres/gpu:nvidia_rtx_a6000=1,gres/gpu=1,mem=24G,node=1
+12213_0|omg-full-dev|COMPLETED|00:03:07|billing=4,cpu=4,gres/gpu:nvidia_rtx_a6000=1,gres/gpu=1,mem=24G,node=1
+12213_1|omg-full-dev|COMPLETED|00:06:36|billing=4,cpu=4,gres/gpu:nvidia_rtx_a6000=1,gres/gpu=1,mem=24G,node=1
+12213_2|omg-full-dev|COMPLETED|00:04:49|billing=4,cpu=4,gres/gpu:nvidia_rtx_a6000=1,gres/gpu=1,mem=24G,node=1

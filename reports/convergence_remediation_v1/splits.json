@@ -1,0 +1,46 @@
+{
+  "case_manifest": {
+    "train": {
+      "windows": 640,
+      "independent_groups": 20,
+      "ordered_window_sha256": "2d8b97889dbf76ee1a50c42236476c78aa4de6a9d10430f94f9d469a8bd85f6d"
+    },
+    "held": {
+      "windows": 160,
+      "independent_groups": 5,
+      "ordered_window_sha256": "681d1ecaf8b1845672cbd7518ca5e64235146f0c6659184675651356c67c24a5"
+    },
+    "group_exclusive": true,
+    "split_seed": 42,
+    "historical_retrospective": true,
+    "fit_window_cap": 4,
+    "cap_unit": "subject-video",
+    "history_forecast_steps": [
+      120,
+      20
+    ],
+    "input_contract": "H0, physiology or cached media histories only"
+  },
+  "omg_manifest": {
+    "train": {
+      "windows": 954,
+      "independent_groups": 33,
+      "ordered_window_sha256": "7409e14e2fd67a166d9c8e8322a7ca5dd15679eea4eb77a737ca86ae824590e2"
+    },
+    "held": {
+      "windows": 539,
+      "independent_groups": 17,
+      "ordered_window_sha256": "a68a0170244fd2db98e01f4ee5e419b8f0b4ded3ba6507e1efe5204ca0546869"
+    },
+    "group_exclusive": true,
+    "split_seed": 42,
+    "historical_retrospective": false,
+    "fit_window_cap": 128,
+    "cap_unit": "source",
+    "history_forecast_steps": [
+      10,
+      10
+    ],
+    "input_contract": "H0, physiology or cached media histories only"
+  }
+}

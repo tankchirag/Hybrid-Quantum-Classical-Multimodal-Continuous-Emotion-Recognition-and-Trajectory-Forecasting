@@ -309,7 +309,10 @@ def run(args):
         raise ValueError("CPU development runs do not emit model weights")
     recipe = yaml.safe_load(args.recipe.read_text())
     torch.set_num_threads(1)
-    ds = OMGNativeVAWindowDataset(args.window_dir,"train",verify_hashes=True,verify_other_development_payloads=False)
+    ds = OMGNativeVAWindowDataset(
+        args.window_dir,"train",verify_hashes=True,verify_other_development_payloads=False,
+        decoded_cache_shards=recipe.get("decoded_cache_shards",1),
+    )
     groups = np.array([item[2] for item in ds.items])
     inner_mask = group_folds(groups, seed=recipe.get("split_seed",recipe["seed"]))[0]
     fit_groups, inner_groups = set(groups[~inner_mask]),set(groups[inner_mask])

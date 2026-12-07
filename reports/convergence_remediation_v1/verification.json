@@ -1,0 +1,57 @@
+{
+  "tested_base": "792450b33cf552d67aa9d9d505b88e42a9541f3d",
+  "gpu_execution_sources_sha256": {
+    "training/convergence_smoke.py": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2",
+    "training/convergence_pilot.py": "d60b52a2dcb46fcba1adc7e6a2477343992e263e18d31c577851c30699048114",
+    "slurm/convergence_remediation_v1.sbatch": "920ead93e9ce0b1346c6676d00537eefc80ae1d1f73d4698b7cd9fce9f9a21b3"
+  },
+  "gpu_pilot_original_loader_sha256": "be5653042aeaca9be88278181336b1433f0c9338c94ef9f9e025f689d03c394f",
+  "tests": {
+    "passed": 191,
+    "runtime_seconds": 6.12,
+    "shell_syntax_passed": true
+  },
+  "artifact_validation": {
+    "historical_reconstruction_byte_identical": true,
+    "historical_runs": 9,
+    "gpu_smokes_passed": 8,
+    "sustained_and_control_arms_completed": 18,
+    "arm_epochs": 214,
+    "curve_rows": 4280
+  },
+  "jobs": [
+    {
+      "id": 12621,
+      "status": "failed at launch",
+      "classification": "Git unavailable in compute node PATH"
+    },
+    {
+      "id": 12622,
+      "status": "completed",
+      "stage": "smoke"
+    },
+    {
+      "id": 12627,
+      "status": "completed",
+      "stage": "pilot"
+    }
+  ],
+  "published_sha256": {
+    "cache_benchmark.json": "38bb338ce52e48ae2eab1cccf0a71f6f8e47f82a3c90b10fd89b157622dfd38a",
+    "current_slurm.psv": "62d2bd881917290071171dfa58db1d5fd1c4bccbd1f941c96ab3bc0ec8fb8bfe",
+    "error_classification.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "historical_convergence.json": "fca822a9911518fd5cd8b093f7ce5b955214b7de99a1822d756b919d2fd5097b",
+    "historical_slurm.psv": "ec12d37af3892bbbc267aba4ca0044665d14b4038267c4fc4ba2e900a1562f28",
+    "learning_curves.csv": "83ecd405d03fb4657f908c1b4a26bbdfdf8a3e6e7885aa97571cff0d8009eb28",
+    "learning_curves.svg": "042cb9457ca1c6e47a2321f01d01d7f195168f7ad64d0816cf4127b2017aaa29",
+    "loader_integrity.json": "2462c01feb438cc284ca9962d82d875533ba29e2b500638c78dd6afb9e58fb3b",
+    "optimization_diagnostics.json": "dbf516939b4199522841b28eb954739fc59e677a8c2b20860c24be69cfc12566",
+    "paired_group_contrasts.csv": "dd3822ccb71a93c5cd58b38bf79f15debffcde7964a35ca69e90a049f2c96699",
+    "pilot_provenance.json": "67fec193bc96458827f37d68655df5f4cb87a136fe72d5998d62088ab848395d",
+    "references.json": "69591b6964f884ee708e2a13366b3692446f683d6e52b76aae721d57bb323598",
+    "selected_horizons.csv": "5cfa21b1f75a9c2ff47f172c60fa400475dcbc790931022afac88ffa9d3fdcc2",
+    "selected_metrics.csv": "92017e6950b0aef719872e0590d45ff3288b5e9924bfa019a1105a5a2e358ad6",
+    "smoke_results.json": "e9cded77b11f5b14cceaa141760546128c41f7686b6616b26f9c7c988e046e97",
+    "splits.json": "3bea6e4b3de7faa51cbf4d17d800ced81f87abc048ea6b5447141fa4a91f6a94"
+  }
+}

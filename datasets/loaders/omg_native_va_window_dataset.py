@@ -11,6 +11,7 @@ CLI:
 from __future__ import annotations
 
 import argparse
+from collections import OrderedDict
 import csv
 import hashlib
 import json
@@ -49,7 +50,13 @@ class OMGNativeVAWindowDataset(Dataset):
                                  "cutoff_time", "start_index"}}.
     """
 
-    def __init__(self, window_dir: str | Path, partition: str, *, verify_hashes: bool = True, verify_other_development_payloads: bool = True):
+    def __init__(
+        self, window_dir: str | Path, partition: str, *, verify_hashes: bool = True,
+        verify_other_development_payloads: bool = True, decoded_cache_shards: int = 1,
+    ):
+        if type(decoded_cache_shards) is not int or decoded_cache_shards < 1:
+            raise ValueError("decoded_cache_shards must be a positive integer")
+        self.decoded_cache_shards = decoded_cache_shards
         if partition not in ("train", "validation"):
             raise ValueError("Only development train/validation partitions are permitted")
         self.root = Path(window_dir).resolve(strict=True)
@@ -153,17 +160,20 @@ class OMGNativeVAWindowDataset(Dataset):
         self.feature_dims = dims
         if len(self.items) != self.summary["per_partition"][partition]["windows"]:
             raise ValueError("Loader partition total differs from recorded summary")
-        self._file_cache = (None, None)
+        self._file_cache = OrderedDict()
 
     def __len__(self):
         return len(self.items)
 
     def __getitem__(self, idx):
         path, offset, source_id, sequence_id = self.items[idx]
-        if self._file_cache[0] != path:
+        if path not in self._file_cache:
             with np.load(path, allow_pickle=False) as content:
-                self._file_cache = (path, {key: content[key] for key in content.files})
-        data = self._file_cache[1]
+                self._file_cache[path] = {key: content[key] for key in content.files}
+            if len(self._file_cache) > self.decoded_cache_shards:
+                self._file_cache.popitem(last=False)
+        self._file_cache.move_to_end(path)
+        data = self._file_cache[path]
         inputs = {}
         for mod in MODALITIES:
             inputs[mod] = torch.from_numpy(data[f"{mod}_history"][offset].copy()).float()

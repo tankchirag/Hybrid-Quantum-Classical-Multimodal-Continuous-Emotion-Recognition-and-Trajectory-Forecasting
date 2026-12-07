@@ -1,0 +1,7 @@
+JobID|State|Elapsed|AllocTRES|TotalCPU|MaxRSS|ConsumedEnergy|TRESUsageInMax
+12621|FAILED|00:00:01|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|00:00.020|||
+12621.batch|FAILED|00:00:01|cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|00:00.020|4164K|0|cpu=00:00:00,energy=0,fs/disk=0,gres/gpumem=0,gres/gpuutil=0,mem=4164K,pages=0,vmem=838908K
+12622|COMPLETED|00:01:04|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|00:52.239|||
+12622.batch|COMPLETED|00:01:04|cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|00:52.239|769676K|0|cpu=00:00:05,energy=0,fs/disk=2424108647,gres/gpumem=0,gres/gpuutil=0,mem=769676K,pages=0,vmem=8098968K
+12627|COMPLETED|00:34:11|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|27:07.350|||
+12627.batch|COMPLETED|00:34:11|cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=40G,node=1|27:07.350|2588592K|0|cpu=00:26:56,energy=0,fs/disk=109405159092,gres/gpumem=586M,gres/gpuutil=0,mem=2588592K,pages=27,vmem=11482768K

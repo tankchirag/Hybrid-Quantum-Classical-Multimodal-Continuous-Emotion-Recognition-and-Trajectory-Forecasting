@@ -106,3 +106,45 @@ def test_scored_support_can_retain_window_without_history_targets_but_not_bridge
     u[1]["start"]=8
     _, full, scored = scored_support(t,u,values,np.ones(3,bool))
     assert not full[0] and not scored[0]
+
+
+def test_decoded_shard_cache_preserves_samples_and_avoids_redecode(train_cache, monkeypatch):
+    manifest = train_cache / "window_manifest.csv"
+    with manifest.open(newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    same_data = train_cache / "second.npz"
+    same_data.write_bytes((train_cache / "train.npz").read_bytes())
+    rows.insert(1, {**rows[0], "source_id":"C", "sequence_id":"c", "npz_path":same_data.name})
+    with manifest.open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    summary = train_cache / "summary.json"
+    values = json.loads(summary.read_text())
+    values["window_manifest_sha256"] = sha(manifest)
+    values["per_partition"]["train"]["windows"] = 2
+    summary.write_text(json.dumps(values))
+    one,two = [OMGNativeVAWindowDataset(train_cache,"train",verify_other_development_payloads=False,
+                                       decoded_cache_shards=cap) for cap in (1,2)]
+    loads = []
+    original = np.load
+
+    def counted(path, **kwargs):
+        loads.append(path.name)
+        return original(path, **kwargs)
+
+    monkeypatch.setattr(np,"load",counted)
+    expected = [one[i] for i in (0,1,0)]
+    assert loads == ["train.npz","second.npz","train.npz"]
+    loads.clear()
+    actual = [two[i] for i in (0,1,0)]
+    assert loads == ["train.npz","second.npz"]
+    for a,b in zip(actual,expected,strict=True):
+        assert a["metadata"] == b["metadata"]
+        for block in ("inputs","targets"):
+            for name in a[block]:
+                torch.testing.assert_close(a[block][name],b[block][name],rtol=0,atol=0)
+    actual[0]["inputs"]["video"].zero_()
+    assert torch.count_nonzero(two[0]["inputs"]["video"]) > 0
+    with pytest.raises(ValueError,match="positive integer"):
+        OMGNativeVAWindowDataset(train_cache,"train",decoded_cache_shards=0)
