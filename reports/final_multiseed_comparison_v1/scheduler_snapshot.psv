@@ -1,0 +1,9 @@
+JobID|State|Elapsed|NodeList
+12805|CANCELLED by 63361|00:00:53|zits-slurmlogin1
+12806|COMPLETED|00:25:28|zits-slurmworker3
+12807|RUNNING|00:01:29|zits-slurmworker3
+12808|FAILED|00:00:07|zits-slurmworker1
+12809|CANCELLED by 63361|00:00:00|None assigned
+12810|CANCELLED|00:00:00|None assigned
+12815|PENDING|00:00:00|None assigned
+12816|PENDING|00:00:00|None assigned

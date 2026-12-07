@@ -17,4 +17,6 @@ export CUDA_VISIBLE_DEVICES=""
 "$python" -B -m tools.diagnostics.final_multiseed_results --private "$private" --out "$result"
 export MPLCONFIGDIR="$result/.matplotlib"
 "$python" -B -m tools.diagnostics.plot_final_multiseed "$result"
-sacct -j "$job" -P -o JobID,State,Elapsed,AllocTRES,TotalCPU,MaxRSS,ConsumedEnergy,TRESUsageInMax > "$result/resources.psv"
+if ! sacct -j "$job" -P -o JobID,State,Elapsed,AllocTRES,TotalCPU,MaxRSS,ConsumedEnergy,TRESUsageInMax > "$result/resources.psv"; then
+    printf "%s\n" "Scheduler accounting must be collected from the submission host." >&2
+fi

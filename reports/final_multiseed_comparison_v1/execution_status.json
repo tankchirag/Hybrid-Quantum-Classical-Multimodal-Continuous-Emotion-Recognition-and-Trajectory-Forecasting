@@ -1,0 +1,20 @@
+{
+  "test_count": 194,
+  "stage_A": "verified",
+  "stage_B": {
+    "status": "completed",
+    "job": 12806,
+    "runs": 12,
+    "metric_rows": 3120
+  },
+  "stage_C": {
+    "status": "running_at_snapshot",
+    "job": 12807,
+    "fold": 1,
+    "planned_runs": 12
+  },
+  "private_assembly": {
+    "case_metrics_job": 12815,
+    "comparison_report_job": 12816
+  }
+}
