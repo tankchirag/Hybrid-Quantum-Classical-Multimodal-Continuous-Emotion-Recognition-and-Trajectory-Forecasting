@@ -1,0 +1,18 @@
+{
+  "tests_passed": 202,
+  "verified_selected_checkpoints": 4,
+  "metric_rows": 1040,
+  "job_status": {
+    "13319": "failed before shallow updates",
+    "13320": "completed 4 trials"
+  },
+  "artifact_sha256": {
+    "curves.csv": "b4ab2b7a50d4acc84968b27dbf0f31d2884e1b6ff5309136c40935373f44c68f",
+    "decoder_depth_comparison.svg": "b22b93df90e2880bf0307d8aa83e469380ec626f2b073ebbaed0b39cbc53fd24",
+    "horizons.csv": "85d661bcdecf033962716b551f9103d0607dee37b74eb4825046b8b3c060bd12",
+    "paired_uncertainty.csv": "104fc1e5c95f2a03f7d59526dec2f16356f1187388257bfc4b2f5ca21fc1457f",
+    "references.json": "f9482696efb0f00b7c276735592e539059abf6ecf650aa446b8ce233d5720d38",
+    "resources.psv": "ed5b8acfa2815b21ba1c58a465fa600b6126134849dc4eb33b7f6e18ca88b1e7",
+    "trial_manifest.json": "055d88bc5d9940c2ae3fb9a7fdce85a88b187c9af8faea0f49f787893f5b8faf"
+  }
+}

@@ -158,12 +158,12 @@ def joint(stats, field):
 
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
-        seed=42,deadline=None,*,metric_fn=metrics):
+        seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
     initial = to_device(next(iter(batches(train,fit_rows[:8],domain))),DEVICE)
-    model,opt,clip = model_optimizer(domain,method,initial,DEVICE,info)
+    model,opt,clip = model_optimizer_fn(domain,method,initial,DEVICE,info)
     if arm == "residual":
         model = AnchoredForecast(model)
     params = {name:p for name,p in model.named_parameters() if p.requires_grad}

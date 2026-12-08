@@ -1,0 +1,13 @@
+{
+  "identity": "focused-generalization-forecasting-v1",
+  "arm": "production OMG B2 direct MSE differing only in number of decoder blocks",
+  "inner_folds": [1, 2],
+  "decoder_depths": [4, 1],
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 8,
+  "arm_seconds": 720,
+  "window_cap_per_source": 128,
+  "selection": "earliest minimum joint source-macro MSE",
+  "assessment": "held levels and first-future skill on both folds, paired held-source resampling"
+}

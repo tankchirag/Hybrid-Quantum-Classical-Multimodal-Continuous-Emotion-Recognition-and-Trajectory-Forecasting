@@ -1,0 +1,5 @@
+JobID|State|ExitCode|Elapsed|AllocTRES|TotalCPU|MaxRSS|ConsumedEnergy|TRESUsageInMax
+13319|FAILED|1:0|00:01:07|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1|01:02.281|||
+13319.batch|FAILED|1:0|00:01:07|cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1|01:02.281|1998372K|0|cpu=00:00:55,energy=0,fs/disk=181432764,gres/gpumem=488M,gres/gpuutil=0,mem=1998372K,pages=0,vmem=10190912K
+13320|COMPLETED|0:0|00:03:24|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1|03:17.972|||
+13320.batch|COMPLETED|0:0|00:03:24|cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1|03:17.972|2037500K|0|cpu=00:02:54,energy=0,fs/disk=427152528,gres/gpumem=488M,gres/gpuutil=0,mem=2037500K,pages=0,vmem=10230388K
