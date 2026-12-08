@@ -1,0 +1,57 @@
+{
+  "representation": "historical retrospective B,T,500 per channel",
+  "window_counts_checked": {
+    "train": 1,
+    "validation": 1
+  },
+  "models": {
+    "b1": {
+      "parameters": 8025284,
+      "optimizer": {
+        "trainable_parameter_tensors": 260,
+        "optimizer_parameter_tensors": 260,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      }
+    },
+    "b2": {
+      "parameters": 8123204,
+      "optimizer": {
+        "trainable_parameter_tensors": 254,
+        "optimizer_parameter_tensors": 254,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      }
+    },
+    "b3": {
+      "parameters": 7837920,
+      "optimizer": {
+        "trainable_parameter_tensors": 257,
+        "optimizer_parameter_tensors": 257,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      }
+    },
+    "qsal": {
+      "parameters": 7886417,
+      "optimizer": {
+        "trainable_parameter_tensors": 246,
+        "optimizer_parameter_tensors": 246,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      }
+    }
+  },
+  "manifests": {
+    "fold1_train.csv": "3fcb46c02fd221d755547d0b7977df5652ae26c7c602732fcd4871449fba6155",
+    "fold1_validation.csv": "133bbc96068b94d279c69008c6e76993e3dd65d8b3ee7b105f18afc0db843221"
+  }
+}
