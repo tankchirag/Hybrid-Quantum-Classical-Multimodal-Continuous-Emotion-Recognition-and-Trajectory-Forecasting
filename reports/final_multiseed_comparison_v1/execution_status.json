@@ -4,17 +4,13 @@
   "stage_B": {
     "status": "completed",
     "job": 12806,
-    "runs": 12,
-    "metric_rows": 3120
+    "runs": 12
   },
   "stage_C": {
-    "status": "running_at_snapshot",
+    "status": "completed",
     "job": 12807,
     "fold": 1,
-    "planned_runs": 12
-  },
-  "private_assembly": {
-    "case_metrics_job": 12815,
-    "comparison_report_job": 12816
+    "runs": 12,
+    "metric_rows": 960
   }
 }

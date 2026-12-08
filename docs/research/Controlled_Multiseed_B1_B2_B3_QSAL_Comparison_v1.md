@@ -20,13 +20,11 @@ The decoded OMG cache was enabled only after all 954 fit and 539 held-window inp
 
 CPU job 12808 verified and exported all OMG checkpoints and metrics. It could not reach SLURM accounting, which was recovered from the submission host. CASE export job 12815 and assembly job 12816 replace the original pending dependencies. Large checkpoints and complete logs stay in the approved private experiment directory. The checked CPU suite passed 194 tests. Both GPU phases exclude the login host and use one GPU allocation at a time.
 
-## Native OMG findings and CASE status
+## Native OMG findings
 
 All 12 native OMG runs completed. Joint held-source MSE fell from initialization in every run and rebounded after its selected minimum. The best average architecture was B3 at 0.34701, compared with train mean 0.40354 and ridge 0.38204. B1 and B2 also beat the ridge point estimate. B3's seed-averaged paired source difference against ridge was −0.03503 [−0.12617, +0.05167]. All four intervals against both mean and ridge span zero. B3 led at seeds 42 and 43, and QSAL led at seed 44. QSAL averaged 0.38707 and did not show a repeatable advantage.
 
 Paired forecast differences versus each model's recognition hold were small and their intervals crossed zero in both channels for all methods. First-future displacement effects versus zero change were on the order of millionths of squared VA units, with intervals crossing zero. Native OMG currently supports improved validation level point estimates under some configurations. A robust held-source forecasting or circuit benefit remains unestablished.
-
-The full Fold-1 retrospective CASE allocation has started after the verified OMG phase. Its 12-run results are pending. The prior bounded CASE-V1 B3 result is a separate pilot with fewer windows per subject/video. It cannot answer whether the advantage persists with full coverage and multiple seeds.
 
 ## Native OMG
 
@@ -92,7 +90,64 @@ The variance of these metrics across seeds and per-group effects against model h
 
 ## Historical CASE-V1 Fold 1
 
-Results are pending in the private execution workspace.
+12 of 12 runs report selected checkpoints. The fit and held sets contain 28,560 and 7,140 windows from 20 and 5 groups.
+
+| Model | Seed | Fit joint MSE initial → final | Held joint MSE initial → selected → final | Selected epoch | Checkpoint SHA-256 |
+|---|---:|---:|---:|---:|---|
+| B1 | 42 | 0.82944 → 0.04741 | 1.32931 → 0.69723 → 0.69723 | 3 | `cdd0a3ae25b02f5b84f6c29f76c08dcd41cb016388357cda598db8cffede9eb1` |
+| B2 | 42 | 0.97727 → 0.02667 | 1.51835 → 0.77319 → 0.89047 | 1 | `f2666675ccc59c095a2361f7b755ee1aab8c2e2e395886cc99b97937a8ee2f41` |
+| B3 | 42 | 0.99226 → 0.10532 | 1.44024 → 0.74558 → 0.80030 | 1 | `99e0ffaaf5a0ff585b4bb96b953d4ebf23d0209ba7e937a5c6c2a22ed1974374` |
+| QSAL | 42 | 0.84722 → 0.11012 | 1.32822 → 0.79596 → 0.86086 | 2 | `afcd176cd6dd315c17368f5ca82d6f78c94bf44e765eede1c5e53dbad6cf761d` |
+| B1 | 43 | 0.75195 → 0.05031 | 1.14959 → 0.74864 → 0.89808 | 1 | `33ea5c22adf575d61bfee1802bf30612aaef5baaca2e8a93312eb7198778a724` |
+| B2 | 43 | 0.83963 → 0.02611 | 1.29120 → 0.72943 → 0.86309 | 1 | `42bb1bfe124dbed625b2a2580308378637f771040e4cf5cc4460b0e74135ff38` |
+| B3 | 43 | 0.72106 → 0.09046 | 1.13622 → 0.76209 → 0.76209 | 3 | `e2895ad14a4cb5271d25536de67e0e14aac8a1602e50f17a8edffef038f975a6` |
+| QSAL | 43 | 0.79924 → 0.16443 | 1.27705 → 0.82289 → 0.85319 | 2 | `d96fb1cafb6672dd7e4dd2a3289d40431f6991f6347e956ce972667e49d802ac` |
+| B1 | 44 | 0.69895 → 0.04627 | 1.15447 → 0.81957 → 0.91664 | 1 | `9fb8eb2589a2824aee0c12003ea1e4b721b6fde3ed6643592ac2bdfbc16362b4` |
+| B2 | 44 | 0.75463 → 0.02662 | 1.21528 → 0.71320 → 0.76441 | 2 | `9da93b8acb6fb2e662927b7693ff2c62422e15b5fd0e9bb495e7621a95156ec5` |
+| B3 | 44 | 0.79186 → 0.06593 | 1.15177 → 0.73332 → 0.73332 | 3 | `de75d48534fccc3aca4b245479acac28c0ba9bf517dec80175a0f23462303a5f` |
+| QSAL | 44 | 1.14734 → 0.15430 | 1.84606 → 0.79802 → 1.08466 | 1 | `008ba44ab8d5a31b92a9a7ca5c504c5404ce1584e32e01b50af600fdc6428671` |
+
+| Estimator | Joint selected MSE, mean over seeds | Between-seed SD |
+|---|---:|---:|
+| B1 | 0.75515 | 0.06143 |
+| B2 | 0.73861 | 0.03103 |
+| B3 | 0.74700 | 0.01444 |
+| QSAL | 0.80562 | 0.01499 |
+| Train-only mean | 1.09423 | — |
+| Train-only ridge | 0.90436 | — |
+
+| Model | Recognition MSE V/A | Forecast MSE V/A | Forecast minus own hold V/A | Current-anchor skill V/A | First-future skill V/A |
+|---|---:|---:|---:|---:|---:|
+| B1 | 0.21740/0.15787 | 0.21555/0.16432 | -0.00782/0.00321 | -0.75882/-0.36858 | 0.00236/0.00035 |
+| B2 | 0.19384/0.16122 | 0.21276/0.17079 | 0.01383/0.00639 | -1.29318/-0.62205 | -0.00090/-0.00098 |
+| B3 | 0.20624/0.16056 | 0.21163/0.16857 | -0.00005/0.00425 | -0.24546/-0.13624 | 0.00111/0.00060 |
+| QSAL | 0.22051/0.17765 | 0.22192/0.18553 | -0.00468/0.00542 | -0.39324/-0.17142 | 0.00005/0.00009 |
+
+The following paired effects are selected source- or subject-macro MSE differences against ridge. Negative values favor the model.
+
+| Method / task | Valence estimate [95% interval] | Arousal estimate [95% interval] |
+|---|---:|---:|
+| B1 recognition | -0.04305 [-0.06372, -0.02062] | -0.02785 [-0.06146, -0.00571] |
+| B1 forecast | -0.05234 [-0.07421, -0.03046] | -0.02598 [-0.05972, -0.00207] |
+| B2 recognition | -0.06662 [-0.11271, -0.02524] | -0.02450 [-0.05848, +0.00602] |
+| B2 forecast | -0.05513 [-0.09188, -0.01038] | -0.01951 [-0.06360, +0.02044] |
+| B3 recognition | -0.05422 [-0.10852, -0.00203] | -0.02516 [-0.04268, -0.00635] |
+| B3 forecast | -0.05625 [-0.11529, -0.00169] | -0.02173 [-0.03911, -0.00091] |
+| QSAL recognition | -0.03994 [-0.09090, +0.00425] | -0.00806 [-0.03107, +0.01442] |
+| QSAL forecast | -0.04596 [-0.10106, -0.00198] | -0.00477 [-0.02759, +0.02081] |
+
+B2 had the lowest mean selected joint MSE among the available runs for this domain.
+B2, B3, B1, QSAL scored below the fitted mean point estimate.
+B2, B3, B1, QSAL scored below the fitted ridge point estimate.
+QSAL ranked first on the selection metric in 0 of three seeds.
+
+SLURM job 12807 used NVIDIA A100 80GB PCIe. Its batch state was COMPLETED, walltime 07:52:51, total CPU time 07:53:20, and peak host RSS 2815696K.
+
+The variance of these metrics across seeds and per-group effects against model hold, zero-change forecasts and the other original fusion approaches are saved in the tables.
+
+![Recognition and forecast curves](../../reports/final_multiseed_comparison_v1/case/recognition_forecast_curves.svg)
+
+![Horizon and displacement diagnostics](../../reports/final_multiseed_comparison_v1/case/horizon_displacement.svg)
 
 
 ## Inference limits and next experiment
