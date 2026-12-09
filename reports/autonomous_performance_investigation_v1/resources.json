@@ -1,0 +1,74 @@
+{
+  "jobs": [
+    {
+      "JobID": "13335",
+      "Partition": "cpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "60",
+      "TimelimitRaw": "12",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13335.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "60",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "974568K"
+    },
+    {
+      "JobID": "13338",
+      "Partition": "cpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "59",
+      "TimelimitRaw": "8",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13338.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "59",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "999192K"
+    },
+    {
+      "JobID": "13340",
+      "Partition": "cpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "9",
+      "TimelimitRaw": "4",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13340.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "9",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "4300K"
+    }
+  ],
+  "worker_cpu_wall_seconds": 128,
+  "gpu_minutes": 0,
+  "gpu_budget_minutes": 120,
+  "private_directory": "/hpc/faststorage/chandrayan/autonomous_performance.VS2ohukF"
+}
