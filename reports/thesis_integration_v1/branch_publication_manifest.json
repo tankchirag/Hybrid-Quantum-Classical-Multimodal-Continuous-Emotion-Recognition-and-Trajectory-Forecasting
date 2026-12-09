@@ -59,9 +59,9 @@
     {
       "branch": "integration/shared-framework",
       "initial_sha": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
-      "published_sha": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
-      "pushed_in_milestone": false,
-      "status": "integration target, see integration manifest"
+      "published_sha": "eadb6ec98d05d266a681d9a470485b94fc21ed42",
+      "pushed_in_milestone": true,
+      "status": "tested integration snapshot published; final seal in export receipt"
     },
     {
       "branch": "main",

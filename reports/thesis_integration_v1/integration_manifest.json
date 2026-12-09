@@ -34,5 +34,22 @@
     "modified_existing_files": [
       "datasets/loaders/omg_native_va_window_dataset.py"
     ]
-  }
+  },
+  "verified_implementation_commit": "eadb6ec98d05d266a681d9a470485b94fc21ed42",
+  "implementation_push_status": "verified live remote fast-forward",
+  "archive": {
+    "path": "/hpc/faststorage/chandrayan/thesis_exports/Thesis_Research_Documentation_Complete_2026-12-08.zip",
+    "markdown_documents": 165,
+    "members": 281,
+    "bytes": 6766587,
+    "sha256": "cf0fd52960f85066038ca1e5d84331366747ef2f991ad0b312116e6e5ce84f68",
+    "document_occurrences": 2164,
+    "document_dispositions": {
+      "included": 162,
+      "identical alias": 2002
+    },
+    "extraction_verified": true,
+    "exporter_sha256": "c894e32f32c96ac267e1cf725cd8db0ff9a72c7f2857a771c310d879ae6640c9"
+  },
+  "final_publication_receipt": "/hpc/faststorage/chandrayan/thesis_exports/Thesis_Research_Documentation_Complete_2026-12-08.receipt.json"
 }

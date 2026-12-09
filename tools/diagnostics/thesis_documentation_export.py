@@ -72,6 +72,9 @@ def chapter(path):
 
 
 def eligible(path):
+    if path == ".github/instructions/case-phase1.instructions.md":
+        # The historical versions contain CASE protocol decisions.
+        return True
     parts=PurePosixPath(path).parts
     return not any(p in {".git",".agents",".codex",".aws",".github",".venv","node_modules","__pycache__"}
                    for p in parts) and PurePosixPath(path).name not in {"AGENTS.md"}
@@ -178,7 +181,9 @@ def export(args):
         if len(body)<=3_000_000 and not SENSITIVE.search(body):
             files[f"07_Experiments_and_Results/metric_tables/{path}"]=body
     for extra in args.extra:
-        files[f"00_README_AND_INDEX/{extra.name}"]=extra.read_bytes()
+        body=extra.read_bytes()
+        if sha(body) not in by_digest:
+            files[f"00_README_AND_INDEX/{extra.name}"]=body
     missing=[name for name in REQUIRED if not any(row.get("member") and Path(row["origin_path"]).name==name for row in entries)]
     if missing:
         raise ValueError(f"Missing mandatory documents: {missing}")
@@ -219,7 +224,7 @@ def export(args):
     args.index.write_bytes(index_body)
     files["00_README_AND_INDEX/THESIS_DOCUMENTATION_INDEX.md"]=index_body
     readme=("# Thesis evidence bundle\n\nStart with the index and original exposé. Consult the current controlled multiseed, root-cause and focused-intervention reports, then read the applicable dataset and framework contracts.\n\n"
-            "When using ChatGPT or Copilot, cite the source path, branch and commit. Preserve experimental units, splits, metric scales and information cutoffs. Treat historical, negative, reconstructed and uncommitted evidence in its documented context. Mark unavailable findings explicitly. Do not equate window counts with independent subjects or compare published recognition CCC to trajectory MSE.\n\n"
+            "When using ChatGPT or Copilot, cite the source path, branch and commit. Preserve experimental units, splits, metric scales and information cutoffs. Treat historical, negative, reconstructed and uncommitted evidence in its documented context. Mark unavailable findings explicitly. Any historical repository instructions are included as evidence of decisions at the time. Do not equate window counts with independent subjects or compare published recognition CCC to trajectory MSE.\n\n"
             "The Git repository remains the code and history reference. This bundle contains documentation and selected aggregate tables. Raw data, model weights, Git objects and credentials are excluded.\n")
     files["README.md"]=readme.encode()
     manifest={"integration_snapshot":head,"scope":"reachable Git Markdown/bibliography and eligible worktree Markdown",
