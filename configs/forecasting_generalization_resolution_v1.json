@@ -1,0 +1,10 @@
+{
+  "scope": "raw CASE guarded nominal schedule diagnostic only; Fold 1",
+  "guard_ms": 5000,
+  "windows_per_video": 2,
+  "seeds": [42, 43],
+  "selection": "earliest minimum held pooled four-term MSE",
+  "hypothesis": "within-frame physiology improves held first-future displacement for the same B2 and encoder capacity",
+  "decision": "a gain requires repeatable positive first-future skill over zero change, lower paired group change error, and competitive forecast levels versus recognition hold; two seeds reuse five held subjects",
+  "budget": "one worker GPU, at most four trials of three epochs, batch size 8"
+}
