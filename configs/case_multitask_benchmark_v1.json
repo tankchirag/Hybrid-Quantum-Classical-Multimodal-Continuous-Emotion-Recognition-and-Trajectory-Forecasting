@@ -1,0 +1,11 @@
+{
+  "base":"d74f2f23364b79afe891dbfa4ea2b3009195b5a2",
+  "integration":"9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "fit":[11,25], "inner":[6,10], "confirmation":[1,5],
+  "seeds":[42,43], "epochs":3, "guard_ms":5000, "windows_per_video":2,
+  "primary":"Compare single-task minus joint at fixed epoch 3, identical seeds, windows and training exposure. Recognition-only and forecast-only compare their supervised endpoints. Require beneficial direction in both held cohorts and seeds plus favorable 95% participant-paired confirmation interval before extension.",
+  "secondary":"Earliest inner minimum within the same task and arm, without using confirmation for selection. Unsupervised heads are exploratory and excluded from task conclusions.",
+  "motion":"Positive first-future and terminal skill in both channels and cohorts with favorable paired first-future error versus zero displacement.",
+  "benchmark":"Traditional EDA ridge approximation of the reported CASE LOSO family; fit-only standardization, five causal EDA history summary features, fixed alpha 100. No published graph code or centered context used.",
+  "gpu_budget_minutes":120, "smoke_limit_minutes":6, "study_limit_minutes":18
+}

@@ -1,0 +1,20 @@
+{
+  "branch": "research/omg-expressive-information-v1",
+  "research_base": "d74f2f23364b79afe891dbfa4ea2b3009195b5a2",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "published_commit": "Commit adding this provenance file",
+  "files_sha256": {
+    "training/convergence_pilot.py": "1403259d0f4771bca6eb4cf57f813d6a539600de4944395c9d663d06f854e239",
+    "training/case_multitask_benchmark.py": "8571ba2a90f460d2b24b1f3f3d180b9448bda3150e6e38a40987759f34bd4d85",
+    "training/case_multitask_extension.py": "dbc64bf4c0d0f8f66eccd102d6b8a3c20061cfaaeed248c15bb06018e2d8fcd3",
+    "training/case_guarded_waveform.py": "f5b69898a89d7873034d75e56b65dafa4347a1a953cbe7956f8d9ca11f48b25e",
+    "tools/diagnostics/assemble_case_multitask_benchmark.py": "16c6940b109c8d44923a2a095a48cad7356f368b19f69216fb5e93956acdb053",
+    "tools/diagnostics/assemble_case_multitask_extension.py": "b62bea3cd3207f3d74779f161e6585c648debf599c2c09145834f8321a834991",
+    "configs/case_multitask_benchmark_v1.json": "3e677804bbbe7dba71c39df0495f5273917ea9c86ccb14a54d786b3950364100",
+    "configs/case_multitask_extension_v1.json": "7ec7d1c1c0fdbf7e4293281bd3edc5c26925a09e31a1b2cde9a5eab7a0f28171",
+    "slurm/case_multitask_benchmark.sbatch": "c29442afdabce9fe122dd831ad870e07e3f94f8f6437e91531b78363b91b8502",
+    "slurm/case_multitask_extension.sbatch": "69cf52091dba1481dc0f45c87aad8605016c30f89967658a3b050124f974a79e",
+    "tests/test_case_multitask_benchmark.py": "c94bce5e35cd3df7056f5a3827f24d2589f2355980e679f0e97b734a279db492"
+  },
+  "tests_passed": 69
+}

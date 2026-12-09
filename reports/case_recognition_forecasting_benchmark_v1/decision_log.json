@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-09",
+  "stages": [
+    {
+      "hypothesis": "Author archive may contain acquisition-clock playback events",
+      "experiment": "Read documentation, workbook schemas, original scripts and raw development payload",
+      "observation": "The original timelines are nominal duration sums. No independent playback event evidence found.",
+      "next": "Use guarded diagnostic and retain historical preprocessing identities"
+    },
+    {
+      "hypothesis": "A previously published continuous CASE benchmark can anchor recognition",
+      "experiment": "Compare EDA-Graphs, EPiC, Switch Fusion and CorrNet protocols",
+      "observation": "Traditional EDA ridge family is implementable with past-only inputs; exact published code and keys unavailable in this run.",
+      "next": "Report matched local EDA results and context-only literature scores"
+    },
+    {
+      "hypothesis": "Joint learning impairs one or both supervised B2 tasks",
+      "experiment": "Three objectives, two seeds, equal updates, fixed and task-selected evaluation",
+      "observation": "Joint recognition beats recognition-only on the two guarded cohorts. Forecast-only beats joint for future levels but fails motion and simple-baseline gates.",
+      "next": "Perform one-seed B1/B3/QSAL forecast-objective screen because B2 level gate passed"
+    },
+    {
+      "experiment": "Cross-wrapper fixed-epoch screen on identical keys",
+      "observation": [
+        {
+          "method": "b1",
+          "seed": "42",
+          "split": "inner",
+          "joint_forecast_mse": "0.39618808776140213",
+          "forecast_only_mse": "0.38157946467399595",
+          "difference": "-0.014608623087406158",
+          "lower": "-0.019156438112258912",
+          "upper": "-0.009939739108085632"
+        },
+        {
+          "method": "b1",
+          "seed": "42",
+          "split": "confirmation",
+          "joint_forecast_mse": "0.6256364792585373",
+          "forecast_only_mse": "0.602038672566414",
+          "difference": "-0.023597806692123413",
+          "lower": "-0.030850857496261597",
+          "upper": "-0.015214017033576966"
+        },
+        {
+          "method": "b3",
+          "seed": "42",
+          "split": "inner",
+          "joint_forecast_mse": "0.3705337256193161",
+          "forecast_only_mse": "0.3795897029340267",
+          "difference": "0.009055977314710617",
+          "lower": "0.0020615145564079284",
+          "upper": "0.015445439517498017"
+        },
+        {
+          "method": "b3",
+          "seed": "42",
+          "split": "confirmation",
+          "joint_forecast_mse": "0.5738104581832886",
+          "forecast_only_mse": "0.5929232478141785",
+          "difference": "0.019112789630889894",
+          "lower": "0.012673363089561462",
+          "upper": "0.025552216172218322"
+        },
+        {
+          "method": "qsal",
+          "seed": "42",
+          "split": "inner",
+          "joint_forecast_mse": "0.37149896323680875",
+          "forecast_only_mse": "0.3711224257946014",
+          "difference": "-0.0003765374422073364",
+          "lower": "-0.00175057053565979",
+          "upper": "0.0011926501989364623"
+        },
+        {
+          "method": "qsal",
+          "seed": "42",
+          "split": "confirmation",
+          "joint_forecast_mse": "0.565292552113533",
+          "forecast_only_mse": "0.5652684509754181",
+          "difference": "-2.41011381149292e-05",
+          "lower": "-0.00204026997089386",
+          "upper": "0.002141726016998291"
+        }
+      ],
+      "next": "Treat the screen as objective evidence conditional on one seed; no cross-architecture quantum interpretation"
+    }
+  ],
+  "task_gates": {
+    "tasks": {
+      "recognition": false,
+      "forecast": true
+    },
+    "motions": {
+      "direct": {
+        "skills": {
+          "inner": {
+            "42": {
+              "first_future_displacement": {
+                "valence": -0.052074346719223286,
+                "arousal": -0.026564984111015377
+              },
+              "terminal_displacement": {
+                "valence": -0.018179697754380886,
+                "arousal": -0.0017495606561759303
+              }
+            },
+            "43": {
+              "first_future_displacement": {
+                "valence": 0.005489551045551488,
+                "arousal": -0.010496490244229273
+              },
+              "terminal_displacement": {
+                "valence": 0.004531365168699009,
+                "arousal": -0.0038144333160996524
+              }
+            }
+          },
+          "confirmation": {
+            "42": {
+              "first_future_displacement": {
+                "valence": -0.026741657889214787,
+                "arousal": -0.04312940399266241
+              },
+              "terminal_displacement": {
+                "valence": -0.003557059338849644,
+                "arousal": 0.035714493509310996
+              }
+            },
+            "43": {
+              "first_future_displacement": {
+                "valence": -0.006737966087456693,
+                "arousal": 0.04323530669156217
+              },
+              "terminal_displacement": {
+                "valence": -0.0038020890452754585,
+                "arousal": 0.05625462200979214
+              }
+            }
+          }
+        },
+        "confirmation_change_minus_zero": {
+          "mean": 6.63213082589209e-05,
+          "interval": [
+            3.7890754174441096e-05,
+            9.534462005831302e-05
+          ],
+          "confidence": 0.95,
+          "anonymous_group_differences": [
+            8.570071076974273e-05,
+            2.5767454644665122e-05,
+            0.00011831047595478594,
+            6.573693826794624e-05,
+            3.6090961657464504e-05
+          ]
+        },
+        "passed": false
+      },
+      "forecast_only": {
+        "skills": {
+          "inner": {
+            "42": {
+              "first_future_displacement": {
+                "valence": 0.014180468633731125,
+                "arousal": -0.005654050750129036
+              },
+              "terminal_displacement": {
+                "valence": 0.021383431182795842,
+                "arousal": 0.0019503861271419343
+              }
+            },
+            "43": {
+              "first_future_displacement": {
+                "valence": -0.009427390187902063,
+                "arousal": 0.001696778745674976
+              },
+              "terminal_displacement": {
+                "valence": -0.004484960453296827,
+                "arousal": 0.000602590149298643
+              }
+            }
+          },
+          "confirmation": {
+            "42": {
+              "first_future_displacement": {
+                "valence": 0.0011317030698900776,
+                "arousal": -0.009548146512156297
+              },
+              "terminal_displacement": {
+                "valence": 0.003340719589732033,
+                "arousal": 0.01846193574464372
+              }
+            },
+            "43": {
+              "first_future_displacement": {
+                "valence": -0.00504165582396654,
+                "arousal": 0.019445355102541972
+              },
+              "terminal_displacement": {
+                "valence": -0.0017285936229511911,
+                "arousal": 0.048190326700134456
+              }
+            }
+          }
+        },
+        "confirmation_change_minus_zero": {
+          "mean": -1.5756458742544056e-05,
+          "interval": [
+            -4.749288782477379e-05,
+            1.722253509797156e-05
+          ],
+          "confidence": 0.95,
+          "anonymous_group_differences": [
+            -3.5861972719430923e-05,
+            4.7602050472050905e-05,
+            9.262323146685958e-06,
+            -6.595579907298088e-05,
+            -3.3828895539045334e-05
+          ]
+        },
+        "passed": false
+      }
+    }
+  },
+  "sealed_data_used": false
+}

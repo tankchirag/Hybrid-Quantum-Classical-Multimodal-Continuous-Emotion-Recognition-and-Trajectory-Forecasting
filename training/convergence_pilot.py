@@ -159,7 +159,7 @@ def joint(stats, field):
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
         seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer,
-        training_batch_fn=None,auxiliary_loss_fn=None):
+        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
@@ -248,6 +248,8 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
             temporary = out/"replacement.pt"
             torch.save({"model":model.state_dict(),"optimizer":opt.state_dict(),**best},temporary)
             temporary.replace(checkpoint)
+        if epoch and archive_epoch_weights:
+            torch.save(model.state_dict(), out/f"model_{epoch:02d}.pt")
         torch.cuda.synchronize()
         row = {"epoch":epoch,"seconds":time.monotonic()-started,"lr":lr,"next_lr":opt.param_groups[0]["lr"],
                "criterion":criterion, "gradient_clip":clip,"steps":steps,"components_first_update":diagnostics,

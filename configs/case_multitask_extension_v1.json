@@ -1,0 +1,8 @@
+{
+  "scope": "Conditional cross-wrapper forecast-level screen after preregistered B2 forecast gate passed",
+  "methods": ["b1", "b3", "qsal"],
+  "seed": 42,
+  "objectives": ["direct", "forecast_only"],
+  "next_decision": "One-seed screen. Require improved forecast level on both cohorts and comparison with EDA hold before considering a larger replicate. Do not rank quantum benefit across wrappers.",
+  "gpu_time_limit_minutes": 30
+}

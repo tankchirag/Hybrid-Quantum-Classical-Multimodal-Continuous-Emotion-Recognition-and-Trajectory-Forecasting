@@ -1,0 +1,1242 @@
+{
+  "direct_42": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.5651704350020736,
+      "train": {
+        "recognition": 0.45637021015087764,
+        "forecast": 0.4779681454102198
+      },
+      "held": {
+        "recognition": 0.5700829192996024,
+        "forecast": 0.5036427631974221
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": -0.00807308778166771,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 1.3658249027209715,
+          "update_to_weight": 0.001345195355051238,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 1.1106574162351541,
+          "update_to_weight": 0.0001994067569382164,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 2.5225464440480296,
+          "update_to_weight": 0.0019651679754428856,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 4.956633350434017,
+          "update_to_weight": 0.0039051901499979553,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 7.226465974707591,
+          "update_to_weight": 0.0019058443153748218,
+          "zero_gradient_fraction": 0.020059041030534353,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 7.052477533958463,
+          "update_to_weight": 0.002758738018243542,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 3.3442373249299324,
+          "update_to_weight": 0.0027575178152611773,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 4.231454719993053,
+      "train": {
+        "recognition": 0.3116087714831034,
+        "forecast": 0.30691886531809964
+      },
+      "held": {
+        "recognition": 0.39597527384757997,
+        "forecast": 0.3906328707933426
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": -0.05426899343729019,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.132491801444094,
+          "update_to_weight": 0.00024260449192532716,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.10263453883495129,
+          "update_to_weight": 3.507880426563379e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.2232823159093204,
+          "update_to_weight": 0.00027598021667112993,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.448800902616464,
+          "update_to_weight": 0.000616866845874006,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 1.3636299632673476,
+          "update_to_weight": 0.00029338948015281716,
+          "zero_gradient_fraction": 0.07883576943095073,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 2.0505950213941557,
+          "update_to_weight": 0.0005322448367065559,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 1.3331195816235726,
+          "update_to_weight": 0.0005511127193645962,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 4.056116501000361,
+      "train": {
+        "recognition": 0.2964233014732599,
+        "forecast": 0.30677636998395125
+      },
+      "held": {
+        "recognition": 0.37911527827382085,
+        "forecast": 0.39172443822026254
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": 0.05791632458567619,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.0924575171698691,
+          "update_to_weight": 0.0002826899478540551,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.0676469540247403,
+          "update_to_weight": 3.765141175580366e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.12700807151471705,
+          "update_to_weight": 0.00028676111320065736,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.2603638157573321,
+          "update_to_weight": 0.0006655347169460555,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.8382310616932137,
+          "update_to_weight": 0.00027589339323038666,
+          "zero_gradient_fraction": 0.08546839759715476,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 1.3786912860623612,
+          "update_to_weight": 0.000521213309974526,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.5043064656331842,
+          "update_to_weight": 0.000350911552869794,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 4.011944427002163,
+      "train": {
+        "recognition": 0.3241607407728831,
+        "forecast": 0.32822475656867023
+      },
+      "held": {
+        "recognition": 0.36609264463186264,
+        "forecast": 0.3835521385073662
+      }
+    }
+  ],
+  "recognition_42": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.3282019390026107,
+      "train": {
+        "recognition": 0.45637021015087764
+      },
+      "held": {
+        "recognition": 0.5700829192996024
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 1.2385544344959478,
+          "update_to_weight": 0.0013450218211913901,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 1.0045936179226918,
+          "update_to_weight": 0.00019938383748374237,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 2.2731133202010705,
+          "update_to_weight": 0.0019651635705499187,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 4.534896504720587,
+          "update_to_weight": 0.0039053039424600637,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 5.916539754913998,
+          "update_to_weight": 0.0012170582925713062,
+          "zero_gradient_fraction": 0.07234982779578607,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 7.052477533958463,
+          "update_to_weight": 0.002759016509814174,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.6426583280044724,
+      "train": {
+        "recognition": 0.30303259392579396
+      },
+      "held": {
+        "recognition": 0.3825348988175392
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.1165168218739736,
+          "update_to_weight": 0.00025064939179727483,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.09118735203155467,
+          "update_to_weight": 3.641902652603252e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.1953439956840792,
+          "update_to_weight": 0.00031798461862278114,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.38626973408307314,
+          "update_to_weight": 0.0006680843545799848,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 1.0757401935472428,
+          "update_to_weight": 0.00022683947433506157,
+          "zero_gradient_fraction": 0.11717452137358185,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 1.8160967493943245,
+          "update_to_weight": 0.0005942829728325906,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.558580812998116,
+      "train": {
+        "recognition": 0.2964266006524364
+      },
+      "held": {
+        "recognition": 0.38292433992028235
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.09450063950633007,
+          "update_to_weight": 0.00029170978599337246,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.07022941015218769,
+          "update_to_weight": 3.955681465088968e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.1282641549520384,
+          "update_to_weight": 0.0003231427796820495,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.26009348536728455,
+          "update_to_weight": 0.000719780252551355,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.7709713258315791,
+          "update_to_weight": 0.00024215571484271172,
+          "zero_gradient_fraction": 0.1289812727917342,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 1.0675675421199664,
+          "update_to_weight": 0.0005197444435185052,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.6354026659973897,
+      "train": {
+        "recognition": 0.3356491898496946
+      },
+      "held": {
+        "recognition": 0.3733798250555992
+      }
+    }
+  ],
+  "forecast_only_42": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.3115078750051907,
+      "train": {
+        "forecast": 0.4779681454102198
+      },
+      "held": {
+        "forecast": 0.5036427631974221
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.599609761042563,
+          "update_to_weight": 0.001344126354355074,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.46480878937156644,
+          "update_to_weight": 0.0001993425324891577,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 1.0603113887749,
+          "update_to_weight": 0.001965154948839901,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 2.0651895126411124,
+          "update_to_weight": 0.0039046300958492587,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 4.052615045656407,
+          "update_to_weight": 0.0019116809263003127,
+          "zero_gradient_fraction": 0.020059176570090216,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 3.3442373249299324,
+          "update_to_weight": 0.002758880862440498,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.9943257619961514,
+      "train": {
+        "forecast": 0.33855324176450574
+      },
+      "held": {
+        "forecast": 0.4333638891577721
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.03990646179009855,
+          "update_to_weight": 0.0001905081627826478,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.030671060961861063,
+          "update_to_weight": 2.570014224990842e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.06699936407634231,
+          "update_to_weight": 0.000203411040068848,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.13440951472131107,
+          "update_to_weight": 0.0004922744599271502,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.8446649796938652,
+          "update_to_weight": 0.0002768551032963403,
+          "zero_gradient_fraction": 0.08621467839174185,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 2.004767689689663,
+          "update_to_weight": 0.0005828930634798121,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.960223173002305,
+      "train": {
+        "forecast": 0.30581422572334604
+      },
+      "held": {
+        "forecast": 0.3892471119761467
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.011621137507632181,
+          "update_to_weight": 0.00025762182419069316,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.007942760889630059,
+          "update_to_weight": 3.133854430264159e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.010670636208451087,
+          "update_to_weight": 0.000189652819322961,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.02148643013880689,
+          "update_to_weight": 0.0005083934769903509,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.1226528951983919,
+          "update_to_weight": 0.00022541805030950216,
+          "zero_gradient_fraction": 0.09361473152324774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.2156308614810513,
+          "update_to_weight": 0.00035237451048788555,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.954654536995804,
+      "train": {
+        "forecast": 0.3144014423092206
+      },
+      "held": {
+        "forecast": 0.3746979370713234
+      }
+    }
+  ],
+  "direct_43": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.300320374997682,
+      "train": {
+        "recognition": 0.3958912163972854,
+        "forecast": 0.4358901520570119
+      },
+      "held": {
+        "recognition": 0.42108728811144824,
+        "forecast": 0.5463519603013993
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": 0.10790842026472092,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 1.1608701097676781,
+          "update_to_weight": 0.001346785947772504,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.8488608393526222,
+          "update_to_weight": 0.00020086712380471496,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 1.7649333377658563,
+          "update_to_weight": 0.0019640175670679453,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 3.393245373358074,
+          "update_to_weight": 0.00391215890180782,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 6.414456797425833,
+          "update_to_weight": 0.0018977707560692842,
+          "zero_gradient_fraction": 0.031446532356002775,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 4.091304184028265,
+          "update_to_weight": 0.002763644058240532,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 4.568791805318157,
+          "update_to_weight": 0.0027632538803614433,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.9833443320021615,
+      "train": {
+        "recognition": 0.3165120502312978,
+        "forecast": 0.3360049694776535
+      },
+      "held": {
+        "recognition": 0.37929915934801106,
+        "forecast": 0.4280452162027359
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": 0.10553662478923798,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.35139040996774695,
+          "update_to_weight": 0.0002760331300227545,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.2691745128715989,
+          "update_to_weight": 3.60992879326923e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.5217666125635336,
+          "update_to_weight": 0.0003020844793678242,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.9530087250095638,
+          "update_to_weight": 0.0006560333487012551,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 2.430062707614695,
+          "update_to_weight": 0.00037778967574695824,
+          "zero_gradient_fraction": 0.06922804801353227,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 3.6526276056759217,
+          "update_to_weight": 0.0004813877064009111,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.8065385819603459,
+          "update_to_weight": 0.0007976582875789264,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.9538369680012693,
+      "train": {
+        "recognition": 0.2990295781443516,
+        "forecast": 0.3461389186481635
+      },
+      "held": {
+        "recognition": 0.35076706409454345,
+        "forecast": 0.3961467981338501
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": 0.22021350264549255,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.1330813049121301,
+          "update_to_weight": 0.00028121748812748765,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.09525630754045722,
+          "update_to_weight": 3.7354614173381086e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.19692395711957716,
+          "update_to_weight": 0.00034125601156211125,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.34142148154195445,
+          "update_to_weight": 0.000653281041961429,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 1.1853626589593702,
+          "update_to_weight": 0.00029294985483638004,
+          "zero_gradient_fraction": 0.07756833904406663,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 1.701331316590923,
+          "update_to_weight": 0.0005927214163590033,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 1.5631426787952887,
+          "update_to_weight": 0.0005583166306872968,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.8725631830020575,
+      "train": {
+        "recognition": 0.28403732888400557,
+        "forecast": 0.35016096141189335
+      },
+      "held": {
+        "recognition": 0.4471896380186081,
+        "forecast": 0.46119973361492156
+      }
+    }
+  ],
+  "recognition_43": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.3147773509990657,
+      "train": {
+        "recognition": 0.3958912163972854
+      },
+      "held": {
+        "recognition": 0.42108728811144824
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.8035663059559014,
+          "update_to_weight": 0.0013469325319470367,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.5935816236399322,
+          "update_to_weight": 0.00020089762742380463,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 1.2256538938398442,
+          "update_to_weight": 0.00196395903739909,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 2.382232225615746,
+          "update_to_weight": 0.003912413241663838,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 3.6467609627377007,
+          "update_to_weight": 0.0012109026457707889,
+          "zero_gradient_fraction": 0.08188310372771475,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 4.091304184028265,
+          "update_to_weight": 0.002764979144805748,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.6495452460003435,
+      "train": {
+        "recognition": 0.31996343160669005
+      },
+      "held": {
+        "recognition": 0.38028417974710466
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.3898682344436178,
+          "update_to_weight": 0.00029418414574194224,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.29064428839961337,
+          "update_to_weight": 3.960492995192377e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.5536171280314596,
+          "update_to_weight": 0.0003320479362602834,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 1.014984845419512,
+          "update_to_weight": 0.0007102037755289038,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 2.629457611610841,
+          "update_to_weight": 0.000239547892326347,
+          "zero_gradient_fraction": 0.10758363300243112,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 4.206457349298653,
+          "update_to_weight": 0.0005022638950650382,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.5779278479967616,
+      "train": {
+        "recognition": 0.3538544883330663
+      },
+      "held": {
+        "recognition": 0.38283961862325666
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.17779366018492698,
+          "update_to_weight": 0.00026928216759443993,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.13063391269646907,
+          "update_to_weight": 3.873158334973994e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.2693952574976301,
+          "update_to_weight": 0.0003889193659532126,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.44912888597296774,
+          "update_to_weight": 0.0007162503721875341,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 1.3528808327363036,
+          "update_to_weight": 0.0002359135357371074,
+          "zero_gradient_fraction": 0.10652350081037278,
+          "missing_gradient_fraction": 0.5718251214434421,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 2.247110232524616,
+          "update_to_weight": 0.0006610635052467404,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        }
+      },
+      "seconds": 3.5398490559964557,
+      "train": {
+        "recognition": 0.33839102213581407
+      },
+      "held": {
+        "recognition": 0.5032700955867768
+      }
+    }
+  ],
+  "forecast_only_43": [
+    {
+      "epoch": 0,
+      "steps": 0,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {},
+      "seconds": 1.310549872003321,
+      "train": {
+        "forecast": 0.4358901520570119
+      },
+      "held": {
+        "forecast": 0.5463519603013993
+      }
+    },
+    {
+      "epoch": 1,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.7604172168304609,
+          "update_to_weight": 0.0013455805146380304,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.5684077613633216,
+          "update_to_weight": 0.00020080702384600804,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 1.2106867972932873,
+          "update_to_weight": 0.0019640191589055883,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 2.1368387897288947,
+          "update_to_weight": 0.003911476845611622,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 5.0173670323110295,
+          "update_to_weight": 0.0018997873098605875,
+          "zero_gradient_fraction": 0.03144707451422623,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 4.568791805318157,
+          "update_to_weight": 0.002763932580998876,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.9842026839978644,
+      "train": {
+        "forecast": 0.34110515341162684
+      },
+      "held": {
+        "forecast": 0.4406232565641403
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.050973028884118816,
+          "update_to_weight": 0.000265599504166124,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.03702761959282082,
+          "update_to_weight": 3.374409727236922e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.06736385841862373,
+          "update_to_weight": 0.00026223392429047365,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.12157452355586108,
+          "update_to_weight": 0.0005997448163086451,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.6116206629095752,
+          "update_to_weight": 0.0003486910705752083,
+          "zero_gradient_fraction": 0.07729983518390007,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 1.1462757202603002,
+          "update_to_weight": 0.0007470838924292952,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.994910677000007,
+      "train": {
+        "forecast": 0.32876201619704565
+      },
+      "held": {
+        "forecast": 0.38483840525150304
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 30,
+      "gradient_cosine_first_batch": null,
+      "components_first_update": {
+        "extractors": {
+          "gradient_l2_preclip": 0.03811556415469422,
+          "update_to_weight": 0.00023958974319828163,
+          "zero_gradient_fraction": 0.00041459369817578774,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "tokenizer": {
+          "gradient_l2_preclip": 0.026336683245827792,
+          "update_to_weight": 3.011945922057248e-05,
+          "zero_gradient_fraction": 0.19254658385093168,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.token_projection": {
+          "gradient_l2_preclip": 0.053639129655224,
+          "update_to_weight": 0.00030262092959056346,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "fusion.to_transformer": {
+          "gradient_l2_preclip": 0.08919162565860428,
+          "update_to_weight": 0.0005746711869728794,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "temporal_model": {
+          "gradient_l2_preclip": 0.44676097091666317,
+          "update_to_weight": 0.0002943244277958588,
+          "zero_gradient_fraction": 0.08223943875780708,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        },
+        "recognition_head": {
+          "gradient_l2_preclip": 0.0,
+          "update_to_weight": 0.0,
+          "zero_gradient_fraction": null,
+          "missing_gradient_fraction": 1.0,
+          "nonfinite_gradient_fraction": null
+        },
+        "forecasting_head": {
+          "gradient_l2_preclip": 0.9373444895735246,
+          "update_to_weight": 0.0005437609563637797,
+          "zero_gradient_fraction": 0.0,
+          "missing_gradient_fraction": 0.0,
+          "nonfinite_gradient_fraction": 0.0
+        }
+      },
+      "seconds": 3.8563514400011627,
+      "train": {
+        "forecast": 0.3451419411227107
+      },
+      "held": {
+        "forecast": 0.4561336435377598
+      }
+    }
+  ]
+}
