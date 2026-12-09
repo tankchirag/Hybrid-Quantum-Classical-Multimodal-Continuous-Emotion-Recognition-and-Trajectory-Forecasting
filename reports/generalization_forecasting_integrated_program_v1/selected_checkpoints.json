@@ -1,0 +1,104 @@
+{
+  "reference_42": {
+    "epoch": 3,
+    "criterion": 0.7502277955462623,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "e10181a18cd95de196b5c9518343287ad1e75cf024bd2d4e5fe7ccb0e715ff74",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299685888,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/reference_42/best.pt"
+  },
+  "offset_42": {
+    "epoch": 3,
+    "criterion": 0.7583985857655329,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "deb6cba17e5b504129647c8e733c56ee525959fd2dcc89d612b204020f31c9fe",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298866688,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/offset_42/best.pt"
+  },
+  "interior_change_42": {
+    "epoch": 3,
+    "criterion": 0.7390666780253259,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "622f6401a515999ac2f9046b374b5f8258acf0c68a58c717f5591b9a4c240650",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298807808,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/interior_change_42/best.pt"
+  },
+  "reference_43": {
+    "epoch": 2,
+    "criterion": 0.7468959000976152,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "c928a387a86867d230448f9e143bd7b845d56173929f6d73f52b76ed6fd10719",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298805248,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/reference_43/best.pt"
+  },
+  "offset_43": {
+    "epoch": 2,
+    "criterion": 0.7504220908001294,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "21e45b6a2e665cdc620643541be566ffb1646e50c99177f269dd44e9f9623980",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298866688,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/offset_43/best.pt"
+  },
+  "interior_change_43": {
+    "epoch": 2,
+    "criterion": 0.7463685673919589,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "4ca120568999b1e11ecdf622975cd93fe55e70780467e690771a21f422fda86f",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298807808,
+    "checkpoint": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk/study/interior_change_43/best.pt"
+  }
+}

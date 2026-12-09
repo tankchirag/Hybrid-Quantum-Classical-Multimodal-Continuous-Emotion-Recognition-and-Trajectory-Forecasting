@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "research_base": "37c7e58a5f5714c746ba2181525934897680b35f",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "stages": {
+    "A": "Verified nominal guarded raw CASE sample integrity and development-only OMG contract; playback certification open.",
+    "B": "Two seeds; offset augmentation worsened held CASE error in both development cohorts.",
+    "C": "Two seeds; increment loss improved confirmation levels and average change error versus direct; zero-change and repeatability gates failed.",
+    "D": "Separate confirmation cohort of five previously used development participants scored using inner-selected checkpoints only.",
+    "E": "Production wrapper contract passed in real-batch CPU checks; no intervention promoted or swept.",
+    "F": "Four treatments in each quantum topology passed an optimization update on real inputs. Native held-source performance attribution remains open."
+  },
+  "prior_completed": [
+    "Three-seed production B1/B2/B3/QSAL retrospective CASE and native OMG comparisons",
+    "CASE raw source recovery and guarded waveform comparison",
+    "Native/PCHIP target semantics and synthetic circuit-control verification"
+  ],
+  "prior_negative_or_inconclusive": [
+    "One-block decoder",
+    "Small GRU",
+    "Equal-source weighting",
+    "CASE descriptors and learned waveform comparison for motion",
+    "Anchored delta/residual losses",
+    "History centering for motion"
+  ],
+  "rq": {
+    "rq1": "Unresolved",
+    "rq2": "Unresolved",
+    "rq3": "Unresolved"
+  }
+}

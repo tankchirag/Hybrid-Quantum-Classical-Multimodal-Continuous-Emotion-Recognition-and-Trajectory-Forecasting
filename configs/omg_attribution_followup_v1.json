@@ -1,0 +1,13 @@
+{
+  "status": "real_batch_contract_passed_performance_comparison_deferred",
+  "dataset": "omg_native_va_windows_full_dev_candidate_v2",
+  "target": "Native utterance-assigned VA, 10 history steps and 10 future steps at 2 Hz; no VA history input",
+  "topologies": ["b3", "qsal"],
+  "treatments": ["trainable", "frozen", "nonentangling", "classical"],
+  "configs": ["configs/omg_b3_gpu_dev_v1.yaml", "configs/omg_qsal_gpu_dev_v1.yaml"],
+  "fixed": "Embeddings, source identities and masks, temporal stack and heads, caps, minibatch order, optimizer settings, simulator and initial rotations shared wherever applicable. Only maps change.",
+  "map": "4x3, default.qubit/backprop, 24 parameters per map except zero trainable in frozen. Match non-circuit initialization within each topology.",
+  "next_comparison": "Freeze original-development source fit, selection and separately held confirmation keys before training. First run seed 42, eight cells, 3 epochs, 8 windows per group initially as a feasibility check. Evaluate all in fixed order; checkpoint by earliest minimum equal-source sum of recognition/forecast VA MSE. Any early-stopping choice uses inner data only. Benchmark real elapsed time before increasing cap.",
+  "confirmatory_design": "Three matched seeds 42/43/44, fixed source cohorts, dataset and training recipe; prepare a power/sensitivity analysis from source-paired effects before committing a budget. Keep official test opaque.",
+  "analysis": "Active minus each control separately within B3 and QSAL. Participant-equivalent unit is source; average paired seed effects within source before bootstrap. Report CCC, Pearson, MSE, horizon, hold and change skill, source coverage, parameter count and timing. Require direction consistency across seeds and improvements over all three controls within a topology for a quantum-contribution claim. Use simultaneous intervals for the three prespecified contrasts. A simulator-only result cannot establish hardware/runtime advantage."
+}
