@@ -1,0 +1,46 @@
+{
+  "protocol": "convergence-remediation-v1",
+  "base_model_and_data_revision": "792450b33cf552d67aa9d9d505b88e42a9541f3d",
+  "shared": {
+    "primary_seed": 42,
+    "batch_size": 8,
+    "models": ["b1", "b2", "b3", "qsal"],
+    "optimizer": "AdamW",
+    "checkpoint_tie_break": "earliest",
+    "epoch_zero": "pre-update evaluation",
+    "gpu_concurrency": 1,
+    "loss": "joint direct level MSE",
+    "test_partition_accessed": false
+  },
+  "omg": {
+    "target": "native VA, 10 history/10 future, 2 Hz, cached video/audio/text",
+    "split": "first group fold from original training partition with split seed 42",
+    "max_windows_per_source": 128,
+    "epochs": 12,
+    "lr": 0.0003,
+    "weight_decay": "unchanged from per-wrapper production configuration",
+    "clip": 1.0,
+    "scheduler": "none",
+    "checkpoint_criterion": "sum of validation source-macro MSE supervised VA terms",
+    "small_fit": {"windows": 32, "epochs": 16, "updates": 64, "evaluate_training_windows": true},
+    "b2_controls": [
+      "direct with initialization and batch-order seed 43",
+      "predicted-current residual head plus displacement term",
+      "unchanged direct head plus displacement term",
+      "recognition only",
+      "forecast only",
+      "half-weight forecast level loss"
+    ]
+  },
+  "case": {
+    "target": "historical retrospective V1 scalar, 120 history/20 future, 2 Hz",
+    "split": "existing development-only subject-disjoint Fold 1",
+    "max_windows_per_subject_video": 4,
+    "epochs": 3,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "clip": 0.5,
+    "scheduler": "ReduceLROnPlateau, patience 3, factor 0.5",
+    "checkpoint_criterion": "sum of four pooled validation MSE terms"
+  }
+}

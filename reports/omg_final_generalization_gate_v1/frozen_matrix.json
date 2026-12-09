@@ -1,0 +1,33 @@
+{
+  "version": "final-domain-training-review-v1",
+  "seeds": [42, 43, 44],
+  "methods": ["b1", "b2", "b3", "qsal"],
+  "baselines": ["fit-only training mean", "fit-only standardized ridge", "model-predicted recognition hold"],
+  "metrics": ["recognition MSE RMSE CCC", "forecast level MSE RMSE CCC by horizon", "predicted-current and first-future displacement MSE and zero-change skill", "pooled and group-macro scores", "paired group contrasts"],
+  "jobs_executed": false,
+  "resources_per_job": {"partition": "gpu", "gpus": 1, "cpus": 4, "host_memory_gib": 40, "walltime": "03:00:00", "array_concurrency": 1},
+  "primary": {
+    "OMG_native": {
+      "status": "CPU production ready; authorize controlled comparison subject to GPU smoke",
+      "history_forecast_steps": [10, 10], "seconds_per_step": 0.5,
+      "split": "original training only: group fold 1 of 3 seeded with 42; outer 14-source development exploratory only",
+      "epochs": 12, "batch_size": 8, "maximum_windows_per_source": 128,
+      "training": "direct level MSE; AdamW LR 0.0003; clip 1.0; production modality projectors and masks",
+      "selection": "minimum sum of four global source-macro VA MSE terms; earliest minimum; fixed budget without early termination"
+    },
+    "CASE_historical": {
+      "status": "all four scalar wrappers CPU compatible; retrospective only; authorize controlled comparison subject to GPU smoke",
+      "history_forecast_steps": [120, 20], "seconds_per_step": 0.5,
+      "split": "existing five subject-disjoint development folds; run Fold 1 first as resource gate, then all five without retuning",
+      "epochs": 3, "batch_size": 8,
+      "training": "sum of four VA MSE terms; AdamW LR and weight decay 0.0001; clip 0.5",
+      "selection": "minimum global pooled sum of four VA MSE terms through the existing driver; subject macro reported separately"
+    }
+  },
+  "secondary_or_blocked": {
+    "OMG_PCHIP": "secondary reconstructed endpoint only; existing 277/46 matched subset and H0 support check; full-budget paired training integration not verified",
+    "CASE_prospective": "blocked on original DAQ files, acquisition boundaries and common-clock verification",
+    "CASE_V2_four_method": "B2 waveform path only verified; not part of scalar four-method comparison",
+    "within_topology_attribution": "active, frozen, nonentangling and parameter-matched classical map controls CPU-verified for B3/QSAL; full real-data training integration incomplete"
+  }
+}

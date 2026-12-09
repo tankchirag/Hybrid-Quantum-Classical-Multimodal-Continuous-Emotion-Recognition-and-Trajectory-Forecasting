@@ -1,0 +1,1164 @@
+{
+  "integration_before": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+  "remote_heads": {
+    "archive/case-b2-v1-diagnostics-recovered-20261206": "9b522e02a7fe8f1dddaac32bde60c7163ec163d2",
+    "chore/repository-cleanup": "73d61302777fd9f82f54542d3a4c7a0e84f244ff",
+    "feature/history-encoder": "4417cd1130b2fd49901f160493db154cb0d5f5c9",
+    "feature/physiological-validation": "22a7bb25621c1cb610766538eec4f81dc3e38e1b",
+    "hpc/omg-phase2": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+    "integration/case-v2-omg-phase2-20261206": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+    "integration/shared-framework": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+    "main": "cb0dd7c5072adbd2e3682845ab25fb8056afcf97",
+    "perf/b3-qsal-runtime-opt": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+    "phase1/case-audit": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+    "phase1/case-preprocessing": "cb25e8939f5d555a379e7706588edf2b0526894a",
+    "phase1/dataset-loader": "6413fff9f242630fddd42727549b7ff1aede8bde",
+    "phase2_omg_preprocessing": "3fe8fdea372a1d17b3578a5c92ec274a85f1c591",
+    "phase_1_case": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+    "phase_1_case_training_b2": "0425b741b5b78abbf513f6f586dd986ae7bc7aab",
+    "phase_2_omg_audit": "26e8d53d60da7fb24c9de37b663bbc262c4ccdf7",
+    "recola-sewa-archive": "0149e96816e86a44dafb303afd8e704bc3c73918",
+    "research/b2-generalisation": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+    "research/case-causal-information-generalisation-v1": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+    "research/case-causal-normalization-persistent-v1": "2f8827ce6103befd44c56886b970c76448ec79cc",
+    "research/case-v2-waveforms": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+    "research/omg-expressive-information-v1": "13af877c195998864d4edd2599ddb40f479abe33",
+    "synthetic-dataset": "f8c121c4ec737cbbecdd8c958a5b3d0431597004",
+    "synthetic-multimodal-framework": "69114b45c087b8879c5299e7cbcfb97bd27a2c12"
+  },
+  "worktrees": [
+    {
+      "path": "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting",
+      "head": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "branch": "research/b2-generalisation",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-b1",
+      "head": "2bd196bfde7f2a876c656518b0ddef5a30801080",
+      "branch": "phase_1_case_training_b1",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-b3-qsal-opt",
+      "head": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "branch": "perf/b3-qsal-runtime-opt",
+      "status": [
+        "?? before_dependency_update.patch",
+        "?? capture_b3_runtime.sbatch",
+        "?? capture_qsal_runtime.sbatch",
+        "?? cpu_quantum_candidate_screen.sbatch",
+        "?? cpu_quantum_candidate_smoke.sbatch",
+        "?? debug_report_20261116_185429.json",
+        "?? debug_report_20261116_185429.txt",
+        "?? environment-freeze-py311-cu121.txt",
+        "?? quantum-environment-summary.txt",
+        "?? requirements-no-torch.txt",
+        "?? slurm/case_a10080_epoch1_8303_original.sbatch",
+        "?? slurm/case_a10080_epoch1_single_gpu.sbatch",
+        "?? slurm/case_a10080_epoch1_single_gpu_retry2.sbatch",
+        "?? slurm/qsal_runtime_final_7898_completion_summary.txt"
+      ],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-integration",
+      "head": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "branch": "integration/shared-framework",
+      "status": [
+        "?? docs/research/ai_audits/"
+      ],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-CASE-B2-V1-Recovery",
+      "head": "9b522e02a7fe8f1dddaac32bde60c7163ec163d2",
+      "branch": "archive/case-b2-v1-diagnostics-recovered-20261206",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-CASE-Causal-Information-V1",
+      "head": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+      "branch": "research/case-causal-information-generalisation-v1",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-CASE-Causal-Normalization-V1",
+      "head": "2f8827ce6103befd44c56886b970c76448ec79cc",
+      "branch": "research/case-causal-normalization-persistent-v1",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-CASE-OMG-Integration",
+      "head": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "branch": "integration/case-v2-omg-phase2-20261206",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-CASE-V2",
+      "head": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "branch": "research/case-v2-hpc",
+      "status": [],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/Thesis-OMG-Expressive-Information-V1",
+      "head": "13af877c195998864d4edd2599ddb40f479abe33",
+      "branch": "research/omg-expressive-information-v1",
+      "status": [
+        "?? docs/research/ai_audits/",
+        "?? reports/omg_final_generalization_repeat_v1/",
+        "?? reports/omg_final_readiness_stage_v1/"
+      ],
+      "inspection_error": null
+    },
+    {
+      "path": "/hpc/home/chandrayan/projects/thesis-omg-phase2",
+      "head": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+      "branch": "hpc/omg-phase2",
+      "status": [
+        "?? reports/omg_b2_backward_preflight.json",
+        "?? reports/omg_b2_full_model_preflight.json",
+        "?? reports/omg_b2_training_interface_preflight.json",
+        "?? tools/diagnostics/diagnose_omg_b2_integration.py.pre_missing_sample_fix"
+      ],
+      "inspection_error": null
+    },
+    {
+      "path": "/tmp/case-causal-normalization-v1",
+      "head": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "branch": "research/case-causal-normalization-v1",
+      "status": [
+        "?? configs/datasets/case_causal_normalization_v1.yaml",
+        "?? datasets/preprocessing/case_causal.py",
+        "?? datasets/wrappers/case_causal_dataset.py",
+        "?? docs/research/ai_audits/",
+        "?? tests/test_case_causal_preprocessing.py",
+        "?? tools/case_causal/"
+      ],
+      "inspection_error": null
+    }
+  ],
+  "branches": [
+    {
+      "branch": "archive/b2-pre-generalisation-20261122",
+      "commit": "0425b741b5b78abbf513f6f586dd986ae7bc7aab",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": null,
+      "remote_comparison_sha": null,
+      "ahead_behind": null,
+      "base_with_integration": "0425b741b5b78abbf513f6f586dd986ae7bc7aab",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "preserved archival history and documentation"
+    },
+    {
+      "branch": "archive/case-b2-v1-diagnostics-recovered-20261206",
+      "commit": "9b522e02a7fe8f1dddaac32bde60c7163ec163d2",
+      "local": true,
+      "upstream": "origin/archive/case-b2-v1-diagnostics-recovered-20261206",
+      "remote_same_name": "9b522e02a7fe8f1dddaac32bde60c7163ec163d2",
+      "remote_comparison_sha": "9b522e02a7fe8f1dddaac32bde60c7163ec163d2",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "unique_commits": [
+        "9b522e02a7fe8f1dddaac32bde60c7163ec163d2\tarchive(case-b2): preserve historical generalization and residual forecasting experiments"
+      ],
+      "changed_paths": [
+        "A\tdocs/research/CASE_B2_V1_Historical_Recovery_2026-12-06.md",
+        "A\tdocs/research/CASE_Phase1_B2_Generalisation_Validation_Forecasting_Technical_Record_UPDATED_2026-11-30.md",
+        "A\tslurm/archive/case_b2_v1/diagnose_b2_decoder_dynamics.sbatch",
+        "A\tslurm/archive/case_b2_v1/evaluate_b2_best_comparison.sbatch",
+        "A\tslurm/archive/case_b2_v1/evaluate_b2_decoder2_depthaware.sbatch",
+        "A\tslurm/archive/case_b2_v1/evaluate_b2_trajectory.sbatch",
+        "A\tslurm/archive/case_b2_v1/evaluate_case_b2_fixed.sbatch",
+        "A\tslurm/archive/case_b2_v1/evaluate_case_b2_subject_generalization.sbatch",
+        "A\tslurm/archive/case_b2_v1/train_b2_decoder2.sbatch",
+        "A\tslurm/archive/case_b2_v1/train_case_b2_dropout030.sbatch",
+        "A\tslurm/archive/case_b2_v1/train_case_b2_fixed_mse.sbatch",
+        "A\tslurm/archive/case_b2_v1/train_case_b2_fixed_mse_full.sbatch",
+        "A\tslurm/archive/case_b2_v1/train_case_b2_fixed_mse_safe.sbatch",
+        "A\tslurm/case_b2_residual_eval.sbatch",
+        "A\tslurm/case_b2_residual_smoke.sbatch",
+        "A\tslurm/case_b2_residual_train.sbatch",
+        "A\tslurm/case_change_probe.sbatch",
+        "A\tslurm/case_dynamic_probe.sbatch",
+        "A\tslurm/case_four_method_generalization.sbatch",
+        "A\ttests/diagnostics/test_temporal_conditional_forecasting.py",
+        "A\ttests/diagnostics/test_temporal_synthetic_forecasting.py",
+        "A\ttools/diagnostics/evaluate_case_b2_residual_generalization.py",
+        "A\ttools/diagnostics/evaluate_case_four_method_generalization.py",
+        "A\ttools/diagnostics/probe_case_physio_dynamic_ablation.py",
+        "A\ttools/diagnostics/probe_case_physio_future_change.py",
+        "A\ttraining/case_b2_residual_h0.py",
+        "A\ttraining/train_case_b2_residual_cv.py"
+      ],
+      "changed_file_counts": {
+        "python": 8,
+        "config": 0,
+        "markdown": 2,
+        "results": 0,
+        "tests": 2
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-CASE-B2-V1-Recovery"
+      ],
+      "disposition": "preserved archival history and documentation"
+    },
+    {
+      "branch": "backup/b2-generalisation-pre-v2-update-20261206",
+      "commit": "a105fc62e6a6ab62dbcc39309225cca0b817ceb3",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": null,
+      "remote_comparison_sha": null,
+      "ahead_behind": null,
+      "base_with_integration": "a105fc62e6a6ab62dbcc39309225cca0b817ceb3",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "preserved archival history and documentation"
+    },
+    {
+      "branch": "chore/repository-cleanup",
+      "commit": "73d61302777fd9f82f54542d3a4c7a0e84f244ff",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "73d61302777fd9f82f54542d3a4c7a0e84f244ff",
+      "remote_comparison_sha": "73d61302777fd9f82f54542d3a4c7a0e84f244ff",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "73d61302777fd9f82f54542d3a4c7a0e84f244ff",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "feature/history-encoder",
+      "commit": "4417cd1130b2fd49901f160493db154cb0d5f5c9",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "4417cd1130b2fd49901f160493db154cb0d5f5c9",
+      "remote_comparison_sha": "4417cd1130b2fd49901f160493db154cb0d5f5c9",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "4417cd1130b2fd49901f160493db154cb0d5f5c9",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "feature/physiological-validation",
+      "commit": "22a7bb25621c1cb610766538eec4f81dc3e38e1b",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "22a7bb25621c1cb610766538eec4f81dc3e38e1b",
+      "remote_comparison_sha": "22a7bb25621c1cb610766538eec4f81dc3e38e1b",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "22a7bb25621c1cb610766538eec4f81dc3e38e1b",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "hpc/omg-phase2",
+      "commit": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+      "local": true,
+      "upstream": "origin/hpc/omg-phase2",
+      "remote_same_name": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+      "remote_comparison_sha": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "b12d43fe97e2280656f5d403155d19ab6dd2e43e",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/thesis-omg-phase2"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "integration/case-v2-omg-phase2-20261206",
+      "commit": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "local": true,
+      "upstream": "origin/integration/case-v2-omg-phase2-20261206",
+      "remote_same_name": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "remote_comparison_sha": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-CASE-OMG-Integration"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "integration/shared-framework",
+      "commit": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "local": true,
+      "upstream": "origin/integration/shared-framework",
+      "remote_same_name": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "remote_comparison_sha": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-integration"
+      ],
+      "disposition": "integration target"
+    },
+    {
+      "branch": "main",
+      "commit": "cb0dd7c5072adbd2e3682845ab25fb8056afcf97",
+      "local": true,
+      "upstream": "origin/main",
+      "remote_same_name": "cb0dd7c5072adbd2e3682845ab25fb8056afcf97",
+      "remote_comparison_sha": "cb0dd7c5072adbd2e3682845ab25fb8056afcf97",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+      "unique_commits": [
+        "cb0dd7c5072adbd2e3682845ab25fb8056afcf97\tMerge pull request #2 from tankchirag/phase_1_case"
+      ],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "preserved separate historical or experimental branch"
+    },
+    {
+      "branch": "perf/b3-qsal-runtime-opt",
+      "commit": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "local": true,
+      "upstream": "origin/perf/b3-qsal-runtime-opt",
+      "remote_same_name": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "remote_comparison_sha": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-b3-qsal-opt"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase1/case-audit",
+      "commit": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "remote_comparison_sha": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase1/case-preprocessing",
+      "commit": "cb25e8939f5d555a379e7706588edf2b0526894a",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "cb25e8939f5d555a379e7706588edf2b0526894a",
+      "remote_comparison_sha": "cb25e8939f5d555a379e7706588edf2b0526894a",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "cb25e8939f5d555a379e7706588edf2b0526894a",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase1/dataset-loader",
+      "commit": "6413fff9f242630fddd42727549b7ff1aede8bde",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "6413fff9f242630fddd42727549b7ff1aede8bde",
+      "remote_comparison_sha": "6413fff9f242630fddd42727549b7ff1aede8bde",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "6413fff9f242630fddd42727549b7ff1aede8bde",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase2_omg_preprocessing",
+      "commit": "3fe8fdea372a1d17b3578a5c92ec274a85f1c591",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "3fe8fdea372a1d17b3578a5c92ec274a85f1c591",
+      "remote_comparison_sha": "3fe8fdea372a1d17b3578a5c92ec274a85f1c591",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "3fe8fdea372a1d17b3578a5c92ec274a85f1c591",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase_1_case",
+      "commit": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+      "remote_comparison_sha": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "dbdc6764e1e16a26cfad0a04ad096ed3a7c81017",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase_1_case_training_b1",
+      "commit": "2bd196bfde7f2a876c656518b0ddef5a30801080",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": null,
+      "remote_comparison_sha": null,
+      "ahead_behind": null,
+      "base_with_integration": "2bd196bfde7f2a876c656518b0ddef5a30801080",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting-b1"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase_1_case_training_b2",
+      "commit": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "local": true,
+      "upstream": "origin/phase_1_case_training_b2",
+      "remote_same_name": "0425b741b5b78abbf513f6f586dd986ae7bc7aab",
+      "remote_comparison_sha": "0425b741b5b78abbf513f6f586dd986ae7bc7aab",
+      "ahead_behind": [
+        3,
+        0
+      ],
+      "base_with_integration": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "phase_2_omg_audit",
+      "commit": "26e8d53d60da7fb24c9de37b663bbc262c4ccdf7",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "26e8d53d60da7fb24c9de37b663bbc262c4ccdf7",
+      "remote_comparison_sha": "26e8d53d60da7fb24c9de37b663bbc262c4ccdf7",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "26e8d53d60da7fb24c9de37b663bbc262c4ccdf7",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "recola-sewa-archive",
+      "commit": "0149e96816e86a44dafb303afd8e704bc3c73918",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "0149e96816e86a44dafb303afd8e704bc3c73918",
+      "remote_comparison_sha": "0149e96816e86a44dafb303afd8e704bc3c73918",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "0149e96816e86a44dafb303afd8e704bc3c73918",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/b2-generalisation",
+      "commit": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "local": true,
+      "upstream": "origin/research/b2-generalisation",
+      "remote_same_name": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "remote_comparison_sha": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/case-causal-information-generalisation-v1",
+      "commit": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+      "remote_comparison_sha": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [
+        "f98a68def23b84656abc0df8849d9ffb0ebd28ee\tresearch(case): measure historical forecasting information and preflight causal comparison",
+        "2f8827ce6103befd44c56886b970c76448ec79cc\tresearch(case): add versioned prospective causal preprocessing and validation tests"
+      ],
+      "changed_paths": [
+        "A\tconfigs/datasets/case_causal_normalization_v1.yaml",
+        "A\tconfigs/experiments/case_causal_matched_b2_v1.yaml",
+        "A\tdatasets/preprocessing/case_causal.py",
+        "A\tdatasets/wrappers/case_causal_dataset.py",
+        "A\tdocs/research/CASE_Causal_Validation_Forecasting_Information_and_Generalization_v1.md",
+        "A\tdocs/research/ai_audits/CASE_Causal_Preprocessing_CPU_Verification_v1.json",
+        "A\tdocs/research/ai_audits/CASE_Causal_Preprocessing_Implementation_and_Validation.md",
+        "A\treports/case_causal_information_v1/acquisition_boundary_audit.json",
+        "A\treports/case_causal_information_v1/cpu_tests_v1.json",
+        "A\treports/case_causal_information_v1/data_provenance.json",
+        "A\treports/case_causal_information_v1/experiment_readiness.json",
+        "A\treports/case_causal_information_v1/forecast_baseline_comparison.csv",
+        "A\treports/case_causal_information_v1/forecast_displacement_metrics.csv",
+        "A\treports/case_causal_information_v1/forecast_horizon_metrics.csv",
+        "A\treports/case_causal_information_v1/generalization/aggregate_horizon_diagnostics.svg",
+        "A\treports/case_causal_information_v1/generalization/paired_subject_uncertainty.json",
+        "A\treports/case_causal_information_v1/generalization/phase_adjusted_horizons.csv",
+        "A\treports/case_causal_information_v1/generalization/phase_adjusted_probe.csv",
+        "A\treports/case_causal_information_v1/historical_modality_distribution.csv",
+        "A\treports/case_causal_information_v1/information_probe_results.json",
+        "A\treports/case_causal_information_v1/numeric_reproduction.json",
+        "A\treports/case_causal_information_v1/replay/replay_baseline_comparison.csv",
+        "A\treports/case_causal_information_v1/replay/replay_horizon_metrics.csv",
+        "A\treports/case_causal_information_v1/replay/replay_provenance.json",
+        "A\treports/case_causal_information_v1/replay/replay_subject_metrics.csv",
+        "A\treports/case_causal_information_v1/subject_macro_metrics.csv",
+        "A\tslurm/case_causal_matched_b2_v1.sbatch",
+        "A\ttests/test_case_causal_information.py",
+        "A\ttests/test_case_causal_preprocessing.py",
+        "A\ttools/case_causal/__init__.py",
+        "A\ttools/case_causal/acquisition_audit.py",
+        "A\ttools/case_causal/build.py",
+        "A\ttools/case_causal/generalization.py",
+        "A\ttools/case_causal/information.py",
+        "A\ttools/case_causal/replay_information.py",
+        "A\ttraining/case_causal_matched_b2.py"
+      ],
+      "changed_file_counts": {
+        "python": 11,
+        "config": 2,
+        "markdown": 2,
+        "results": 20,
+        "tests": 2
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-CASE-Causal-Information-V1"
+      ],
+      "disposition": "verified source, scoped integration"
+    },
+    {
+      "branch": "research/case-causal-normalization-persistent-v1",
+      "commit": "2f8827ce6103befd44c56886b970c76448ec79cc",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": "2f8827ce6103befd44c56886b970c76448ec79cc",
+      "remote_comparison_sha": "2f8827ce6103befd44c56886b970c76448ec79cc",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [
+        "2f8827ce6103befd44c56886b970c76448ec79cc\tresearch(case): add versioned prospective causal preprocessing and validation tests"
+      ],
+      "changed_paths": [
+        "A\tconfigs/datasets/case_causal_normalization_v1.yaml",
+        "A\tdatasets/preprocessing/case_causal.py",
+        "A\tdatasets/wrappers/case_causal_dataset.py",
+        "A\tdocs/research/ai_audits/CASE_Causal_Preprocessing_CPU_Verification_v1.json",
+        "A\tdocs/research/ai_audits/CASE_Causal_Preprocessing_Implementation_and_Validation.md",
+        "A\ttests/test_case_causal_preprocessing.py",
+        "A\ttools/case_causal/__init__.py",
+        "A\ttools/case_causal/build.py"
+      ],
+      "changed_file_counts": {
+        "python": 5,
+        "config": 1,
+        "markdown": 1,
+        "results": 1,
+        "tests": 1
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-CASE-Causal-Normalization-V1"
+      ],
+      "disposition": "verified source, scoped integration"
+    },
+    {
+      "branch": "research/case-causal-normalization-v1",
+      "commit": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": null,
+      "remote_comparison_sha": null,
+      "ahead_behind": null,
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/tmp/case-causal-normalization-v1"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/case-generalisation-audit",
+      "commit": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": null,
+      "remote_comparison_sha": null,
+      "ahead_behind": null,
+      "base_with_integration": "6225bebd9c5cbb4e1c67213c6bdf8f29fcfb09eb",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/case-v2-hpc",
+      "commit": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "local": true,
+      "upstream": "origin/research/case-v2-waveforms",
+      "remote_same_name": null,
+      "remote_comparison_sha": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-CASE-V2"
+      ],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/case-v2-waveforms",
+      "commit": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "remote_comparison_sha": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "research/omg-expressive-information-v1",
+      "commit": "13af877c195998864d4edd2599ddb40f479abe33",
+      "local": true,
+      "upstream": null,
+      "remote_same_name": "13af877c195998864d4edd2599ddb40f479abe33",
+      "remote_comparison_sha": "13af877c195998864d4edd2599ddb40f479abe33",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+      "unique_commits": [
+        "13af877c195998864d4edd2599ddb40f479abe33\tTest matched OMG B2 decoder-depth intervention across held-source folds",
+        "5855e25eff197b40a4fda463d9b76037d6903f73\tVerify raw CASE causal support and test matched forecasting remedies",
+        "754aa287f76d1ea8dc7dc43b4aae5459084a16d3\tPublish verified full-window three-seed CASE Fold 1 comparison",
+        "c19f0fdad6e9ce5f3581b0d5763ce9eb5f5b474b\tGate final CASE publication on complete verified artifacts",
+        "06d31d52290f5bbdf6d5e0ee6a2ddcbf84949840\tPublish verified three-seed native OMG comparison",
+        "5275b371af984f680a22794d134b34e72c55ddcd\tAssemble staged thesis evidence and paired joint scores",
+        "d670c2f5f9dc0822145173c156d2c61ece7b3f01\tFreeze staged production multiseed thesis comparison",
+        "067abc3f801eca6c4164fe3491d99b873555b62e\tPreserve aggregate convergence curves and paired metrics",
+        "8ab420b69ccf10926b0fb5e29167a36d47356f67\tVerify sustained OMG and CASE training convergence on GPU",
+        "792450b33cf552d67aa9d9d505b88e42a9541f3d\tresearch: freeze matched domain protocols after final source-generalization gate",
+        "36632fbe1946a62db2e772f4d30bb25a0cfda15f\tresearch(omg): verify production training and test forecast remediation",
+        "0ec36dd59a7e336be6e9b02719a4557db190979d\tresearch(omg): compare matched midpoint targets and controlled circuit learning",
+        "bfc6d0a7e608bbcbf2d49c8ab0b8d6ab555b0f3e\tresearch(omg): verify utterance dynamics and source-held-out multimodal information"
+      ],
+      "changed_paths": [
+        "A\tconfigs/convergence_remediation_v1.json",
+        "A\tconfigs/final_multiseed_v1.json",
+        "A\tconfigs/focused_generalization_forecasting_v1.json",
+        "A\tconfigs/generalization_forecasting_remediation_v1.json",
+        "A\tconfigs/omg_final_generalization_gate_cpu_v1.yaml",
+        "A\tconfigs/omg_production_remediation_cpu_v1.yaml",
+        "A\tconfigs/omg_production_remediation_gpu_review_v1.yaml",
+        "A\tconfigs/omg_protocol_cpu_pilot_v1.yaml",
+        "M\tdatasets/loaders/omg_native_va_window_dataset.py",
+        "A\tdatasets/preprocessing/omg/matched_pchip_protocol.py",
+        "A\tdocs/research/Controlled_Multiseed_B1_B2_B3_QSAL_Comparison_v1.md",
+        "A\tdocs/research/End_to_End_Training_Convergence_and_Generalization_Remediation_v1.md",
+        "A\tdocs/research/Final_Generalization_Verification_and_Training_Readiness_v1.md",
+        "A\tdocs/research/Focused_Generalization_and_Forecasting_Improvement_v1.md",
+        "A\tdocs/research/Generalization_Overfitting_and_Forecasting_Root_Cause_Remediation_v1.md",
+        "A\tdocs/research/OMG_Expressive_Information_Recognition_and_Forecasting_v1.md",
+        "A\tdocs/research/OMG_Optimization_Generalization_and_Forecasting_Remediation_v1.md",
+        "A\tdocs/research/OMG_Target_Reconstruction_PCHIP_and_Quantum_Controlled_Experiments_v1.md",
+        "A\tmodels/fusion/omg_circuit_controls.py",
+        "A\tmodels/wrappers/case_waveform_interface.py",
+        "A\treports/convergence_remediation_v1/cache_benchmark.json",
+        "A\treports/convergence_remediation_v1/current_slurm.psv",
+        "A\treports/convergence_remediation_v1/error_classification.json",
+        "A\treports/convergence_remediation_v1/historical_convergence.json",
+        "A\treports/convergence_remediation_v1/historical_slurm.psv",
+        "A\treports/convergence_remediation_v1/learning_curves.csv",
+        "A\treports/convergence_remediation_v1/learning_curves.svg",
+        "A\treports/convergence_remediation_v1/loader_integrity.json",
+        "A\treports/convergence_remediation_v1/optimization_diagnostics.json",
+        "A\treports/convergence_remediation_v1/paired_group_contrasts.csv",
+        "A\treports/convergence_remediation_v1/pilot_provenance.json",
+        "A\treports/convergence_remediation_v1/references.json",
+        "A\treports/convergence_remediation_v1/selected_horizons.csv",
+        "A\treports/convergence_remediation_v1/selected_metrics.csv",
+        "A\treports/convergence_remediation_v1/smoke_results.json",
+        "A\treports/convergence_remediation_v1/splits.json",
+        "A\treports/convergence_remediation_v1/verification.json",
+        "A\treports/final_multiseed_comparison_v1/case/aggregate.csv",
+        "A\treports/final_multiseed_comparison_v1/case/aggregate.json",
+        "A\treports/final_multiseed_comparison_v1/case/checkpoint_manifest.json",
+        "A\treports/final_multiseed_comparison_v1/case/horizon_displacement.svg",
+        "A\treports/final_multiseed_comparison_v1/case/horizons.csv",
+        "A\treports/final_multiseed_comparison_v1/case/inputs.json",
+        "A\treports/final_multiseed_comparison_v1/case/learning_curves.csv",
+        "A\treports/final_multiseed_comparison_v1/case/optimization.json",
+        "A\treports/final_multiseed_comparison_v1/case/paired_group_uncertainty.csv",
+        "A\treports/final_multiseed_comparison_v1/case/recognition_forecast_curves.svg",
+        "A\treports/final_multiseed_comparison_v1/case/references.json",
+        "A\treports/final_multiseed_comparison_v1/case/resources.psv",
+        "A\treports/final_multiseed_comparison_v1/case/selected_metrics.csv",
+        "A\treports/final_multiseed_comparison_v1/execution_status.json",
+        "A\treports/final_multiseed_comparison_v1/omg/aggregate.csv",
+        "A\treports/final_multiseed_comparison_v1/omg/aggregate.json",
+        "A\treports/final_multiseed_comparison_v1/omg/checkpoint_manifest.json",
+        "A\treports/final_multiseed_comparison_v1/omg/horizon_displacement.svg",
+        "A\treports/final_multiseed_comparison_v1/omg/horizons.csv",
+        "A\treports/final_multiseed_comparison_v1/omg/inputs.json",
+        "A\treports/final_multiseed_comparison_v1/omg/learning_curves.csv",
+        "A\treports/final_multiseed_comparison_v1/omg/optimization.json",
+        "A\treports/final_multiseed_comparison_v1/omg/paired_group_uncertainty.csv",
+        "A\treports/final_multiseed_comparison_v1/omg/recognition_forecast_curves.svg",
+        "A\treports/final_multiseed_comparison_v1/omg/references.json",
+        "A\treports/final_multiseed_comparison_v1/omg/resources.psv",
+        "A\treports/final_multiseed_comparison_v1/omg/selected_metrics.csv",
+        "A\treports/final_multiseed_comparison_v1/omg_case_stage_gate.json",
+        "A\treports/final_multiseed_comparison_v1/scheduler_snapshot.psv",
+        "A\treports/focused_generalization_forecasting_v1/curves.csv",
+        "A\treports/focused_generalization_forecasting_v1/decoder_depth_comparison.svg",
+        "A\treports/focused_generalization_forecasting_v1/horizons.csv",
+        "A\treports/focused_generalization_forecasting_v1/paired_uncertainty.csv",
+        "A\treports/focused_generalization_forecasting_v1/references.json",
+        "A\treports/focused_generalization_forecasting_v1/resources.psv",
+        "A\treports/focused_generalization_forecasting_v1/trial_manifest.json",
+        "A\treports/focused_generalization_forecasting_v1/verification.json",
+        "A\treports/generalization_forecasting_remediation_v1/baseline_verification.json",
+        "A\treports/generalization_forecasting_remediation_v1/case_centered.json",
+        "A\treports/generalization_forecasting_remediation_v1/case_waveform_interface.json",
+        "A\treports/generalization_forecasting_remediation_v1/levels_and_changes.svg",
+        "A\treports/generalization_forecasting_remediation_v1/omg_probe.json",
+        "A\treports/generalization_forecasting_remediation_v1/resources.psv",
+        "A\treports/generalization_forecasting_remediation_v1/verification.json",
+        "A\treports/omg_expressive_information_v1/cpu_tests_v1.json",
+        "A\treports/omg_expressive_information_v1/grouped_pilot/selected_horizons.csv",
+        "A\treports/omg_expressive_information_v1/grouped_pilot/selected_strata.csv",
+        "A\treports/omg_expressive_information_v1/grouped_pilot/selected_validation.csv",
+        "A\treports/omg_expressive_information_v1/grouped_pilot/selection.json",
+        "A\treports/omg_expressive_information_v1/grouped_pilot/train_group_cv.csv",
+        "A\treports/omg_expressive_information_v1/horizon_metrics.csv",
+        "A\treports/omg_expressive_information_v1/numeric_reproduction.json",
+        "A\treports/omg_expressive_information_v1/paired_source_uncertainty.json",
+        "A\treports/omg_expressive_information_v1/pooled_and_macro.csv",
+        "A\treports/omg_expressive_information_v1/provenance.json",
+        "A\treports/omg_expressive_information_v1/source_group_metrics.csv",
+        "A\treports/omg_expressive_information_v1/target_and_transition_summary.json",
+        "A\treports/omg_expressive_information_v1/transition_and_availability_strata.csv",
+        "A\treports/omg_expressive_information_v1/transition_and_level_horizons.svg",
+        "A\treports/omg_expressive_information_v1/transition_probe.json",
+        "A\treports/omg_final_generalization_gate_v1/domain_readiness.json",
+        "A\treports/omg_final_generalization_gate_v1/fold_metrics.csv",
+        "A\treports/omg_final_generalization_gate_v1/fold_summary.csv",
+        "A\treports/omg_final_generalization_gate_v1/frozen_matrix.json",
+        "A\treports/omg_final_generalization_gate_v1/horizon_metrics.csv",
+        "A\treports/omg_final_generalization_gate_v1/joint_oof_summary.json",
+        "A\treports/omg_final_generalization_gate_v1/learning_curves.json",
+        "A\treports/omg_final_generalization_gate_v1/multifold_manifest.json",
+        "A\treports/omg_final_generalization_gate_v1/oof_paired_effects.json",
+        "A\treports/omg_final_generalization_gate_v1/selected_checkpoints.json",
+        "A\treports/omg_final_generalization_gate_v1/source_metrics.csv",
+        "A\treports/omg_final_generalization_gate_v1/transition_strata.csv",
+        "A\treports/omg_generalization_forecasting_remediation_v1/anonymous_source_metrics.csv",
+        "A\treports/omg_generalization_forecasting_remediation_v1/checkpoint_and_mask_contracts.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/cpu_regression_record.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/experiment_provenance.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/horizons.csv",
+        "A\treports/omg_generalization_forecasting_remediation_v1/learning_curves.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/paired_source_contrasts.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/pchip_coverage_sensitivity.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/production_learning_curves.svg",
+        "A\treports/omg_generalization_forecasting_remediation_v1/production_optimizer_audit.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/selected_metrics.csv",
+        "A\treports/omg_generalization_forecasting_remediation_v1/selection_and_gap.csv",
+        "A\treports/omg_generalization_forecasting_remediation_v1/training_readiness.json",
+        "A\treports/omg_generalization_forecasting_remediation_v1/transition_strata.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/anchor_error_decomposition.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/circuit_controls/finite_difference_gradient_checks.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/circuit_controls/synthetic_fusion_training.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/conventions_and_provenance.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/experimental_readiness.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/horizons.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/matched_target_displacement.svg",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/neural_cpu/inner_source_cpu_neural.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/pooled.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/reproducibility_and_test_record.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/source_groups.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/source_uncertainty.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/strata.csv",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/target_comparison.json",
+        "A\treports/omg_target_protocol_and_quantum_controls_v1/train_source_cv.csv",
+        "A\tscripts/publish_completed_final_multiseed.sh",
+        "A\tslurm/assemble_final_multiseed_v1.sbatch",
+        "A\tslurm/convergence_remediation_v1.sbatch",
+        "A\tslurm/final_domain_training_review_v1.sbatch",
+        "A\tslurm/final_multiseed_publish_v1.sbatch",
+        "A\tslurm/final_multiseed_v1.sbatch",
+        "A\tslurm/focused_generalization_forecasting_v1.sbatch",
+        "A\tslurm/omg_production_remediation_review_v1.sbatch",
+        "A\ttests/test_case_raw_remediation.py",
+        "A\ttests/test_convergence_remediation.py",
+        "A\ttests/test_final_multiseed.py",
+        "A\ttests/test_omg_decoder_depth.py",
+        "A\ttests/test_omg_expressive_information.py",
+        "A\ttests/test_omg_final_generalization_gate.py",
+        "A\ttests/test_omg_matched_pchip_and_controls.py",
+        "A\ttests/test_omg_production_remediation.py",
+        "A\ttools/diagnostics/case_raw_representation.py",
+        "A\ttools/diagnostics/case_waveform_preflight.py",
+        "A\ttools/diagnostics/convergence_cache_benchmark.py",
+        "A\ttools/diagnostics/convergence_history.py",
+        "A\ttools/diagnostics/convergence_loader_integrity.py",
+        "A\ttools/diagnostics/convergence_results.py",
+        "A\ttools/diagnostics/final_case_gate.py",
+        "A\ttools/diagnostics/final_domain_training_readiness.py",
+        "A\ttools/diagnostics/final_multiseed_results.py",
+        "A\ttools/diagnostics/omg_circuit_control_pilot.py",
+        "A\ttools/diagnostics/omg_decoder_depth_results.py",
+        "A\ttools/diagnostics/omg_expressive_grouped_pilot.py",
+        "A\ttools/diagnostics/omg_expressive_information.py",
+        "A\ttools/diagnostics/omg_expressive_replay.py",
+        "A\ttools/diagnostics/omg_production_contract_check.py",
+        "A\ttools/diagnostics/omg_protocol_coverage.py",
+        "A\ttools/diagnostics/omg_signal_probe.py",
+        "A\ttools/diagnostics/omg_target_protocols.py",
+        "A\ttools/diagnostics/plot_convergence.py",
+        "A\ttools/diagnostics/plot_final_multiseed.py",
+        "A\ttools/diagnostics/plot_omg_decoder_depth.py",
+        "A\ttools/diagnostics/plot_root_cause.py",
+        "A\ttools/diagnostics/render_final_multiseed.py",
+        "A\ttools/diagnostics/summarize_omg_production_remediation.py",
+        "A\ttools/diagnostics/verify_root_cause_baseline.py",
+        "A\ttraining/convergence_pilot.py",
+        "A\ttraining/convergence_smoke.py",
+        "A\ttraining/final_multiseed.py",
+        "A\ttraining/omg_decoder_depth.py",
+        "A\ttraining/omg_final_generalization_gate.py",
+        "A\ttraining/omg_production_remediation.py",
+        "A\ttraining/omg_protocol_cpu_pilot.py"
+      ],
+      "changed_file_counts": {
+        "python": 44,
+        "config": 4,
+        "markdown": 8,
+        "results": 115,
+        "tests": 8
+      },
+      "worktrees": [
+        "/hpc/home/chandrayan/projects/Thesis-OMG-Expressive-Information-V1"
+      ],
+      "disposition": "verified source, scoped integration"
+    },
+    {
+      "branch": "synthetic-dataset",
+      "commit": "f8c121c4ec737cbbecdd8c958a5b3d0431597004",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "f8c121c4ec737cbbecdd8c958a5b3d0431597004",
+      "remote_comparison_sha": "f8c121c4ec737cbbecdd8c958a5b3d0431597004",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "f8c121c4ec737cbbecdd8c958a5b3d0431597004",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    },
+    {
+      "branch": "synthetic-multimodal-framework",
+      "commit": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "local": false,
+      "upstream": null,
+      "remote_same_name": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "remote_comparison_sha": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "ahead_behind": [
+        0,
+        0
+      ],
+      "base_with_integration": "69114b45c087b8879c5299e7cbcfb97bd27a2c12",
+      "unique_commits": [],
+      "changed_paths": [],
+      "changed_file_counts": {
+        "python": 0,
+        "config": 0,
+        "markdown": 0,
+        "results": 0,
+        "tests": 0
+      },
+      "worktrees": [],
+      "disposition": "ancestor already present in integration"
+    }
+  ],
+  "verified_untracked_backup": "/hpc/faststorage/chandrayan/thesis_exports/.preserved_research_3dl1jB"
+}

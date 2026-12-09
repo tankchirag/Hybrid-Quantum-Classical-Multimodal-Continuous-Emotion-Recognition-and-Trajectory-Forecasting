@@ -1,0 +1,2441 @@
+{
+  "interval": "descriptive percentile bootstrap on inner sources, conditioned on fixed fitted models",
+  "contrasts": [
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.022549646533011763,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03715622262362799,
+        0.08598201341604274
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.013340521898263983,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.004458168231326363,
+        0.03477884758148184
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.020747576932358364,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.029242461585131316,
+        0.07343364767956892
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.005949870059813199,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.011224761268849607,
+        0.023783808253005582
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.00041796787262221596,
+      "source_count": 17,
+      "sources_improved": 4,
+      "descriptive_source_bootstrap_95": [
+        -0.006515335374952313,
+        0.004374217132165142
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.00046918669543299094,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        -0.0017279648014635496,
+        0.0019664245180158416
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.00318514525471885,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007176223295937364,
+        -0.0005038091820717505
+      ]
+    },
+    {
+      "candidate": [
+        "b1",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010414324592646143,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.00211803609197577,
+        -0.00029203412577730555
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.006817096075314738,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.045981277022885014,
+        0.03446552293191247
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.007075708068399525,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.005822807100514274,
+        0.020523851821663348
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.01699723665670833,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.03497347896865739,
+        0.07862095651333856
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.0037819600641794274,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.012459660157045777,
+        0.019530326648293905
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.009682186982470822,
+      "source_count": 17,
+      "sources_improved": 2,
+      "descriptive_source_bootstrap_95": [
+        -0.0008840544971613937,
+        0.01943706000647631
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0008024702252662297,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -0.001630456824081426,
+        -0.0001526884677978535
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.003060783601770424,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.0066238755944571254,
+        -0.0004444842022757948
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0006791676563398892,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0016872561197728722,
+        7.494703273983644e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.020338295309140737,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -0.04552673044309003,
+        0.0014590758497653
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0033806511224405366,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.014320788800571575,
+        0.00720878573864568
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0036194290007684447,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.05036232689183581,
+        0.043838041278453185
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.002113626396366407,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.007822412579485197,
+        0.003311631602775732
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.01304392562542716,
+      "source_count": 17,
+      "sources_improved": 2,
+      "descriptive_source_bootstrap_95": [
+        0.004249567946103953,
+        0.022287796585757955
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 4.950611499808779e-05,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0007340429956577189,
+        0.0009715921760747613
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.00012471646200193915,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.0004642291805078716,
+        0.0008062119938929713
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "legacy_ccc",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.0003624676147488859,
+      "source_count": 17,
+      "sources_improved": 4,
+      "descriptive_source_bootstrap_95": [
+        -0.00020957873813545494,
+        0.0010171629208189088
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.013521199233826,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03921989257453831,
+        0.0685444569600695
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.010456359190840063,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.004390545883783162,
+        0.028389437568494207
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.020616665657476774,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.029392191637706643,
+        0.07326641388430075
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.005895586460545834,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.011249937024771992,
+        0.023629338036322105
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0033617386429563353,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.006606738308638703,
+        -0.0008373193958368406
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0008519763402643175,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.0022602559559701195,
+        2.0831425560081987e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.003185500063772363,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007176159951710089,
+        -0.0005002541680424449
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010416352710887749,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.0021040995248733482,
+        -0.0002926144819924667
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "recognition",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.013115875779989482,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03930152368066266,
+        0.06801016221640697
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "recognition",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.009053202341380974,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.004452221993475707,
+        0.02477710112445924
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "recognition",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.00040532345383651874,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.001149514496612956,
+        0.0004002529566676001
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "recognition",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0014031568494590884,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0061407143889355455,
+        0.0032289501284583555
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.012394301650882627,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.0395837406487974,
+        0.06672876100042423
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.017722628771153933,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.004104762653579166,
+        0.043453427119403185
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.016387516547802093,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.031208269131195968,
+        0.06789117430549998
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.01423672638963324,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.009022591964393731,
+        0.04042072699609175
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -5.823982525863681e-05,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        -0.0064005158483015625,
+        0.004956692570688013
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010204393585874147,
+      "source_count": 17,
+      "sources_improved": 17,
+      "descriptive_source_bootstrap_95": [
+        -0.0021030381972762264,
+        -0.0003483626655276556
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0031857127144965603,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007169005680567475,
+        -0.0005031184835259156
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.001041821645998356,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.002114123794408278,
+        -0.0002928502329357284
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0011268975829433724,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -0.0036236898286173412,
+        0.0016243782870765272
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.007266269580313875,
+      "source_count": 17,
+      "sources_improved": 6,
+      "descriptive_source_bootstrap_95": [
+        -0.0034253897936318907,
+        0.018224892085736532
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.004229149109674681,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -0.02149352030001935,
+        0.01405927701085297
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.008341139929087403,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.004732799988983034,
+        0.02174608970632021
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.0033034988176976984,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        -0.0006004187262835982,
+        0.0067889069486253475
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0001684630183230971,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.0005623508263240084,
+        0.00028588854754608756
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -2.12650724197306e-07,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -9.33925074959528e-06,
+        1.1350709800208943e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "delta",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -1.863749095808008e-07,
+      "source_count": 17,
+      "sources_improved": 5,
+      "descriptive_source_bootstrap_95": [
+        -9.594508124557067e-06,
+        8.59960109895233e-06
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.016419427141128776,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0380707673276573,
+        0.07435150266940119
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.009060780738207194,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.004964153119918083,
+        0.02394160283155385
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.025309034380811238,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.027976181839051588,
+        0.08086114876755628
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.005430699422509992,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.012424839896363867,
+        0.022339835572419302
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0034548750712545474,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.006273449406188167,
+        -0.0011187841590298657
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010208412934227748,
+      "source_count": 17,
+      "sources_improved": 17,
+      "descriptive_source_bootstrap_95": [
+        -0.0021582043834117897,
+        -0.0003345713322660205
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0031873070795147185,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007163591495878435,
+        -0.0005068753746496346
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010422043751037284,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.0021206105010378425,
+        -0.000291089974869101
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.002898227907302772,
+      "source_count": 17,
+      "sources_improved": 6,
+      "descriptive_source_bootstrap_95": [
+        -0.003610578407228397,
+        0.008695797540022285
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.001395578452632866,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.01399113610730547,
+        0.010923430457250137
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.00469236872333446,
+      "source_count": 17,
+      "sources_improved": 5,
+      "descriptive_source_bootstrap_95": [
+        -0.005413750581869862,
+        0.0141593192030042
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.00046488703803584025,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.01033064617309541,
+        0.009140676597887365
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -9.313642829821273e-05,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.0010241396313409616,
+        0.0009350510276591008
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.00016886495315845723,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.0004951945284921065,
+        0.00020888807683451207
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -1.8070157423558614e-06,
+      "source_count": 17,
+      "sources_improved": 12,
+      "descriptive_source_bootstrap_95": [
+        -1.604024194606226e-05,
+        1.6796359365065175e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "residual",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -5.691040149533242e-07,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -1.636890903454794e-05,
+        1.3143959772347031e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.013451088130633176,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03925068005585038,
+        0.06824799203156891
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.015105036503174293,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.004467909495074886,
+        0.03849190340533299
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.016750340555336606,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.030940543216542892,
+        0.06818184464257167
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.027850238364382145,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.0045834868023491996,
+        0.06305474913964486
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0006066329380550044,
+      "source_count": 17,
+      "sources_improved": 5,
+      "descriptive_source_bootstrap_95": [
+        -0.0065786468734317805,
+        0.004087322137326374
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.004037413033558348,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        0.002266973697816564,
+        0.005687652382364891
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.003186634664082013,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007164588938078089,
+        -0.0005020784584456841
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010414009586573387,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.00212565505071274,
+        -0.0002889208057542044
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": -7.01111031928229e-05,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.00034989683134745896,
+        0.0002522568522737732
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.004648677312334236,
+      "source_count": 17,
+      "sources_improved": 6,
+      "descriptive_source_bootstrap_95": [
+        -0.0030548230430703645,
+        0.012543392375711096
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0038663251021401686,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -0.01747496672520067,
+        0.010546649159381229
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.02195465190383631,
+      "source_count": 17,
+      "sources_improved": 7,
+      "descriptive_source_bootstrap_95": [
+        -0.0018369917827904183,
+        0.046365997061639436
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.0027551057049013303,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        -0.0007332711303407436,
+        0.005871248178827006
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.0048893893738226665,
+      "source_count": 17,
+      "sources_improved": 2,
+      "descriptive_source_bootstrap_95": [
+        0.0025418415569610953,
+        0.007589876949701311
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -1.1346003096502673e-06,
+      "source_count": 17,
+      "sources_improved": 11,
+      "descriptive_source_bootstrap_95": [
+        -1.5850123479457605e-05,
+        1.618191167708953e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "balanced",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 2.3431243143622275e-07,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -2.1937379977874947e-05,
+        2.012028364513856e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.013603898492910164,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03916958926714174,
+        0.06864708032604623
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.010509633166178534,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.00438497358000815,
+        0.028522096122840356
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.020624504578795753,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.029370275809923373,
+        0.07327397409182639
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.005893225989153133,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.011248803520982526,
+        0.02362454833481883
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.00335282199521218,
+      "source_count": 17,
+      "sources_improved": 13,
+      "descriptive_source_bootstrap_95": [
+        -0.006610652639704684,
+        -0.0008130481039604171
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0008325536581363294,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.002257996756439695,
+        5.6351871184023606e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0031855570529977797,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007175741664379714,
+        -0.0005003654563944201
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010416228257311966,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.0021028162593669073,
+        -0.0002926909555409463
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 8.269925908416202e-05,
+      "source_count": 17,
+      "sources_improved": 6,
+      "descriptive_source_bootstrap_95": [
+        -9.459458208624044e-05,
+        0.00024582227067261256
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 5.32739753384734e-05,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -8.284038562319988e-05,
+        0.00019084749348833674
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 7.838921318982914e-06,
+      "source_count": 17,
+      "sources_improved": 5,
+      "descriptive_source_bootstrap_95": [
+        -1.0421110242376211e-05,
+        2.507949183285554e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": -2.3604713927004713e-06,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -1.026443206649094e-05,
+        5.32772129890576e-06
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 8.916647744154293e-06,
+      "source_count": 17,
+      "sources_improved": 4,
+      "descriptive_source_bootstrap_95": [
+        -2.7716861545456877e-05,
+        4.136021528889712e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 1.942268212798797e-05,
+      "source_count": 17,
+      "sources_improved": 3,
+      "descriptive_source_bootstrap_95": [
+        -4.130533872430006e-06,
+        3.973701026667481e-05
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -5.6989225416309187e-08,
+      "source_count": 17,
+      "sources_improved": 12,
+      "descriptive_source_bootstrap_95": [
+        -4.765691399175891e-07,
+        4.494628522650775e-07
+      ]
+    },
+    {
+      "candidate": [
+        "b2",
+        "zero_mask",
+        "model"
+      ],
+      "reference": [
+        "b2",
+        "direct",
+        "model"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 1.2445357578503784e-08,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -8.658614511799017e-07,
+        9.979101510130446e-07
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.00855068870383422,
+      "source_count": 17,
+      "sources_improved": 8,
+      "descriptive_source_bootstrap_95": [
+        -0.04082701704049052,
+        0.06034755220432236
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.020006690973799097,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0037219354000690213,
+        0.04776953215229423
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.022804477852702364,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.02885845965689964,
+        0.07633107697214116
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.010424294472239443,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.010042221779364754,
+        0.03327300144105911
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0003887412178731701,
+      "source_count": 17,
+      "sources_improved": 6,
+      "descriptive_source_bootstrap_95": [
+        -0.00474794914442942,
+        0.0038591220478275392
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": 7.738604632951914e-05,
+      "source_count": 17,
+      "sources_improved": 5,
+      "descriptive_source_bootstrap_95": [
+        -0.001914338600668094,
+        0.0014163198430908075
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.0031923376210726538,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007095956996479117,
+        -0.0005324068595204497
+      ]
+    },
+    {
+      "candidate": [
+        "b3",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.0010378270788088412,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.0020815532101562777,
+        -0.0002910662390955621
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.02691338807334867,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.03594164873631742,
+        0.09433004199295808
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "recognition",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.02034286366624895,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.0036788123522751913,
+        0.04838890978829883
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.017252177452170406,
+      "source_count": 17,
+      "sources_improved": 10,
+      "descriptive_source_bootstrap_95": [
+        -0.030498999350048,
+        0.06821942205645276
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "forecast",
+      "channel": "arousal",
+      "source_macro_mse_delta": 0.0176180222845784,
+      "source_count": 17,
+      "sources_improved": 9,
+      "descriptive_source_bootstrap_95": [
+        -0.008284176623859512,
+        0.04632131064477972
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": 0.007915444420748577,
+      "source_count": 17,
+      "sources_improved": 2,
+      "descriptive_source_bootstrap_95": [
+        -0.0021905038006322167,
+        0.016098589978514044
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "current_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.000999232361706413,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.002019082371766701,
+        -0.00034099330305251114
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "valence",
+      "source_macro_mse_delta": -0.003192014715193323,
+      "source_count": 17,
+      "sources_improved": 14,
+      "descriptive_source_bootstrap_95": [
+        -0.007135662703449601,
+        -0.0005205073301238911
+      ]
+    },
+    {
+      "candidate": [
+        "qsal",
+        "direct",
+        "model"
+      ],
+      "reference": [
+        "reference",
+        "train_fitted",
+        "train_ridge"
+      ],
+      "task": "first_future_displacement",
+      "channel": "arousal",
+      "source_macro_mse_delta": -0.00103786985343079,
+      "source_count": 17,
+      "sources_improved": 16,
+      "descriptive_source_bootstrap_95": [
+        -0.0021508631549890162,
+        -0.0002790922730220134
+      ]
+    }
+  ]
+}

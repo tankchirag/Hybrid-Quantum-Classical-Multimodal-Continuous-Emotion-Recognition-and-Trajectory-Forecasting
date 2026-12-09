@@ -1,0 +1,50 @@
+[
+  {
+    "architecture": "b1",
+    "arm": "direct",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": null
+  },
+  {
+    "architecture": "b2",
+    "arm": "direct",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": null
+  },
+  {
+    "architecture": "b3",
+    "arm": "direct",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": null
+  },
+  {
+    "architecture": "qsal",
+    "arm": "direct",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": null
+  },
+  {
+    "architecture": "b2",
+    "arm": "residual",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": true
+  },
+  {
+    "architecture": "b2",
+    "arm": "zero_mask",
+    "forced_missing_per_modality": true,
+    "masked_value_invariance": true,
+    "strict_weights_only_in_memory_round_trip": true,
+    "residual_initial_equals_recognition_hold": null
+  }
+]

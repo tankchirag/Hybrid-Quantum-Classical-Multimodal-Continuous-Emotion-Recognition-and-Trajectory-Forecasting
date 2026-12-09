@@ -1,0 +1,21 @@
+{
+  "contract": "historical_full_record_normalized_v1",
+  "train_windows": 28400,
+  "validation_windows": 7100,
+  "source": "historical CASE-V1 Fold 1 paired with CASE-V2 development manifests",
+  "verified": [
+    "identity",
+    "V1 and V2 target equality",
+    "500 ms derived timestamps",
+    "history/forecast cardinality"
+  ],
+  "train": {
+    "waveform_manifest_sha256": "3fcb46c02fd221d755547d0b7977df5652ae26c7c602732fcd4871449fba6155",
+    "scalar_manifest_sha256": "c30d47c216862bf3403009a687b118e294d35222d059c816c871042b17bffa37"
+  },
+  "validation": {
+    "waveform_manifest_sha256": "133bbc96068b94d279c69008c6e76993e3dd65d8b3ee7b105f18afc0db843221",
+    "scalar_manifest_sha256": "f92079882135544fc1e1210377da9e7aa3d41c0ced52f1a17c0e5e9cf8a0c0b3"
+  },
+  "scalar_target_and_timing_key_sha256": "79b7ce5a4e42f89cca1e38dbd3af412f5747a2b0e50a0e09d94704e93124b800"
+}

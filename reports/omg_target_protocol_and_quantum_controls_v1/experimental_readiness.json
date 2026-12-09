@@ -1,0 +1,18 @@
+{
+  "primary_PCHIP_protocol": "whole 20-tick window supported, midpoint anchors, 0.5s maximum pause",
+  "matched_train_windows": 277,
+  "matched_train_sources": 18,
+  "matched_validation_windows": 46,
+  "matched_validation_sources": 6,
+  "GPU_experiment_justified_now": false,
+  "GPU_or_SLURM_jobs_submitted": false,
+  "decision": "retain native as the utterance-label control and PCHIP as a separately labeled reconstructed sensitivity endpoint",
+  "readiness_blockers": [
+    "small and selectively retained cohort",
+    "negative reconstructed displacement skill for source-selected ridge",
+    "neural inner-source change errors did not beat zero change",
+    "synthetic map controls do not establish expressive-domain advantage"
+  ],
+  "synthetic_zero_current_displacement_mse": 0.0075841969810426235,
+  "synthetic_zero_first_future_displacement_mse": 0.00623808428645134
+}

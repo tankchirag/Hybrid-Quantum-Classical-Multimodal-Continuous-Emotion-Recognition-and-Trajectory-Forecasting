@@ -1,0 +1,366 @@
+[
+  {
+    "domain": "case",
+    "method": "b1",
+    "steps": [
+      {
+        "loss": 0.274877667427063,
+        "gradient_norm": 6.792800426483154,
+        "seconds": 0.5234802190680057
+      },
+      {
+        "loss": 0.5145300030708313,
+        "gradient_norm": 9.54803466796875,
+        "seconds": 0.035595107125118375
+      },
+      {
+        "loss": 1.6268643140792847,
+        "gradient_norm": 15.815625190734863,
+        "seconds": 0.04055986297316849
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.028440725058317184,
+      0.29993829131126404
+    ],
+    "validation_seconds": 0.008401864906772971,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 306877440,
+    "peak_reserved_bytes_including_roundtrip": 320864256,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "d8516e7b95cb26d2f5c92629570efd3a1908fc78093f1f6eefe912d048c85ac8",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {},
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "case",
+    "method": "b2",
+    "steps": [
+      {
+        "loss": 0.19373993575572968,
+        "gradient_norm": 6.197818279266357,
+        "seconds": 0.33247370715253055
+      },
+      {
+        "loss": 0.25682884454727173,
+        "gradient_norm": 7.144749641418457,
+        "seconds": 0.034759257920086384
+      },
+      {
+        "loss": 2.0340046882629395,
+        "gradient_norm": 20.47638702392578,
+        "seconds": 0.03240646910853684
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.0703403577208519,
+      0.34007441997528076
+    ],
+    "validation_seconds": 0.008295813808217645,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 309172224,
+    "peak_reserved_bytes_including_roundtrip": 322961408,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "d0a251a5bef20e966eb8cf54dc3ab07154432cf9533153833d758e4bafc10688",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {},
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "case",
+    "method": "b3",
+    "steps": [
+      {
+        "loss": 0.4706586003303528,
+        "gradient_norm": 9.443900108337402,
+        "seconds": 0.3463037989567965
+      },
+      {
+        "loss": 0.455855131149292,
+        "gradient_norm": 9.087624549865723,
+        "seconds": 0.05291440594010055
+      },
+      {
+        "loss": 1.1633145809173584,
+        "gradient_norm": 13.39351749420166,
+        "seconds": 0.05039049801416695
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.027203256264328957,
+      0.23497481644153595
+    ],
+    "validation_seconds": 0.017085939878597856,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 299101696,
+    "peak_reserved_bytes_including_roundtrip": 312475648,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "0bb7b0bcd382674c500f512874e5e40d5ee87ac9abfdff17ab4b504d71c68d8d",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {
+      "fusion.pqc": {
+        "shape": [
+          1,
+          120,
+          4
+        ],
+        "direction_pair_median_seconds": 6.782985292375088e-05,
+        "bytes": 3936
+      }
+    },
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "case",
+    "method": "qsal",
+    "steps": [
+      {
+        "loss": 0.26810213923454285,
+        "gradient_norm": 6.79705286026001,
+        "seconds": 0.4008820690214634
+      },
+      {
+        "loss": 0.35323959589004517,
+        "gradient_norm": 8.540858268737793,
+        "seconds": 0.1512138950638473
+      },
+      {
+        "loss": 1.8511035442352295,
+        "gradient_norm": 17.612497329711914,
+        "seconds": 0.14663142780773342
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.07679726928472519,
+      0.32505133748054504
+    ],
+    "validation_seconds": 0.04645817098207772,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 301019136,
+    "peak_reserved_bytes_including_roundtrip": 314572800,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "5599164e2485cf27f5f839db2931d53ac56145769e061b4b2630eb699a39b233",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {
+      "fusion.q_pqc": {
+        "shape": [
+          960,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 7.207016460597515e-05,
+        "bytes": 30816
+      },
+      "fusion.k_pqc": {
+        "shape": [
+          960,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 7.167994044721127e-05,
+        "bytes": 30816
+      },
+      "fusion.v_pqc": {
+        "shape": [
+          960,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 7.608998566865921e-05,
+        "bytes": 30816
+      }
+    },
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "omg",
+    "method": "b1",
+    "steps": [
+      {
+        "loss": 0.46292150020599365,
+        "gradient_norm": 7.247262954711914,
+        "seconds": 0.4863915459718555
+      },
+      {
+        "loss": 0.5640739798545837,
+        "gradient_norm": 7.347872734069824,
+        "seconds": 0.028011241229251027
+      },
+      {
+        "loss": 0.255367249250412,
+        "gradient_norm": 2.753103256225586,
+        "seconds": 0.026218062033876777
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.0365932323038578,
+      0.018600109964609146
+    ],
+    "validation_seconds": 0.005668286932632327,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 297366528,
+    "peak_reserved_bytes_including_roundtrip": 310378496,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "281f0eb67520da3409f8799489177e61fcda011fcf57531919477fd78365efd6",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {},
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "omg",
+    "method": "b2",
+    "steps": [
+      {
+        "loss": 0.4199748933315277,
+        "gradient_norm": 7.747472763061523,
+        "seconds": 0.19711097609251738
+      },
+      {
+        "loss": 0.5262861847877502,
+        "gradient_norm": 7.0808634757995605,
+        "seconds": 0.024157913867384195
+      },
+      {
+        "loss": 0.26166167855262756,
+        "gradient_norm": 3.7293100357055664,
+        "seconds": 0.022834415081888437
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.046597253531217575,
+      0.019255081191658974
+    ],
+    "validation_seconds": 0.005450136959552765,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 297867264,
+    "peak_reserved_bytes_including_roundtrip": 310378496,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "b7c3f2c26b2afed58fe68edc5f006beab4608b99d9bcead18c9512517daf977e",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {},
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "omg",
+    "method": "b3",
+    "steps": [
+      {
+        "loss": 0.2507518231868744,
+        "gradient_norm": 4.311861991882324,
+        "seconds": 0.24534822604618967
+      },
+      {
+        "loss": 0.5971975922584534,
+        "gradient_norm": 7.832508563995361,
+        "seconds": 0.04449092992581427
+      },
+      {
+        "loss": 0.2917836904525757,
+        "gradient_norm": 3.4962027072906494,
+        "seconds": 0.04134246287867427
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.016537513583898544,
+      0.027931248769164085
+    ],
+    "validation_seconds": 0.01546957017853856,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 293449216,
+    "peak_reserved_bytes_including_roundtrip": 306184192,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "85e4c5c46e29e2d2447f991bc150a3e765e90d129eb8e5fe061de0c60f792d39",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {
+      "fusion.pqc": {
+        "shape": [
+          8,
+          10,
+          4
+        ],
+        "direction_pair_median_seconds": 6.8731140345335e-05,
+        "bytes": 2656
+      }
+    },
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  },
+  {
+    "domain": "omg",
+    "method": "qsal",
+    "steps": [
+      {
+        "loss": 0.23247675597667694,
+        "gradient_norm": 4.5737223625183105,
+        "seconds": 0.23364227497950196
+      },
+      {
+        "loss": 1.0730266571044922,
+        "gradient_norm": 12.033449172973633,
+        "seconds": 0.09183709998615086
+      },
+      {
+        "loss": 0.2747030258178711,
+        "gradient_norm": 3.700932502746582,
+        "seconds": 0.10171551280654967
+      }
+    ],
+    "validation_mse_recognition_forecast": [
+      0.020172826945781708,
+      0.059569355100393295
+    ],
+    "validation_seconds": 0.03470262698829174,
+    "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+    "total_gpu_bytes": 20937965568,
+    "peak_allocated_bytes_including_roundtrip": 295336960,
+    "peak_reserved_bytes_including_roundtrip": 308281344,
+    "cuda": "13.2",
+    "torch": "2.15.0+cu132",
+    "checkpoint_sha256": "dc803fb1319cc63b1e8d6ffaa352f4a16de4d72ef627f5f24a945ac8a799e349",
+    "copy_benchmark_scope": "synchronized forward-copy pairs, excluding simulator execution and backward",
+    "forward_copy_microbenchmarks": {
+      "fusion.q_pqc": {
+        "shape": [
+          240,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 7.305992767214775e-05,
+        "bytes": 7776
+      },
+      "fusion.k_pqc": {
+        "shape": [
+          240,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 6.899982690811157e-05,
+        "bytes": 7776
+      },
+      "fusion.v_pqc": {
+        "shape": [
+          240,
+          1,
+          4
+        ],
+        "direction_pair_median_seconds": 6.779003888368607e-05,
+        "bytes": 7776
+      }
+    },
+    "runner_sha256": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2"
+  }
+]

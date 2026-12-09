@@ -1,0 +1,23 @@
+{
+  "device": "cpu",
+  "python": "existing project venv Python 3.13.5",
+  "elapsed_seconds": 5.02,
+  "exit_code": 0,
+  "passed": 165,
+  "failed": 0,
+  "selection": [
+    "tests/test_omg_*.py",
+    "tests/test_case_v2_*.py",
+    "tests/test_pretrained_encoders_compatibility.py"
+  ],
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "full_gpu_training_executed": false,
+  "official_test_accessed": false
+}

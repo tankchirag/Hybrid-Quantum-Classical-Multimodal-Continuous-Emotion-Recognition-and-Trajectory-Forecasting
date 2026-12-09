@@ -1,0 +1,61 @@
+{
+  "input_sha256": {
+    "cache_manifest": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+    "eligibility": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+    "enriched": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+    "source_split_candidate": "382042c837189b733c8455605dbb3e80a9e977893ce74d2812e6ce7ffb6d9939"
+  },
+  "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+  "window_configuration_sha256": "1e3e8da312fad0a7719f5cc3f4cef6f922d17aa5b2a8367d31b593ab13ca40c2",
+  "window_and_feature_shards_digest_verified": 84,
+  "effective_window_parameters": {
+    "H": 10,
+    "K_input": 0,
+    "T": 10,
+    "min_valid_history_steps_per_modality": 5,
+    "sampling_hz": 2.0,
+    "stride_steps": 1
+  },
+  "input_policy": "history_features_and_masks_only_no_VA_history_no_future_features",
+  "target_policy": "retrospective_utterance_span_assignment_no_PCHIP",
+  "selection": {
+    "N_native": {
+      "recognition": {
+        "design": "text",
+        "alpha": 1000,
+        "recognition": 0.07648837981448374,
+        "forecast": 0.07538336104596718
+      },
+      "forecast": {
+        "design": "text",
+        "alpha": 1000,
+        "recognition": 0.07648837981448374,
+        "forecast": 0.07538336104596718
+      }
+    },
+    "P_midpoint_pchip": {
+      "recognition": {
+        "design": "text",
+        "alpha": 30,
+        "recognition": 0.07654629929548465,
+        "forecast": 0.07713266183317523
+      },
+      "forecast": {
+        "design": "text",
+        "alpha": 30,
+        "recognition": 0.07654629929548465,
+        "forecast": 0.07713266183317523
+      }
+    }
+  },
+  "N": "native owner EWE",
+  "P": "retrospective midpoint PCHIP; up to .5s contiguous pause; two anchors minimum",
+  "extrapolation": "disabled",
+  "heldout_development_not_used_for_selection": true,
+  "source_sha256": {
+    "omg_target_protocols.py": "ad4a8efdaf2f6073a319ffa0ff84dc077bc5713f63f27d6f0e89b15c111a2a8d",
+    "omg_expressive_information.py": "0e7c6d5104d0bc723694475c095ca57b901e584baf743e5485cd763ee0889a67",
+    "omg_expressive_grouped_pilot.py": "eb6935b465c9aeb7e82a2ab31e38d1bb88ff5f94e7ce7118f6bfb79916be16cb"
+  },
+  "reconstruction_sha256": "b76332564a60f4709131c75567c07b013832c4bbe64e0444d3ea71aedc03a4fa"
+}

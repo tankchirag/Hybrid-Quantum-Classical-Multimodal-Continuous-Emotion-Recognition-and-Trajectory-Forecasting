@@ -1,0 +1,106 @@
+{
+  "omg/b1": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      10,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "omg/b2": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      10,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "omg/b3": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      10,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "omg/qsal": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      10,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "case/b1": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      20,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "case/b2": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      20,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "case/b3": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      20,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  },
+  "case/qsal": {
+    "recognition_shape": [
+      1,
+      2
+    ],
+    "forecast_shape": [
+      1,
+      20,
+      2
+    ],
+    "decoder_blocks": 4,
+    "history_enabled": false
+  }
+}

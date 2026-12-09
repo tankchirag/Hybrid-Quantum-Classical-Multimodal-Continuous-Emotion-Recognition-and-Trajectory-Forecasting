@@ -1,0 +1,292 @@
+{
+  "omg": {
+    "train": {
+      "fingerprint_sha256": "009938258a36e9cc0a7f386106e5c16a75f0809bb618062ebc74d082c0fea939",
+      "identical_metadata": true,
+      "batch_windows": 8,
+      "predictor_fields": [
+        "modalities",
+        "modality_masks"
+      ],
+      "modality_shapes": {
+        "audio": [
+          8,
+          10,
+          768
+        ],
+        "text": [
+          8,
+          10,
+          384
+        ],
+        "video": [
+          8,
+          10,
+          512
+        ]
+      },
+      "selected_target_summary": {
+        "windows": 954,
+        "constant_future_va_windows": 554,
+        "cutoff_and_future_same_utterance_windows": 506,
+        "recognition_mean_va": [
+          0.16198712587356567,
+          0.4114152193069458
+        ],
+        "recognition_sd_va": [
+          0.316557377576828,
+          0.2244160771369934
+        ],
+        "forecast_mean_va": [
+          0.1578231155872345,
+          0.41710764169692993
+        ],
+        "forecast_sd_va": [
+          0.328391432762146,
+          0.22650951147079468
+        ],
+        "adjacent_mean_absolute_change_va": [
+          0.007585910614579916,
+          0.005017703399062157
+        ],
+        "anchor_zero_change_mse_va": [
+          0.016295725479722023,
+          0.006866971496492624
+        ]
+      }
+    },
+    "held": {
+      "fingerprint_sha256": "cc1eadc724864e3e6f35a997fe34a88175f9e0018cc4342f4eb8f7dbd078afe9",
+      "identical_metadata": true,
+      "batch_windows": 8,
+      "predictor_fields": [
+        "modalities",
+        "modality_masks"
+      ],
+      "modality_shapes": {
+        "audio": [
+          8,
+          10,
+          768
+        ],
+        "text": [
+          8,
+          10,
+          384
+        ],
+        "video": [
+          8,
+          10,
+          512
+        ]
+      },
+      "selected_target_summary": {
+        "windows": 539,
+        "constant_future_va_windows": 286,
+        "cutoff_and_future_same_utterance_windows": 258,
+        "recognition_mean_va": [
+          0.22058700025081635,
+          0.42584314942359924
+        ],
+        "recognition_sd_va": [
+          0.2982110381126404,
+          0.2050122320652008
+        ],
+        "forecast_mean_va": [
+          0.20964308083057404,
+          0.42908161878585815
+        ],
+        "forecast_sd_va": [
+          0.30199000239372253,
+          0.20253457129001617
+        ],
+        "adjacent_mean_absolute_change_va": [
+          0.008104126900434494,
+          0.0046888962388038635
+        ],
+        "anchor_zero_change_mse_va": [
+          0.01223536767065525,
+          0.004228780046105385
+        ]
+      }
+    }
+  },
+  "case": {
+    "train": {
+      "fingerprint_sha256": "c711376a9c31921baf535144dddf0bdc66a450eca284f6bc25e6d6db96f33d52",
+      "identical_metadata": true,
+      "batch_windows": 8,
+      "predictor_fields": [
+        "modalities"
+      ],
+      "modality_shapes": {
+        "bvp": [
+          8,
+          120,
+          1
+        ],
+        "ecg": [
+          8,
+          120,
+          1
+        ],
+        "emg_coru": [
+          8,
+          120,
+          1
+        ],
+        "emg_trap": [
+          8,
+          120,
+          1
+        ],
+        "emg_zygo": [
+          8,
+          120,
+          1
+        ],
+        "gsr": [
+          8,
+          120,
+          1
+        ],
+        "rsp": [
+          8,
+          120,
+          1
+        ],
+        "skt": [
+          8,
+          120,
+          1
+        ]
+      },
+      "selected_target_summary": {
+        "windows": 640,
+        "constant_future_va_windows": 78,
+        "cutoff_and_future_same_utterance_windows": null,
+        "recognition_mean_va": [
+          0.05468984693288803,
+          0.03624439984560013
+        ],
+        "recognition_sd_va": [
+          0.37590649724006653,
+          0.3678439259529114
+        ],
+        "forecast_mean_va": [
+          0.05108054727315903,
+          0.04129812866449356
+        ],
+        "forecast_sd_va": [
+          0.3841753304004669,
+          0.3819725811481476
+        ],
+        "adjacent_mean_absolute_change_va": [
+          0.004789872094988823,
+          0.005086016375571489
+        ],
+        "anchor_zero_change_mse_va": [
+          0.007592318579554558,
+          0.005712372250854969
+        ]
+      }
+    },
+    "held": {
+      "fingerprint_sha256": "b1d20d6dbf27d41e2b5d0fb2a607dd4c5a7869c8efdb146181a9b4a673a1bcd9",
+      "identical_metadata": true,
+      "batch_windows": 8,
+      "predictor_fields": [
+        "modalities"
+      ],
+      "modality_shapes": {
+        "bvp": [
+          8,
+          120,
+          1
+        ],
+        "ecg": [
+          8,
+          120,
+          1
+        ],
+        "emg_coru": [
+          8,
+          120,
+          1
+        ],
+        "emg_trap": [
+          8,
+          120,
+          1
+        ],
+        "emg_zygo": [
+          8,
+          120,
+          1
+        ],
+        "gsr": [
+          8,
+          120,
+          1
+        ],
+        "rsp": [
+          8,
+          120,
+          1
+        ],
+        "skt": [
+          8,
+          120,
+          1
+        ]
+      },
+      "selected_target_summary": {
+        "windows": 160,
+        "constant_future_va_windows": 14,
+        "cutoff_and_future_same_utterance_windows": null,
+        "recognition_mean_va": [
+          -0.023269329220056534,
+          0.10378678143024445
+        ],
+        "recognition_sd_va": [
+          0.4858348071575165,
+          0.49399805068969727
+        ],
+        "forecast_mean_va": [
+          -0.023377802222967148,
+          0.11568867415189743
+        ],
+        "forecast_sd_va": [
+          0.500457763671875,
+          0.4981679916381836
+        ],
+        "adjacent_mean_absolute_change_va": [
+          0.004604103974997997,
+          0.005172244273126125
+        ],
+        "anchor_zero_change_mse_va": [
+          0.007150049787014723,
+          0.01810821145772934
+        ]
+      }
+    }
+  },
+  "omg_manifest_provenance": {
+    "input_sha256": {
+      "cache_manifest": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+      "eligibility": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+      "enriched": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "source_split_candidate": "382042c837189b733c8455605dbb3e80a9e977893ce74d2812e6ce7ffb6d9939"
+    },
+    "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+    "targets": "native 2 Hz retrospective utterance EWE",
+    "history_steps": 10,
+    "forecast_steps": 10,
+    "seconds_per_step": 0.5
+  },
+  "case_fold_manifest_sha256": "29b118e1fe170c0fed010a805fa9eac2fc017ebba64527035eebee29804af212",
+  "case_split_manifest_sha256": {
+    "train_manifest_sha256": "c30d47c216862bf3403009a687b118e294d35222d059c816c871042b17bffa37",
+    "validation_manifest_sha256": "f92079882135544fc1e1210377da9e7aa3d41c0ced52f1a17c0e5e9cf8a0c0b3"
+  }
+}

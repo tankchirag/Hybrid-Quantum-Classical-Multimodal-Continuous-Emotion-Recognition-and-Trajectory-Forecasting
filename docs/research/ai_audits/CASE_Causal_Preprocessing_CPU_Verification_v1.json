@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "base_commit": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+  "branch": "research/case-causal-normalization-persistent-v1",
+  "real_case_recordings_accessed": false,
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "pytest": "9.2.0",
+    "cuda_available": false,
+    "variables": {
+      "PYTHONPATH": "<worktree>",
+      "CUDA_VISIBLE_DEVICES": "",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    }
+  },
+  "command_prefix": [
+    "python",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "runs": [
+    {
+      "selection": "focused_case",
+      "files": [
+        "tests/test_case_causal_preprocessing.py",
+        "tests/test_case_v2_loader_encoder.py",
+        "tests/test_case_v2_artifact_contract.py",
+        "tests/test_case_v2_b2_integration.py",
+        "tests/test_case_v2_preprocessing_audit.py",
+        "tests/test_case_v2_signal_contract.py",
+        "tests/test_case_v1_v2_controlled_preflight.py",
+        "tests/test_case_v1_v2_controlled_trainer.py",
+        "tests/test_case_v1_v2_controlled_evaluation.py",
+        "tests/test_case_training_adapter.py",
+        "tests/test_case_training_dataset.py"
+      ],
+      "passed": 50,
+      "failed": 0,
+      "exit_code": 0,
+      "elapsed_seconds": 18.26
+    },
+    {
+      "selection": "case_v2_omg_pretrained_integration",
+      "file_patterns": [
+        "tests/test_case_v2_*.py",
+        "tests/test_omg_*.py",
+        "tests/test_pretrained_encoders_compatibility.py"
+      ],
+      "passed": 155,
+      "failed": 0,
+      "exit_code": 0,
+      "elapsed_seconds": 4.0
+    }
+  ]
+}

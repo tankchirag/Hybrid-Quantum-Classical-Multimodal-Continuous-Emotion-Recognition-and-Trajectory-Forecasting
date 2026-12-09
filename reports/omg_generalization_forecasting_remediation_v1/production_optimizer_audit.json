@@ -1,0 +1,140 @@
+{
+  "b1": {
+    "parameters": 7844804,
+    "optimizer": {
+      "trainable_parameter_tensors": 160,
+      "optimizer_parameter_tensors": 160,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "initial_mse_sum": 0.5447194576263428,
+    "final_mse_sum": 0.20259633660316467,
+    "max_observed_gradient_by_component": {
+      "extractors": 0.019758256152272224,
+      "fusion": 0.17255200445652008,
+      "temporal_model": 0.24365836381912231,
+      "recognition_head": 0.5340270400047302,
+      "forecasting_head": 0.49485939741134644
+    },
+    "updated_tensor_count": 159,
+    "circuit_gradient_and_update": {},
+    "missing_finite_values_invariance": true,
+    "history_targets_passed_to_predictor": false,
+    "backbone_contract": "offline cached embeddings; no pretrained backbone in optimizer",
+    "updates": 12
+  },
+  "b2": {
+    "parameters": 7860804,
+    "optimizer": {
+      "trainable_parameter_tensors": 154,
+      "optimizer_parameter_tensors": 154,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "initial_mse_sum": 0.6834390759468079,
+    "final_mse_sum": 0.19860178232192993,
+    "max_observed_gradient_by_component": {
+      "extractors": 0.021226197481155396,
+      "fusion": 0.24427850544452667,
+      "temporal_model": 0.29459160566329956,
+      "recognition_head": 0.6492371559143066,
+      "forecasting_head": 0.576173722743988
+    },
+    "updated_tensor_count": 153,
+    "circuit_gradient_and_update": {},
+    "missing_finite_values_invariance": true,
+    "history_targets_passed_to_predictor": false,
+    "backbone_contract": "offline cached embeddings; no pretrained backbone in optimizer",
+    "updates": 12
+  },
+  "b3": {
+    "parameters": 7729680,
+    "optimizer": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "initial_mse_sum": 0.4017420709133148,
+    "final_mse_sum": 0.20352055132389069,
+    "max_observed_gradient_by_component": {
+      "extractors": 0.0025706118904054165,
+      "fusion": 0.042052317410707474,
+      "temporal_model": 0.2953210473060608,
+      "recognition_head": 0.5881098508834839,
+      "forecasting_head": 0.5405623912811279
+    },
+    "updated_tensor_count": 156,
+    "circuit_gradient_and_update": {
+      "fusion.pqc.theta": {
+        "max_gradient_norm": 0.0028526040259748697,
+        "max_parameter_update": 0.002005539834499359
+      },
+      "fusion.pqc.phi": {
+        "max_gradient_norm": 5.101531860418618e-05,
+        "max_parameter_update": 0.0014867773279547691
+      }
+    },
+    "missing_finite_values_invariance": true,
+    "history_targets_passed_to_predictor": false,
+    "backbone_contract": "offline cached embeddings; no pretrained backbone in optimizer",
+    "updates": 12
+  },
+  "qsal": {
+    "parameters": 7788497,
+    "optimizer": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "initial_mse_sum": 0.3581065535545349,
+    "final_mse_sum": 0.20535016059875488,
+    "max_observed_gradient_by_component": {
+      "extractors": 0.013091836124658585,
+      "fusion": 0.3225237727165222,
+      "temporal_model": 0.25854650139808655,
+      "recognition_head": 0.5697615146636963,
+      "forecasting_head": 0.6556513905525208
+    },
+    "updated_tensor_count": 155,
+    "circuit_gradient_and_update": {
+      "fusion.q_pqc.theta": {
+        "max_gradient_norm": 0.0007528795395046473,
+        "max_parameter_update": 0.0020382627844810486
+      },
+      "fusion.q_pqc.phi": {
+        "max_gradient_norm": 2.816610322042834e-05,
+        "max_parameter_update": 0.0013546273112297058
+      },
+      "fusion.k_pqc.theta": {
+        "max_gradient_norm": 0.0007405544747598469,
+        "max_parameter_update": 0.0017744973301887512
+      },
+      "fusion.k_pqc.phi": {
+        "max_gradient_norm": 1.964679904631339e-05,
+        "max_parameter_update": 0.0015750005841255188
+      },
+      "fusion.v_pqc.theta": {
+        "max_gradient_norm": 0.004188706167042255,
+        "max_parameter_update": 0.0020729675889015198
+      },
+      "fusion.v_pqc.phi": {
+        "max_gradient_norm": 0.0001852697168942541,
+        "max_parameter_update": 0.0018273741006851196
+      }
+    },
+    "missing_finite_values_invariance": true,
+    "history_targets_passed_to_predictor": false,
+    "backbone_contract": "offline cached embeddings; no pretrained backbone in optimizer",
+    "updates": 12
+  }
+}

@@ -1,0 +1,10 @@
+seed: 42
+split_seed: 42
+folds: 3
+epochs: 3
+batch_size: 8
+max_windows_per_source: 5
+lr: 0.0003
+delta_weight: 1.0
+arms:
+  b2: [direct, legacy_ccc, recognition]

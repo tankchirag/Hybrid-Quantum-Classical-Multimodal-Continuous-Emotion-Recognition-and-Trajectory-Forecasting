@@ -1,0 +1,19 @@
+{
+  "input_contract": "historical_full_record_normalized_v1",
+  "device": "cpu",
+  "weights_only": true,
+  "subset": "six equally spaced historical starts per validation subject/video, sorted by start",
+  "windows": 240,
+  "historical_full_validation_windows": 7100,
+  "checkpoints": {
+    "v1": {
+      "sha256": "27f20db2d269ad145bb91c029cc28171de4f652ec58d7418584fd23ff21d4d26",
+      "epoch": 1
+    },
+    "v2": {
+      "sha256": "5e754f9ce205c4fe842ebe9a34fc762df634cea464f348f2c89f836bd585c856",
+      "epoch": 2
+    }
+  },
+  "reference_comparison_sha256": "ce6a7cfa4c3d73ddba931e72be91327778d52e9e0b31e64af5a3181cfec192e4"
+}

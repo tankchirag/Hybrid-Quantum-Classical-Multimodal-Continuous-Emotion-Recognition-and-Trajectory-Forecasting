@@ -1,0 +1,40 @@
+{
+  "rows_per_pass": 160,
+  "passes": 2,
+  "scope": "CPU loader only, development train",
+  "same_items_in_all_runs": true,
+  "capacities": {
+    "1": [
+      {
+        "wall_seconds": 1.1625560270622373,
+        "decoded_shard_reads": 152,
+        "resident_decoded_shards": 1,
+        "resident_numpy_bytes": 6157192,
+        "ordered_item_fingerprint_sha256": "8437f7e05cce6de402f1551ea7ff695c31ec18b755db4dc99180c197e7d595ad"
+      },
+      {
+        "wall_seconds": 1.151441077934578,
+        "decoded_shard_reads": 152,
+        "resident_decoded_shards": 1,
+        "resident_numpy_bytes": 6157192,
+        "ordered_item_fingerprint_sha256": "8437f7e05cce6de402f1551ea7ff695c31ec18b755db4dc99180c197e7d595ad"
+      }
+    ],
+    "64": [
+      {
+        "wall_seconds": 0.2089447530452162,
+        "decoded_shard_reads": 35,
+        "resident_decoded_shards": 35,
+        "resident_numpy_bytes": 94499512,
+        "ordered_item_fingerprint_sha256": "8437f7e05cce6de402f1551ea7ff695c31ec18b755db4dc99180c197e7d595ad"
+      },
+      {
+        "wall_seconds": 0.015159618109464645,
+        "decoded_shard_reads": 0,
+        "resident_decoded_shards": 35,
+        "resident_numpy_bytes": 94499512,
+        "ordered_item_fingerprint_sha256": "8437f7e05cce6de402f1551ea7ff695c31ec18b755db4dc99180c197e7d595ad"
+      }
+    ]
+  }
+}

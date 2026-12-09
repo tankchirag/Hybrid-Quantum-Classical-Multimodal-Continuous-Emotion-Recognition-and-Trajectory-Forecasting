@@ -1,0 +1,16 @@
+{
+  "base_revision": "754aa287f76d1ea8dc7dc43b4aae5459084a16d3",
+  "cpu_tests_passed": 201,
+  "gpu_jobs": 0,
+  "case_participants_used": 25,
+  "archived_checkpoints_rehashed": 24,
+  "case_control_numerical_reproduction": true,
+  "files_sha256": {
+    "baseline_verification.json": "650367c37d6efbe50378de85f3dcee7975932bb484a02355b4dd67bd447931ac",
+    "case_centered.json": "469fc0d4ae33f36aa5a7af29a56575c3dc09f7cc028a0b7a404f1c279eca4434",
+    "case_waveform_interface.json": "cceac7b41fe15612ce5633b8aa30537911df74563c4fd2096bec4e7406b0e9be",
+    "levels_and_changes.svg": "ccd86c70a59ce595707d25a47e3f5a357448d30f217f80d176a9f3894ddf5a72",
+    "omg_probe.json": "6e6129535824f47ec3a79a239c20151e28e91b78543888542932d2cf81e514f1",
+    "resources.psv": "c6e4af4ef633d07cbff933a09f1de56fe1dcc59a7d439f1546dfa8390db8f01d"
+  }
+}

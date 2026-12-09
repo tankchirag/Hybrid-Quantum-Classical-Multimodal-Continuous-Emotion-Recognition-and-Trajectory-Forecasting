@@ -1,0 +1,506 @@
+[
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 5,
+    "macro_mse_difference": -0.05030664847203878,
+    "descriptive_source_bootstrap_95": [
+      -0.1376391206074661,
+      0.004933769918009374
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 5,
+    "macro_mse_difference": -0.024378183054062294,
+    "descriptive_source_bootstrap_95": [
+      -0.06887921905927007,
+      0.018154761464933635
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": -0.006663372157755764,
+    "descriptive_source_bootstrap_95": [
+      -0.01742174584359366,
+      0.0019983740250019665
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 5,
+    "macro_mse_difference": -0.01274814565502475,
+    "descriptive_source_bootstrap_95": [
+      -0.03282638725560671,
+      0.005844076442789008
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": -0.007962528741396272,
+    "descriptive_source_bootstrap_95": [
+      -0.0199620238185606,
+      0.00135598724772376
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 1,
+    "macro_mse_difference": 0.0035187045286104953,
+    "descriptive_source_bootstrap_95": [
+      0.0008525176252900541,
+      0.005837638921054379
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.12923874844716118,
+    "descriptive_source_bootstrap_95": [
+      -0.013003961700965065,
+      0.36641707645977856
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.0749064689167258,
+    "descriptive_source_bootstrap_95": [
+      -0.02463935266652345,
+      0.2206691236594104
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.0038953385417217832,
+    "descriptive_source_bootstrap_95": [
+      -0.008397196106534091,
+      0.018050180692204
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": -0.010596367076659926,
+    "descriptive_source_bootstrap_95": [
+      -0.02229304242178648,
+      0.00028944004920931275
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.004865326077542254,
+    "descriptive_source_bootstrap_95": [
+      -0.007051039555377833,
+      0.017573365794489173
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.006957086305889315,
+    "descriptive_source_bootstrap_95": [
+      0.0008638079233171304,
+      0.015553360550652234
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.0065434865559559135,
+    "descriptive_source_bootstrap_95": [
+      -0.048105276676868015,
+      0.060240642816228894
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.013209609887225604,
+    "descriptive_source_bootstrap_95": [
+      -0.021600885521507712,
+      0.05956154994943958
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.012881377635140098,
+    "descriptive_source_bootstrap_95": [
+      -0.009085044542980496,
+      0.037697142610401684
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 6,
+    "macro_mse_difference": -0.00867352748992517,
+    "descriptive_source_bootstrap_95": [
+      -0.013762335048722232,
+      -0.003910818364942767
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": 0.0006107258836553139,
+    "descriptive_source_bootstrap_95": [
+      -0.007724749974251228,
+      0.009458473444071745
+    ]
+  },
+  {
+    "protocol": "N_native",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 0,
+    "macro_mse_difference": 0.009284050407475231,
+    "descriptive_source_bootstrap_95": [
+      0.005454144384792151,
+      0.013135185600698476
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": -0.040069836666523743,
+    "descriptive_source_bootstrap_95": [
+      -0.121167568354461,
+      0.029077725121682833
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": -0.02056022169283878,
+    "descriptive_source_bootstrap_95": [
+      -0.07816158933053881,
+      0.041568013799139894
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.00045483204774411293,
+    "descriptive_source_bootstrap_95": [
+      -0.0010112172968645833,
+      0.001993666466168625
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 5,
+    "macro_mse_difference": -0.011333513988446621,
+    "descriptive_source_bootstrap_95": [
+      -0.03191459274825092,
+      0.008984511281499213
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 4,
+    "macro_mse_difference": -0.008305296015528135,
+    "descriptive_source_bootstrap_95": [
+      -0.021997041797749087,
+      0.0038693389574918358
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "source_cv_ridge",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.001923967837525048,
+    "descriptive_source_bootstrap_95": [
+      -6.889876834106954e-05,
+      0.004109454392693415
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.10918892979217217,
+    "descriptive_source_bootstrap_95": [
+      -0.008632547691831046,
+      0.3010599201149995
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.08524745862440423,
+    "descriptive_source_bootstrap_95": [
+      -0.01608635895221087,
+      0.23471119047371883
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 6.781661985505883e-05,
+    "descriptive_source_bootstrap_95": [
+      -0.002010851793296245,
+      0.002376783238883382
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 5,
+    "macro_mse_difference": -0.01018426073105901,
+    "descriptive_source_bootstrap_95": [
+      -0.02068009147314513,
+      -0.0003323797494030661
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": -0.003240308410413773,
+    "descriptive_source_bootstrap_95": [
+      -0.013620074486290518,
+      0.007370854780412227
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 1,
+    "macro_mse_difference": 0.0015447619115708114,
+    "descriptive_source_bootstrap_95": [
+      0.0003228329432165414,
+      0.00283685110558286
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": -0.00953500653778547,
+    "descriptive_source_bootstrap_95": [
+      -0.0651529034403381,
+      0.04151319730883503
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": 0.0018035912688772325,
+    "descriptive_source_bootstrap_95": [
+      -0.04171688358616472,
+      0.04864861321295864
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "valence",
+    "sources": 6,
+    "improved_sources": 1,
+    "macro_mse_difference": 0.001689396095877669,
+    "descriptive_source_bootstrap_95": [
+      -0.002874336466502011,
+      0.005842662293748929
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "recognition",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 6,
+    "macro_mse_difference": -0.012304149367030953,
+    "descriptive_source_bootstrap_95": [
+      -0.02141226737125494,
+      -0.00519295482801086
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "forecast",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 3,
+    "macro_mse_difference": -0.00371459559742281,
+    "descriptive_source_bootstrap_95": [
+      -0.011413874692073434,
+      0.0028652096488177826
+    ]
+  },
+  {
+    "protocol": "P_midpoint_pchip",
+    "candidate": "video+audio+text",
+    "reference": "train_mean",
+    "task": "current_displacement",
+    "channel": "arousal",
+    "sources": 6,
+    "improved_sources": 2,
+    "macro_mse_difference": 0.00010593794218426157,
+    "descriptive_source_bootstrap_95": [
+      -0.0013523461541090768,
+      0.0013028120893628647
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "input_sha256": {
+    "cache_manifest": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+    "eligibility": "1c9d0f52ddbf87524e1af3a7400f12ccf0ab87ab1cfa1ec1a8c61f868a8c10e3",
+    "enriched": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+    "source_split_candidate": "382042c837189b733c8455605dbb3e80a9e977893ce74d2812e6ce7ffb6d9939"
+  },
+  "window_manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+  "window_configuration_sha256": "1e3e8da312fad0a7719f5cc3f4cef6f922d17aa5b2a8367d31b593ab13ca40c2",
+  "window_and_feature_shards_digest_verified": 84,
+  "effective_window_parameters": {
+    "H": 10,
+    "K_input": 0,
+    "T": 10,
+    "min_valid_history_steps_per_modality": 5,
+    "sampling_hz": 2.0,
+    "stride_steps": 1
+  },
+  "input_policy": "history_features_and_masks_only_no_VA_history_no_future_features",
+  "target_policy": "retrospective_utterance_span_assignment_no_PCHIP",
+  "replay": {
+    "b1": {
+      "checkpoint_sha256": "1196cfc913d477e860c55b408c28ac3265623dae94291ff477de0e362ad5e90b",
+      "config_sha256": "93f6cd9e7542068a63891a7d51a6ddffc1e87b40aaee7be20ee087a67da66a4e",
+      "epoch": 4,
+      "training_revision": "e9c31cf6c867ededecb8dbca77e2871d890210c3",
+      "historical_evaluator_revision": "09e7f025cfdd4d9461c6e3d2426181b42edbb2a6",
+      "historical_evaluation_sha256": "08db41fb29a8eee6cfda8e90e462335f7dbc0e104619b04cbc17b6f3fce94b4c",
+      "max_absolute_mse_difference_vs_saved": 1.6238155681191913e-08,
+      "device": "cpu",
+      "validation_windows": 345,
+      "weights_only": true
+    },
+    "b2": {
+      "checkpoint_sha256": "50b6bc5d6b2af04b8d764b2580e1c1a53043d5e3127e9d13b98cbcd4872cdb80",
+      "config_sha256": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "epoch": 3,
+      "training_revision": "0ab846d2e281a0b33f4e93efbe08061799bc74e1",
+      "historical_evaluator_revision": "09e7f025cfdd4d9461c6e3d2426181b42edbb2a6",
+      "historical_evaluation_sha256": "b236a74c7509b0eda0946653bf9f739d03406e4dea11d6b11024e03b0f4f64d4",
+      "max_absolute_mse_difference_vs_saved": 2.049545100302197e-08,
+      "device": "cpu",
+      "validation_windows": 345,
+      "weights_only": true
+    },
+    "b3": {
+      "checkpoint_sha256": "3f1e02f03a4affe51523543c2063a0283a79d9eaf46883549f9d4f40b875a7c1",
+      "config_sha256": "57654435b83188438e270f921e6722222d96d155297c832a94664e4331490aaa",
+      "epoch": 10,
+      "training_revision": "e9c31cf6c867ededecb8dbca77e2871d890210c3",
+      "historical_evaluator_revision": "09e7f025cfdd4d9461c6e3d2426181b42edbb2a6",
+      "historical_evaluation_sha256": "d14394174c4f85703b5c3a927338923e19204068a88dcea55e427efd29681c5a",
+      "max_absolute_mse_difference_vs_saved": 2.3221728373545858e-08,
+      "device": "cpu",
+      "validation_windows": 345,
+      "weights_only": true
+    },
+    "qsal": {
+      "checkpoint_sha256": "a8add852881a106491557953885e0fbcd6f2b034862d8f8a40c0b4b9867b84e2",
+      "config_sha256": "d1ed2ebccf07edf7d53d4281d92016de9bd3a990cb50f022f79a563acc10183e",
+      "epoch": 2,
+      "training_revision": "e9c31cf6c867ededecb8dbca77e2871d890210c3",
+      "historical_evaluator_revision": "09e7f025cfdd4d9461c6e3d2426181b42edbb2a6",
+      "historical_evaluation_sha256": "b66850ef7193116bba8495184dda2ce94622e7d84a20e2673cead8960fedab0c",
+      "max_absolute_mse_difference_vs_saved": 1.5969247174618673e-08,
+      "device": "cpu",
+      "validation_windows": 345,
+      "weights_only": true
+    }
+  },
+  "base_revision": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+  "diagnostic_source_sha256": {
+    "omg_expressive_information.py": "ce9be415cc2ec6a90b702d40ad0cdba7a19b1013ca2203c425c610aeba8291c1",
+    "omg_expressive_replay.py": "06b702692bc096cbe45dc6901b8554c4fc003b2b90c1e5389e5d8caa19a33cc6",
+    "omg_expressive_grouped_pilot.py": "eb6935b465c9aeb7e82a2ab31e38d1bb88ff5f94e7ce7118f6bfb79916be16cb"
+  },
+  "ridge_penalty": 100,
+  "change_ridge_penalty": 300,
+  "ridge_weighting": "equal source mass"
+}

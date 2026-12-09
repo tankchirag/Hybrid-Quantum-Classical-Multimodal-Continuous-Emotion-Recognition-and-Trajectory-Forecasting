@@ -1,0 +1,26 @@
+[
+  {
+    "method": "b1",
+    "runs": 3,
+    "joint_mse_mean": 0.3680728820321854,
+    "joint_mse_seed_sd": 0.013256113165276716
+  },
+  {
+    "method": "b2",
+    "runs": 3,
+    "joint_mse_mean": 0.36936811470807546,
+    "joint_mse_seed_sd": 0.025848466767208384
+  },
+  {
+    "method": "b3",
+    "runs": 3,
+    "joint_mse_mean": 0.34701186217974583,
+    "joint_mse_seed_sd": 0.048189895065133354
+  },
+  {
+    "method": "qsal",
+    "runs": 3,
+    "joint_mse_mean": 0.3870734254345663,
+    "joint_mse_seed_sd": 0.03127987171295144
+  }
+]

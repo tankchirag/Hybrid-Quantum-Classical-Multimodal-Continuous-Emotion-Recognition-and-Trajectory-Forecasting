@@ -1,0 +1,26 @@
+{
+  "identity": "generalization-forecasting-remediation-v1",
+  "historical_comparison_revision": "754aa287f76d1ea8dc7dc43b4aae5459084a16d3",
+  "case": {
+    "participants": "explicit allowlist 1 through 25",
+    "held_folds": [[1,2,3,4,5],[6,7,8,9,10]],
+    "segmentation": "nominal author schedule, 1 second guard per stream; diagnostic only",
+    "history_forecast_steps": [120,20],
+    "grid_ms": 500,
+    "stride_ms": 5000,
+    "daq_max_support_age_ms": 10,
+    "joystick_max_support_age_ms": 250,
+    "normalization_intervention": "subtract means from first 20 history tokens",
+    "ridge_alpha": 100
+  },
+  "omg": {
+    "split": "first two frozen source folds from original training sources only",
+    "seed": 42,
+    "history_forecast_steps": [10,10],
+    "gru_epochs": 12,
+    "gru_hidden": 24,
+    "gru_adamw_lr": 0.001,
+    "ridge_alpha": 1000,
+    "intervention": "inverse training-source window count only"
+  }
+}

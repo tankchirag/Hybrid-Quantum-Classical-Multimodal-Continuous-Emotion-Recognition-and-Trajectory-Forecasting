@@ -1,0 +1,84 @@
+{
+  "domain": "omg",
+  "identities": {
+    "train": {
+      "windows": 954,
+      "independent_groups": 33,
+      "ordered_window_sha256": "7409e14e2fd67a166d9c8e8322a7ca5dd15679eea4eb77a737ca86ae824590e2"
+    },
+    "held": {
+      "windows": 539,
+      "independent_groups": 17,
+      "ordered_window_sha256": "a68a0170244fd2db98e01f4ee5e419b8f0b4ded3ba6507e1efe5204ca0546869"
+    }
+  },
+  "hashes": {
+    "cache_equivalence": [
+      {
+        "windows": 954,
+        "seconds": 0.9442356280051172
+      },
+      {
+        "windows": 539,
+        "seconds": 0.5479531199671328
+      }
+    ],
+    "window_manifest": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+    "sources": {
+      "/hpc/home/chandrayan/projects/Thesis-OMG-Expressive-Information-V1/training/final_multiseed.py": "6e0bc793d7d272337714da514be042d1ae8b97c6406e05841a9299075a7ba326",
+      "/hpc/home/chandrayan/projects/Thesis-OMG-Expressive-Information-V1/training/convergence_pilot.py": "169c67ff0017cb5645be5d710920b133f866b604422a4f1761c81f245b95dd4a",
+      "datasets/loaders/omg_native_va_window_dataset.py": "a955de620bbd0b0a0c71f6ad059e6c6a96fe536d7d3f79747297565937f4387c",
+      "training/convergence_smoke.py": "c001eef778ccb69fae3b57b41c0fb948960e63dcea00bae4e760bf02a81d50d2",
+      "models/wrappers/baseline_b1.py": "a420d8470a95e6ab76cc4bc24a443225f198b923747076a31f130455c487311f",
+      "models/wrappers/baseline_b2.py": "f87e01cb59f05160273ca892f58e99d1d682ce095bfa885abc4dcec57fa45b09",
+      "models/wrappers/baseline_b3.py": "7a37fc8698ed84d86a43a3a60b6d7382589c8337961bd43abb683941e74d896d",
+      "models/wrappers/case_v2_b2.py": "66ff898e2ea21070f80c17460c9af91a49b5149ebc5744b9671b7bad6a6cdf83",
+      "models/wrappers/multimodal_qemotion_model.py": "31f7df4b4b0c0603ea873785029c289e733c557350261eda230d243a3f1ce1f1",
+      "models/wrappers/qsal.py": "596eae9e9e81029f266f1e4a6ceab32e0c88dd01412ac6ed6d14a5fe78c324a4",
+      "configs/omg_b1_gpu_dev_v1.yaml": "93f6cd9e7542068a63891a7d51a6ddffc1e87b40aaee7be20ee087a67da66a4e",
+      "configs/omg_b2_gpu_dev_v1.yaml": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+      "configs/omg_b3_gpu_dev_v1.yaml": "57654435b83188438e270f921e6722222d96d155297c832a94664e4331490aaa",
+      "configs/omg_qsal_gpu_dev_v1.yaml": "d1ed2ebccf07edf7d53d4281d92016de9bd3a990cb50f022f79a563acc10183e",
+      "configs/case_b1.yaml": "66c57e02a0480569aed085432ad0528fc7276c4e913fc5037bec8186241cd259",
+      "configs/case_b2.yaml": "909ed42b35e041e62cf3806e508d61c9891455a46720b407dba36367567eb4b8",
+      "configs/case_b3.yaml": "38d9331643bd55b3820b425f386133b8c4c6fa7a116df132516628ade04cff20",
+      "configs/case_qsal.yaml": "6c96186e67f2bbc3dd02be1ae5301f7d0d70f59e8c3fa627ebb76935268c4ee5"
+    }
+  },
+  "protocol": {
+    "protocol": "final-multiseed-v1",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "methods": [
+      "b1",
+      "b2",
+      "b3",
+      "qsal"
+    ],
+    "batch_size": 8,
+    "objective": "direct joint MSE",
+    "omg": {
+      "epochs": 12,
+      "arm_seconds": 1800,
+      "selection": "source-macro joint MSE",
+      "split_seed": 42,
+      "window_cap_per_source": 128,
+      "decoded_cache_shards": 64
+    },
+    "case": {
+      "epochs": 3,
+      "arm_seconds": 10800,
+      "selection": "pooled joint MSE",
+      "fold": 1,
+      "full_window_coverage": true,
+      "retrospective": true
+    }
+  },
+  "protocol_sha256": "0139a2ffe52c6316cdbbe34ee6c2654da6006fc550caa06102af8a3392404bfe",
+  "cuda": "13.2",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.15.0+cu132"
+}

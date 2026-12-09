@@ -1,0 +1,38 @@
+{
+  "base": "a3a696e17ccb831706b4e245acee4caf72c3f0d6",
+  "source_inputs": [
+    {
+      "branch": "research/omg-expressive-information-v1",
+      "commit": "13af877c195998864d4edd2599ddb40f479abe33",
+      "policy": "include opt-in diagnostic implementations, native loader compatible options, waveform interface, tests, reports and documentation",
+      "excluded": [
+        "new slurm scripts",
+        "Git publication helper"
+      ]
+    },
+    {
+      "branch": "research/case-causal-information-generalisation-v1",
+      "commit": "f98a68def23b84656abc0df8849d9ffb0ebd28ee",
+      "contains": "2f8827ce6103befd44c56886b970c76448ec79cc",
+      "policy": "include causal pipeline, historical diagnostics, explicit configs, tests and reports",
+      "excluded": [
+        "new slurm scripts"
+      ]
+    }
+  ],
+  "checks": {
+    "patch_dry_run": "both checked against existing worktree",
+    "source_overlap": "none"
+  },
+  "historical_strategy": "retain refs and include documentation snapshots with original provenance",
+  "validation": {
+    "selected_tests_passed": 236,
+    "additional_case_tests_passed": 16,
+    "eight_synthetic_production_contract_checks": true,
+    "gpu_jobs": 0,
+    "conflicts": [],
+    "modified_existing_files": [
+      "datasets/loaders/omg_native_va_window_dataset.py"
+    ]
+  }
+}

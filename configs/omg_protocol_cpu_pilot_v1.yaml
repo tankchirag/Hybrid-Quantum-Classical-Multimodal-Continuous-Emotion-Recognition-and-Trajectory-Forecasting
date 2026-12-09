@@ -1,0 +1,6 @@
+seed: 42
+width: 16
+epochs: 6
+batch_size: 32
+lr: 0.001
+objectives: [recognition, joint_level, joint_change]

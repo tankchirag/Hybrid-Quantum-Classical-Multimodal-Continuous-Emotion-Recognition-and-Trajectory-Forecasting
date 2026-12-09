@@ -1,0 +1,19 @@
+{
+  "sources": 50,
+  "ccc_minus_mse_joint_delta": 0.1305029603836136,
+  "descriptive_conditional_percentile_95": [
+    0.056638682452285954,
+    0.21445366784498718
+  ],
+  "sources_favoring_ccc": 14,
+  "joint_source_macro_mse": {
+    "train_mean": 0.43474850519553315,
+    "train_ridge": 0.3738617254426575,
+    "ridge_recognition_hold": 0.37472261990108036,
+    "direct": 0.4320501674289025,
+    "direct_recognition_hold": 0.4375276334765783,
+    "legacy_ccc": 0.5625531278125161,
+    "legacy_ccc_recognition_hold": 0.4757049348304275,
+    "recognition_recognition_hold": 0.4126477670520161
+  }
+}

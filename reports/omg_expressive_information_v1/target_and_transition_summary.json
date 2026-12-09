@@ -1,0 +1,322 @@
+{
+  "validation": {
+    "windows": 345,
+    "sources": 14,
+    "constant_future_va": 204,
+    "single_utterance_history_and_future": 39,
+    "single_utterance_cutoff_and_future": 185,
+    "single_utterance_future_only": 204,
+    "constant_va_despite_boundary_after_cutoff": 19,
+    "adjacent_future_va_abs_mean": [
+      0.01018685195595026,
+      0.005186471156775951
+    ],
+    "valid_history_fraction_video_audio_text": [
+      0.9547826086956521,
+      1.0,
+      0.9869565217391304
+    ],
+    "by_horizon": [
+      {
+        "step": 1,
+        "seconds": 0.5,
+        "different_utterance_from_cutoff": 19,
+        "different_va_from_cutoff": 19,
+        "mean_abs_cutoff_displacement_va": [
+          0.011981573887169361,
+          0.005609733983874321
+        ],
+        "rms_cutoff_displacement_va": [
+          0.06171896681189537,
+          0.029699435457587242
+        ]
+      },
+      {
+        "step": 2,
+        "seconds": 1.0,
+        "different_utterance_from_cutoff": 37,
+        "different_va_from_cutoff": 37,
+        "mean_abs_cutoff_displacement_va": [
+          0.02292589098215103,
+          0.01119348593056202
+        ],
+        "rms_cutoff_displacement_va": [
+          0.08513092994689941,
+          0.041998568922281265
+        ]
+      },
+      {
+        "step": 3,
+        "seconds": 1.5,
+        "different_utterance_from_cutoff": 55,
+        "different_va_from_cutoff": 55,
+        "mean_abs_cutoff_displacement_va": [
+          0.034014906734228134,
+          0.016961943358182907
+        ],
+        "rms_cutoff_displacement_va": [
+          0.10349465906620026,
+          0.05166728422045708
+        ]
+      },
+      {
+        "step": 4,
+        "seconds": 2.0,
+        "different_utterance_from_cutoff": 72,
+        "different_va_from_cutoff": 72,
+        "mean_abs_cutoff_displacement_va": [
+          0.044310055673122406,
+          0.02232709713280201
+        ],
+        "rms_cutoff_displacement_va": [
+          0.1181422546505928,
+          0.059321340173482895
+        ]
+      },
+      {
+        "step": 5,
+        "seconds": 2.5,
+        "different_utterance_from_cutoff": 89,
+        "different_va_from_cutoff": 89,
+        "mean_abs_cutoff_displacement_va": [
+          0.05460517853498459,
+          0.027692250907421112
+        ],
+        "rms_cutoff_displacement_va": [
+          0.13116416335105896,
+          0.06609488278627396
+        ]
+      },
+      {
+        "step": 6,
+        "seconds": 3.0,
+        "different_utterance_from_cutoff": 106,
+        "different_va_from_cutoff": 106,
+        "mean_abs_cutoff_displacement_va": [
+          0.06592214852571487,
+          0.03366658836603165
+        ],
+        "rms_cutoff_displacement_va": [
+          0.14465631544589996,
+          0.07316982746124268
+        ]
+      },
+      {
+        "step": 7,
+        "seconds": 3.5,
+        "different_utterance_from_cutoff": 121,
+        "different_va_from_cutoff": 121,
+        "mean_abs_cutoff_displacement_va": [
+          0.07631552219390869,
+          0.03884502872824669
+        ],
+        "rms_cutoff_displacement_va": [
+          0.1564660370349884,
+          0.07887393981218338
+        ]
+      },
+      {
+        "step": 8,
+        "seconds": 4.0,
+        "different_utterance_from_cutoff": 134,
+        "different_va_from_cutoff": 134,
+        "mean_abs_cutoff_displacement_va": [
+          0.08543144166469574,
+          0.043326009064912796
+        ],
+        "rms_cutoff_displacement_va": [
+          0.16655965149402618,
+          0.08369211107492447
+        ]
+      },
+      {
+        "step": 9,
+        "seconds": 4.5,
+        "different_utterance_from_cutoff": 147,
+        "different_va_from_cutoff": 147,
+        "mean_abs_cutoff_displacement_va": [
+          0.094547338783741,
+          0.047806981950998306
+        ],
+        "rms_cutoff_displacement_va": [
+          0.17607557773590088,
+          0.0882476270198822
+        ]
+      },
+      {
+        "step": 10,
+        "seconds": 5.0,
+        "different_utterance_from_cutoff": 160,
+        "different_va_from_cutoff": 160,
+        "mean_abs_cutoff_displacement_va": [
+          0.10366325825452805,
+          0.05228794366121292
+        ],
+        "rms_cutoff_displacement_va": [
+          0.18510296940803528,
+          0.09257923811674118
+        ]
+      }
+    ]
+  },
+  "train": {
+    "windows": 1517,
+    "sources": 50,
+    "constant_future_va": 855,
+    "single_utterance_history_and_future": 209,
+    "single_utterance_cutoff_and_future": 778,
+    "single_utterance_future_only": 855,
+    "constant_va_despite_boundary_after_cutoff": 77,
+    "adjacent_future_va_abs_mean": [
+      0.007716622203588486,
+      0.004890125710517168
+    ],
+    "valid_history_fraction_video_audio_text": [
+      0.8847066578773896,
+      1.0,
+      0.9930784442979564
+    ],
+    "by_horizon": [
+      {
+        "step": 1,
+        "seconds": 0.5,
+        "different_utterance_from_cutoff": 84,
+        "different_va_from_cutoff": 84,
+        "mean_abs_cutoff_displacement_va": [
+          0.008379328064620495,
+          0.005437109153717756
+        ],
+        "rms_cutoff_displacement_va": [
+          0.05168271064758301,
+          0.033326126635074615
+        ]
+      },
+      {
+        "step": 2,
+        "seconds": 1.0,
+        "different_utterance_from_cutoff": 169,
+        "different_va_from_cutoff": 169,
+        "mean_abs_cutoff_displacement_va": [
+          0.01703742705285549,
+          0.010954531840980053
+        ],
+        "rms_cutoff_displacement_va": [
+          0.07362127304077148,
+          0.0472491979598999
+        ]
+      },
+      {
+        "step": 3,
+        "seconds": 1.5,
+        "different_utterance_from_cutoff": 250,
+        "different_va_from_cutoff": 250,
+        "mean_abs_cutoff_displacement_va": [
+          0.02517033740878105,
+          0.015892881900072098
+        ],
+        "rms_cutoff_displacement_va": [
+          0.08982227742671967,
+          0.05659516900777817
+        ]
+      },
+      {
+        "step": 4,
+        "seconds": 2.0,
+        "different_utterance_from_cutoff": 331,
+        "different_va_from_cutoff": 331,
+        "mean_abs_cutoff_displacement_va": [
+          0.033304713666439056,
+          0.02062860317528248
+        ],
+        "rms_cutoff_displacement_va": [
+          0.10351373255252838,
+          0.06416795402765274
+        ]
+      },
+      {
+        "step": 5,
+        "seconds": 2.5,
+        "different_utterance_from_cutoff": 406,
+        "different_va_from_cutoff": 406,
+        "mean_abs_cutoff_displacement_va": [
+          0.041090384125709534,
+          0.025550274178385735
+        ],
+        "rms_cutoff_displacement_va": [
+          0.11545567959547043,
+          0.07195240259170532
+        ]
+      },
+      {
+        "step": 6,
+        "seconds": 3.0,
+        "different_utterance_from_cutoff": 484,
+        "different_va_from_cutoff": 484,
+        "mean_abs_cutoff_displacement_va": [
+          0.049433909356594086,
+          0.0307699516415596
+        ],
+        "rms_cutoff_displacement_va": [
+          0.1271018534898758,
+          0.07987648993730545
+        ]
+      },
+      {
+        "step": 7,
+        "seconds": 3.5,
+        "different_utterance_from_cutoff": 559,
+        "different_va_from_cutoff": 559,
+        "mean_abs_cutoff_displacement_va": [
+          0.05740924924612045,
+          0.03599296510219574
+        ],
+        "rms_cutoff_displacement_va": [
+          0.13744020462036133,
+          0.08715689927339554
+        ]
+      },
+      {
+        "step": 8,
+        "seconds": 4.0,
+        "different_utterance_from_cutoff": 626,
+        "different_va_from_cutoff": 626,
+        "mean_abs_cutoff_displacement_va": [
+          0.06462350487709045,
+          0.040769219398498535
+        ],
+        "rms_cutoff_displacement_va": [
+          0.14649273455142975,
+          0.09356651455163956
+        ]
+      },
+      {
+        "step": 9,
+        "seconds": 4.5,
+        "different_utterance_from_cutoff": 684,
+        "different_va_from_cutoff": 684,
+        "mean_abs_cutoff_displacement_va": [
+          0.0706951692700386,
+          0.04492698609828949
+        ],
+        "rms_cutoff_displacement_va": [
+          0.1540466994047165,
+          0.09866806119680405
+        ]
+      },
+      {
+        "step": 10,
+        "seconds": 5.0,
+        "different_utterance_from_cutoff": 739,
+        "different_va_from_cutoff": 739,
+        "mean_abs_cutoff_displacement_va": [
+          0.07675597071647644,
+          0.048999980092048645
+        ],
+        "rms_cutoff_displacement_va": [
+          0.16125816106796265,
+          0.10350457578897476
+        ]
+      }
+    ]
+  }
+}

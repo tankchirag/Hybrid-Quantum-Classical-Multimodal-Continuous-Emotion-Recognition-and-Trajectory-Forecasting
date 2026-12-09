@@ -1,0 +1,15 @@
+{
+  "byte_identical_reports": [
+    "grouped_pilot/selected_horizons.csv",
+    "grouped_pilot/selected_strata.csv",
+    "grouped_pilot/selected_validation.csv",
+    "grouped_pilot/selection.json",
+    "grouped_pilot/train_group_cv.csv",
+    "horizon_metrics.csv",
+    "paired_source_uncertainty.json",
+    "pooled_and_macro.csv",
+    "source_group_metrics.csv",
+    "transition_and_availability_strata.csv",
+    "transition_probe.json"
+  ]
+}

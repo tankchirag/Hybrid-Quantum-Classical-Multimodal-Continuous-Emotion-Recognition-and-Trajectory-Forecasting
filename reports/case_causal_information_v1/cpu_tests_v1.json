@@ -1,0 +1,25 @@
+{
+  "device": "cpu",
+  "python": "existing project venv",
+  "elapsed_seconds": 21.4,
+  "exit_code": 0,
+  "passed": 189,
+  "failed": 0,
+  "selection": [
+    "tests/test_case_causal_information.py",
+    "tests/test_case_causal_preprocessing.py",
+    "tests/test_case_v2_*.py",
+    "tests/test_omg_*.py",
+    "tests/test_pretrained_encoders_compatibility.py"
+  ],
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "synthetic_four_arm_cpu_preflight": "passed",
+  "training_executed": false
+}

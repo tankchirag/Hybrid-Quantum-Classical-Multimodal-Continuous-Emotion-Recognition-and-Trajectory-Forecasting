@@ -1,0 +1,9 @@
+# Research methodology and limits
+
+The thesis compares B1 classical attention, B2 projected concatenation, B3 hybrid PQC fusion and QSAL Gaussian attention with PQC query, key and value maps. The shared temporal Transformer and VA recognition and direct forecast heads are the reference. The focused one-block ablation is a negative experiment and remains separate from the four-block production recipe.
+
+Historical CASE-V1 uses eight scalar physiological channels, 120 history and 20 future steps at 2 Hz, with subject-disjoint development splits. The complete historical multiseed result covers Fold 1. CASE-V2 retains waveform frames with separate encoder access and historical B2 representation comparisons. Both legacy artifacts carry retrospective preprocessing limitations. The causal research route uses only past physiological support with verified scaling and nominal stimulus schedules. Independently logged playback boundaries are still required for acquisition-certified conclusions.
+
+Native OMG has utterance-assigned VA, cached audio/video/text history, 10 history and 10 future steps at 2 Hz, and a source-disjoint development split. PCHIP is separately reconstructed supervision. It cannot certify measured within-utterance changes. Official OMG test data and sealed CASE participants are excluded from development.
+
+Distinguish recognition, future level, current-anchor displacement and first-future displacement. Compare models against train-fit means and ridge and against their own predicted-current hold and zero change. Dependence follows sources or participants. Repeated seeds over the same held groups are not new independent cohorts. Report paired uncertainty and keep archive profiles, negative results, and retrospective/prospective evidence separate. Full-model rankings do not isolate circuit contribution.
