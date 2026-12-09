@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "stages": [
+    {
+      "stage": "A",
+      "hypothesis": "Current-state estimation limits native future levels.",
+      "evidence": "Prior oracle persistence substantially beat direct forecasts; previous recognition-only neural trial had modest gains.",
+      "decision": "Replay frozen B2 and compare current states and their identical hold rule on exact keys."
+    },
+    {
+      "stage": "B-D",
+      "hypothesis": "Availability improves bias-calibrated modality fusion on new sources.",
+      "experiment": "Nested group cross-fit, pooled ridge, static and coverage weights and B2 checkpoint replay.",
+      "observation": "Coverage point effects reverse against static and pooled controls. Confirmation state and hold beat B2; inner recognition does not consistently.",
+      "interpretation": "Some level improvement transfers from current state. Coverage offers no robust extra gain.",
+      "next": "Compare each state-dependent correction with its own hold."
+    },
+    {
+      "stage": "D-E",
+      "hypothesis": "State-dependent corrections can improve forecast motion beyond zero-change.",
+      "experiment": "Fixed fit-only dynamics map from source-excluded predicted current VA; matched hold.",
+      "observation": "Confirmation motion point estimates improve modestly, interval crosses zero; both level metrics and consistency gate fail.",
+      "interpretation": "Check separate contributions of mean and shape; no promotion."
+    },
+    {
+      "stage": "E-F",
+      "hypothesis": "A large part of the future-level penalty comes from shifting the horizon mean.",
+      "experiment": "Unfitted mean-preserving recentering on same held keys.",
+      "observation": "Mean penalty removed with identical within-future changes; remaining level effect is approximately zero and motion uncertainty is unchanged.",
+      "interpretation": "Treat as decomposition, not an independent trial; no other-wrapper experiment."
+    },
+    {
+      "stage": "G",
+      "decision": "Consolidate thesis evidence, retain pooled ridge/hold, retain prior quantum conclusions."
+    }
+  ],
+  "primary_gates": {
+    "recognition": {
+      "passed": false,
+      "coverage_candidate_by_partition_seed": {
+        "inner": {
+          "17": {
+            "coverage_vs_static_hold": false,
+            "coverage_vs_pooled_hold": false,
+            "coverage_hold_vs_b2_hold_42": false,
+            "coverage_hold_vs_b2_hold_43": true
+          },
+          "31": {
+            "coverage_vs_static_hold": false,
+            "coverage_vs_pooled_hold": false,
+            "coverage_hold_vs_b2_hold_42": false,
+            "coverage_hold_vs_b2_hold_43": true
+          }
+        },
+        "confirmation": {
+          "17": {
+            "coverage_vs_static_hold": true,
+            "coverage_vs_pooled_hold": true,
+            "coverage_hold_vs_b2_hold_42": true,
+            "coverage_hold_vs_b2_hold_43": true
+          },
+          "31": {
+            "coverage_vs_static_hold": true,
+            "coverage_vs_pooled_hold": true,
+            "coverage_hold_vs_b2_hold_42": true,
+            "coverage_hold_vs_b2_hold_43": true
+          }
+        }
+      }
+    },
+    "motion": {
+      "coverage": {
+        "skills": {
+          "inner": {
+            "17": {
+              "first_future_displacement": [
+                0.001977761663419897,
+                0.016707427062040425
+              ],
+              "terminal_displacement": [
+                -0.001084315290582838,
+                0.023362718345694033
+              ]
+            },
+            "31": {
+              "first_future_displacement": [
+                -0.000553333586030158,
+                0.00946757284563493
+              ],
+              "terminal_displacement": [
+                -0.004389100213747055,
+                0.011972681011682362
+              ]
+            }
+          },
+          "confirmation": {
+            "17": {
+              "first_future_displacement": [
+                0.017609087708609916,
+                0.0065045019502142365
+              ],
+              "terminal_displacement": [
+                0.025733429947815245,
+                0.010451297961684536
+              ]
+            },
+            "31": {
+              "first_future_displacement": [
+                0.01857459001384132,
+                0.008109512012658304
+              ],
+              "terminal_displacement": [
+                0.027813150064864622,
+                0.011325862762163408
+              ]
+            }
+          }
+        },
+        "passed": false
+      },
+      "static": {
+        "skills": {
+          "inner": {
+            "17": {
+              "first_future_displacement": [
+                0.0016660770342942222,
+                0.01550611988175854
+              ],
+              "terminal_displacement": [
+                -0.001491965825320296,
+                0.021489873947575733
+              ]
+            },
+            "31": {
+              "first_future_displacement": [
+                -0.00018655128414546418,
+                0.008840138656548535
+              ],
+              "terminal_displacement": [
+                -0.0038613803894518295,
+                0.010936539253083244
+              ]
+            }
+          },
+          "confirmation": {
+            "17": {
+              "first_future_displacement": [
+                0.01776702557427634,
+                0.0062311458821942
+              ],
+              "terminal_displacement": [
+                0.0258843715835122,
+                0.010028295616799077
+              ]
+            },
+            "31": {
+              "first_future_displacement": [
+                0.01857994781159067,
+                0.008118939772732259
+              ],
+              "terminal_displacement": [
+                0.027834784225427067,
+                0.01130958703459195
+              ]
+            }
+          }
+        },
+        "passed": false
+      }
+    },
+    "production_extension": "Deferred when primary promotion gate fails"
+  },
+  "new_checkpoints": false,
+  "sealed_data_used": false
+}

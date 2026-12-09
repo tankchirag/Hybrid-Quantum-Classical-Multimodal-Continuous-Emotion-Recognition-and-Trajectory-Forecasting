@@ -1,0 +1,136 @@
+{
+  "recognition": {
+    "passed": false,
+    "coverage_candidate_by_partition_seed": {
+      "inner": {
+        "17": {
+          "coverage_vs_static_hold": false,
+          "coverage_vs_pooled_hold": false,
+          "coverage_hold_vs_b2_hold_42": false,
+          "coverage_hold_vs_b2_hold_43": true
+        },
+        "31": {
+          "coverage_vs_static_hold": false,
+          "coverage_vs_pooled_hold": false,
+          "coverage_hold_vs_b2_hold_42": false,
+          "coverage_hold_vs_b2_hold_43": true
+        }
+      },
+      "confirmation": {
+        "17": {
+          "coverage_vs_static_hold": true,
+          "coverage_vs_pooled_hold": true,
+          "coverage_hold_vs_b2_hold_42": true,
+          "coverage_hold_vs_b2_hold_43": true
+        },
+        "31": {
+          "coverage_vs_static_hold": true,
+          "coverage_vs_pooled_hold": true,
+          "coverage_hold_vs_b2_hold_42": true,
+          "coverage_hold_vs_b2_hold_43": true
+        }
+      }
+    }
+  },
+  "motion": {
+    "coverage": {
+      "skills": {
+        "inner": {
+          "17": {
+            "first_future_displacement": [
+              0.001977761663419897,
+              0.016707427062040425
+            ],
+            "terminal_displacement": [
+              -0.001084315290582838,
+              0.023362718345694033
+            ]
+          },
+          "31": {
+            "first_future_displacement": [
+              -0.000553333586030158,
+              0.00946757284563493
+            ],
+            "terminal_displacement": [
+              -0.004389100213747055,
+              0.011972681011682362
+            ]
+          }
+        },
+        "confirmation": {
+          "17": {
+            "first_future_displacement": [
+              0.017609087708609916,
+              0.0065045019502142365
+            ],
+            "terminal_displacement": [
+              0.025733429947815245,
+              0.010451297961684536
+            ]
+          },
+          "31": {
+            "first_future_displacement": [
+              0.01857459001384132,
+              0.008109512012658304
+            ],
+            "terminal_displacement": [
+              0.027813150064864622,
+              0.011325862762163408
+            ]
+          }
+        }
+      },
+      "passed": false
+    },
+    "static": {
+      "skills": {
+        "inner": {
+          "17": {
+            "first_future_displacement": [
+              0.0016660770342942222,
+              0.01550611988175854
+            ],
+            "terminal_displacement": [
+              -0.001491965825320296,
+              0.021489873947575733
+            ]
+          },
+          "31": {
+            "first_future_displacement": [
+              -0.00018655128414546418,
+              0.008840138656548535
+            ],
+            "terminal_displacement": [
+              -0.0038613803894518295,
+              0.010936539253083244
+            ]
+          }
+        },
+        "confirmation": {
+          "17": {
+            "first_future_displacement": [
+              0.01776702557427634,
+              0.0062311458821942
+            ],
+            "terminal_displacement": [
+              0.0258843715835122,
+              0.010028295616799077
+            ]
+          },
+          "31": {
+            "first_future_displacement": [
+              0.01857994781159067,
+              0.008118939772732259
+            ],
+            "terminal_displacement": [
+              0.027834784225427067,
+              0.01130958703459195
+            ]
+          }
+        }
+      },
+      "passed": false
+    }
+  },
+  "production_extension": "Deferred when primary promotion gate fails"
+}
