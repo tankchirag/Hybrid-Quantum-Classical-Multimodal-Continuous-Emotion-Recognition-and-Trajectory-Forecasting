@@ -1,0 +1,26 @@
+{
+  "research_parent": "d86c4c333585555352bfb1da0043ce426fe52140",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "publication_branch": "research/omg-expressive-information-v1",
+  "files_sha256": {
+    "training/training_quantum_attribution.py": "4683c28aa496c1fa61cee78a475bee53069e22484f4dbdd4628a0fd03575c640",
+    "training/convergence_pilot.py": "a0760351d2fff9c69ce2d15b00133d93088047db85b61f963467b9a92d597d61",
+    "training/omg_production_remediation.py": "0b791743dd5c1d199aece80724292871dab7f1402c163e48f662f5b27f182c2c",
+    "training/case_guarded_waveform.py": "f5b69898a89d7873034d75e56b65dafa4347a1a953cbe7956f8d9ca11f48b25e",
+    "configs/training_quantum_attribution_v1.json": "c724e1a1c869f17c845c06a47ec19af2d114beb8b39cdb37f5837f03fd753674",
+    "configs/omg_attribution_followup_v1.json": "ccd087874a252d691b1a15e00e501ada2f2cadd7032f6a502e4490f9ce114839",
+    "configs/omg_b2_gpu_dev_v1.yaml": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+    "configs/omg_b3_gpu_dev_v1.yaml": "57654435b83188438e270f921e6722222d96d155297c832a94664e4331490aaa",
+    "configs/omg_qsal_gpu_dev_v1.yaml": "d1ed2ebccf07edf7d53d4281d92016de9bd3a990cb50f022f79a563acc10183e",
+    "slurm/training_quantum_attribution.sbatch": "9271f1fe14f04319863effd85e99c6ffcd9c24d56e7c31878ff00c1c0c0c696a",
+    "models/fusion/omg_circuit_controls.py": "cf3936859aaea2887d741af0a64886a78355735c0006bd7b8ae62b861f56e764",
+    "tools/diagnostics/assemble_training_quantum_attribution.py": "507670d38c3abf96e024a5165b8b69f344d71c685cf55ec3df9af95131b51670",
+    "tests/test_training_quantum_attribution.py": "7952d3f1078c8e16d887aef1bf92e1c0ddfd2253a83ad4cc7d995be3bfee6943"
+  },
+  "publication_revision": "The commit adding this manifest",
+  "local_preserved": [
+    "docs/research/ai_audits",
+    "reports/omg_final_generalization_repeat_v1",
+    "reports/omg_final_readiness_stage_v1"
+  ]
+}

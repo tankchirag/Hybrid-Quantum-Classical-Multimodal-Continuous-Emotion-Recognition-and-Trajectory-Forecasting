@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-09",
+  "stages": {
+    "A": "Verified branch, source-only splits, nominal CASE data contract and native OMG inputs/masks.",
+    "B": "Verified direct MSE, checkpoint replay, coverage, mode and optimizer contracts. Prior legacy metric defect was already corrected.",
+    "C": "Two-seed native OMG temporal dropout comparison with a separate development confirmation split.",
+    "D": "Two-seed guarded CASE late-weighted future-level MSE against the direct reference and causal baselines.",
+    "E": {
+      "b3": {
+        "seeds": 3,
+        "contrasts": {
+          "omg/b3/trainable_minus_frozen": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": 0.0003532021770337856
+          },
+          "omg/b3/trainable_minus_nonentangling": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": 0.03566419052352105
+          },
+          "omg/b3/trainable_minus_classical": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": 0.021164122219632008
+          }
+        },
+        "passed": false
+      },
+      "qsal": {
+        "seeds": 3,
+        "contrasts": {
+          "omg/qsal/trainable_minus_frozen": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": -3.883643026180519e-05
+          },
+          "omg/qsal/trainable_minus_nonentangling": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": 0.0008398435327353583
+          },
+          "omg/qsal/trainable_minus_classical": {
+            "consistent_level_direction": false,
+            "simultaneous_confirmation_upper": 0.05237582409262765
+          }
+        },
+        "passed": false
+      }
+    },
+    "F": "Historical production results described by protocol; no cross-cap ranking and no promotion sweep.",
+    "G": "Report, paired diagnostics and publishing provenance."
+  },
+  "gates": {
+    "omg/b2/dropout_minus_reference": {
+      "per_seed_and_partition": {
+        "inner_42": {
+          "protected_level_endpoints": false,
+          "improved_primary": false
+        },
+        "confirmation_42": {
+          "protected_level_endpoints": true,
+          "improved_primary": false
+        },
+        "inner_43": {
+          "protected_level_endpoints": true,
+          "improved_primary": true
+        },
+        "confirmation_43": {
+          "protected_level_endpoints": true,
+          "improved_primary": true
+        }
+      },
+      "paired_confirmation_interval": [
+        -0.0028130409998266257,
+        0.008256863351953138
+      ],
+      "passed": false
+    },
+    "case/b2/late_weight_minus_reference": {
+      "per_seed_and_partition": {
+        "inner_42": {
+          "protected_level_endpoints": true,
+          "improved_primary": false
+        },
+        "confirmation_42": {
+          "protected_level_endpoints": true,
+          "improved_primary": false
+        },
+        "inner_43": {
+          "protected_level_endpoints": true,
+          "improved_primary": false
+        },
+        "confirmation_43": {
+          "protected_level_endpoints": true,
+          "improved_primary": false
+        }
+      },
+      "paired_confirmation_interval": [
+        -0.00010963098029606044,
+        1.9318656995892523e-06
+      ],
+      "passed": false
+    },
+    "b3": {
+      "seeds": 3,
+      "contrasts": {
+        "omg/b3/trainable_minus_frozen": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": 0.0003532021770337856
+        },
+        "omg/b3/trainable_minus_nonentangling": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": 0.03566419052352105
+        },
+        "omg/b3/trainable_minus_classical": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": 0.021164122219632008
+        }
+      },
+      "passed": false
+    },
+    "qsal": {
+      "seeds": 3,
+      "contrasts": {
+        "omg/qsal/trainable_minus_frozen": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": -3.883643026180519e-05
+        },
+        "omg/qsal/trainable_minus_nonentangling": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": 0.0008398435327353583
+        },
+        "omg/qsal/trainable_minus_classical": {
+          "consistent_level_direction": false,
+          "simultaneous_confirmation_upper": 0.05237582409262765
+        }
+      },
+      "passed": false
+    }
+  },
+  "protocol_status": {
+    "CASE_V1_V2": "historical retrospective",
+    "CASE_guarded": "nominally guarded input protocol, playback timing uncertified",
+    "OMG": "native utterance-assigned development cache, no continuously measured emotional dynamics",
+    "PCHIP": "secondary reconstruction"
+  },
+  "workers_only": true,
+  "sealed_data_used": false
+}
