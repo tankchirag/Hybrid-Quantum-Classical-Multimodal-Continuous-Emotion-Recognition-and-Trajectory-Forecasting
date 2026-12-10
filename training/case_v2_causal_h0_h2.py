@@ -13,10 +13,12 @@ from torch import nn
 
 from models.wrappers.case_waveform_interface import CHANNELS
 from tools.diagnostics.case_raw_representation import OFFSET, SCALE, allowed_raw, history
-from tools.diagnostics.omg_expressive_information import json_out, ridge, sha
+from tools.diagnostics.omg_expressive_information import json_out, metric, ridge, sha
+from tools.diagnostics.omg_signal_probe import transition_errors
 from training import case_guarded_waveform as guarded
 from training import convergence_pilot as pilot
 from training.final_multiseed import detailed_metrics
+from training.omg_production_remediation import va_pair
 
 
 def waveform_features(wave, frames):
@@ -174,6 +176,56 @@ class HistoryWaveformEncoder(nn.Module):
         return self.waveform(x[..., :500]) + self.history(x[..., 500:])
 
 
+def signal_tensors(waveform, center, sd, values):
+    normalized = (waveform - center) / sd
+    signals = {name: torch.from_numpy(np.ascontiguousarray(normalized[..., j]))
+               for j, name in enumerate(CHANNELS)}
+    signals["ecg"] = torch.cat((signals["ecg"], torch.from_numpy(values)), dim=1)
+    return signals
+
+
+def infer_calibrated_window(model, waveform, scale, teacher=None):
+    """Replay the 120 completed waveform frames without annotation inputs."""
+    if waveform.shape != (120, 500, 8) or not np.isfinite(waveform).all():
+        raise ValueError("Expected finite calibrated CASE (120,500,8) waveforms")
+    values = np.zeros((120, 2), np.float32)
+    if teacher is not None:
+        values = predicted_history(waveform_features(waveform, 10),
+                                   np.asarray(teacher["intercept"]),
+                                   np.asarray(teacher["coefficients"]), 120)
+    center, sd = [np.asarray(x, dtype=np.float32) for x in scale]
+    signals = signal_tensors(waveform.astype(np.float32), center, sd, values)
+    device = next(model.parameters()).device
+    model.eval()
+    with torch.inference_mode():
+        pred = model({"modalities": {k: v[None].to(device) for k, v in signals.items()}})
+        return tuple(v.cpu().numpy()[0] for v in va_pair(pred))
+
+
+def research_metrics(pred, truth, groups):
+    scores = detailed_metrics(pred, truth, groups)
+    direction = transition_errors(pred, truth)
+    for j, channel in enumerate(("valence", "arousal")):
+        for name, estimate, target in (
+            ("recognition", pred[0][:, j], truth[0][:, j]),
+            ("forecast", pred[1][:, :, j], truth[1][:, :, j]),
+        ):
+            scores[name][channel]["signed_bias"] = float(np.mean(estimate - target))
+        level = scores["forecast"][channel]
+        level["direction_strata"] = direction[channel]
+        p = pred[1][:, -1, j] - pred[1][:, 0, j]
+        y = truth[1][:, -1, j] - truth[1][:, 0, j]
+        error = [float(np.mean((p[groups == g] - y[groups == g])**2)) for g in np.unique(groups)]
+        zero = [float(np.mean(y[groups == g]**2)) for g in np.unique(groups)]
+        terminal = metric(p, y)
+        terminal.update(anonymous_group_mse=error, anonymous_group_zero_mse=zero,
+                        group_macro_mse=float(np.mean(error)), worst_group_mse=max(error),
+                        zero_mse=float(np.mean(y**2)),
+                        skill_vs_zero=1 - float(np.mean((p-y)**2) / np.mean(y**2)) if np.mean(y**2) > 1e-15 else None)
+        scores.setdefault("terminal_displacement", {})[channel] = terminal
+    return scores
+
+
 class View:
     def __init__(self, waveforms, supervision, scale, use_history):
         self.waveforms = waveforms
@@ -182,11 +234,8 @@ class View:
         self.history = supervision["predicted"] if use_history else None
 
     def __getitem__(self, index):
-        normalized = (self.waveforms[index] - self.center) / self.sd
-        signals = {name: torch.from_numpy(np.ascontiguousarray(normalized[..., j]))
-                   for j, name in enumerate(CHANNELS)}
         values = self.history[index] if self.history is not None else np.zeros((120, 2), np.float32)
-        signals["ecg"] = torch.cat((signals["ecg"], torch.from_numpy(values)), dim=1)
+        signals = signal_tensors(self.waveforms[index], self.center, self.sd, values)
         return {"modalities": signals, "continuous_labels": {}, "discrete_labels": {},
                 "metadata": {"index": int(index)},
                 "recognition_targets": {"continuous": {
@@ -227,14 +276,17 @@ def train(args, config):
     parts = splits(groups, config)
     fit, inner = parts["fit"], parts["inner"]
     methods = args.methods if args.methods else config["methods"]
+    exclusions = set(args.exclude_pair or ())
     seeds = args.seeds if args.seeds else config["seeds"]
     views = {name: View(wave, supervision, loaded["scale"], name == "h2") for name in ("h0", "h2")}
     deadline = time.monotonic() + args.minutes * 60
     json_out(args.out / "run.json", {"git_sha": revision(), "config": config, "methods": methods,
-             "seeds": seeds, "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(0),
+             "seeds": seeds, "excluded_pairs": sorted(exclusions), "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(0),
              "prepared_provenance_sha256": sha(args.prepared / "provenance.json")})
     for seed in seeds:
         for method in methods:
+            if f"{method}:{seed}" in exclusions:
+                continue
             for condition, view in views.items():
                 output = args.out / f"{method}_{condition}_{seed}"
                 pilot.fit("case", method, "direct", view, view, fit, inner, groups[fit], groups[inner],
@@ -242,36 +294,80 @@ def train(args, config):
                           metric_fn=detailed_metrics, model_optimizer_fn=partial(build, seed))
                 model, _, _ = build(seed, "case", method, None, pilot.DEVICE, None)
                 model.load_state_dict(torch.load(output / "best.pt", map_location="cpu", weights_only=True)["model"])
-                results = {}
-                for name in ("inner", "confirmation"):
-                    ids = parts[name]
-                    prediction, truth = pilot.collect(view, ids, "case", model)
-                    outcome = {"metrics": detailed_metrics(prediction, truth, groups[ids])}
-                    if condition == "h2":
-                        blocked, _ = pilot.collect(views["h0"], ids, "case", model)
-                        outcome["zero_history_control"] = detailed_metrics(blocked, truth, groups[ids])
-                    clip = np.array([loaded["keys"][i][1] for i in ids])
-                    outcome["clip_forecast_mse"] = {c: np.square(prediction[1][clip==c]-truth[1][clip==c]).mean((0,1)).tolist()
-                                                    for c in sorted(set(clip))}
-                    if name == "confirmation":
-                        np.savez(output / "example_private.npz", recognition=prediction[0][0],
-                                 prediction=prediction[1][0], now=truth[0][0], future=truth[1][0])
-                    results[name] = outcome
+                results = held_evaluation(model, view, views["h0"], parts, groups,
+                                          loaded["keys"], condition, output)
                 json_out(output / "held_results.json", results)
                 del model
     json_out(args.out / "completion.json", {"status": "complete"})
 
 
+def held_evaluation(model, view, h0, parts, groups, keys, condition, output):
+    results = {}
+    for name in ("inner", "confirmation"):
+        ids = parts[name]
+        prediction, truth = pilot.collect(view, ids, "case", model)
+        outcome = {"metrics": research_metrics(prediction, truth, groups[ids])}
+        if condition == "h2":
+            blocked, _ = pilot.collect(h0, ids, "case", model)
+            outcome["zero_history_control"] = research_metrics(blocked, truth, groups[ids])
+        clip = np.array([keys[i][1] for i in ids])
+        outcome["clip_forecast_mse"] = {
+            c: np.square(prediction[1][clip == c] - truth[1][clip == c]).mean((0, 1)).tolist()
+            for c in sorted(set(clip))}
+        if name == "confirmation":
+            np.savez(output / "example_private.npz", recognition=prediction[0][0],
+                     prediction=prediction[1][0], now=truth[0][0], future=truth[1][0])
+        results[name] = outcome
+    return results
+
+
+def reevaluate(args, config):
+    torch.set_num_threads(1)
+    pilot.DEVICE = torch.device("cpu")
+    loaded = json.loads((args.prepared / "provenance.json").read_text())
+    with np.load(args.prepared / "supervision.npz", allow_pickle=False) as reader:
+        supervision = dict(reader)
+    wave = np.load(args.prepared / "waveforms.npy", mmap_mode="r", allow_pickle=False)
+    groups = supervision["groups"]
+    parts = splits(groups, config)
+    models = json.loads((args.prepared / "teacher_models.json").read_text())
+    h0 = View(wave, supervision, loaded["scale"], False)
+    first = parts["confirmation"][0]
+    for selection in sorted(args.replay_from.glob("*/selection.json")):
+        path = selection.parent
+        name, condition, seed = path.name.split("_")
+        target = args.out / path.name
+        target.mkdir()
+        if sha(path / "best.pt") != json.loads(selection.read_text())["checkpoint_sha256"]:
+            raise ValueError(f"Checkpoint hash mismatch for {path.name}")
+        model, _, _ = build(int(seed), "case", name, None, pilot.DEVICE, None)
+        model.load_state_dict(torch.load(path / "best.pt", map_location="cpu", weights_only=True)["model"])
+        view = View(wave, supervision, loaded["scale"], condition == "h2")
+        teacher = models[-1] if condition == "h2" else None
+        replayed = infer_calibrated_window(model, wave[first], loaded["scale"], teacher)
+        otherwise = pilot.predict(model, next(pilot.batches(view, [first], "case")))
+        error = [float(np.max(np.abs(a - b.detach().numpy()[0])))
+                 for a, b in zip(replayed, otherwise, strict=True)]
+        if max(error) > 1e-6:
+            raise ValueError(f"Annotation-free replay differs for {path.name}: {error}")
+        json_out(target / "replay_parity.json", {"max_absolute_error": error, "no_annotations": True,
+                                                "source_checkpoint": str(path / "best.pt")})
+        results = held_evaluation(model, view, h0, parts, groups, loaded["keys"], condition, target)
+        json_out(target / "held_results.json", results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("prepare", "train"))
+    parser.add_argument("stage", choices=("prepare", "train", "reevaluate"))
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--raw", type=Path)
     parser.add_argument("--prepared", type=Path)
+    parser.add_argument("--replay-from", type=Path)
     parser.add_argument("--methods", nargs="+", choices=("b1", "b2", "b3", "qsal"))
     parser.add_argument("--seeds", nargs="+", type=int)
     parser.add_argument("--minutes", type=float, default=45)
+    parser.add_argument("--exclude-pair", action="append")
     args = parser.parse_args()
     args.out.mkdir()
     config = json.loads(args.config.read_text())
@@ -279,8 +375,10 @@ def main():
         raise ValueError("This protocol requires 120/20 student and ten teacher frames")
     if args.stage == "prepare":
         store_preparation(args, config)
-    else:
+    elif args.stage == "train":
         train(args, config)
+    else:
+        reevaluate(args, config)
 
 
 if __name__ == "__main__":
