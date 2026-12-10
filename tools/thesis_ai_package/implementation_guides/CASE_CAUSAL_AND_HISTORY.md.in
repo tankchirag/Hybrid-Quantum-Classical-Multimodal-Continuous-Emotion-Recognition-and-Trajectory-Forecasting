@@ -1,0 +1,9 @@
+# CASE causality and emotion history
+
+Historical CASE-V1 uses scalar inputs. Historical CASE-V2 preserves waveform shape but its original full-record statistics can let later physiology affect earlier inputs. The prefix audit distinguishes normalization from future-dependent interpolation. The guarded waveform path instead uses last-available support within each frame, development-fit scaling, and a five-second nominal timing guard. Exact acquisition-aligned playback onset and offset remain unverified. [Prefix audit](<../research_docs/docs/research/ai_audits/CASE_Prefix_Causality_Normalization_Verification_2026-12-06.md>) · [Guarded support](<../source_code/training/case_guarded_waveform.py.md>) · [Causal tests](<../source_code/tests/test_case_guarded_waveform.py.md>)
+
+- H0 uses physiology only. The guarded full-traversal comparison still uses this condition. [Convergence protocol](<../configurations/configs/case_causal_convergence_v1.json.md>)
+- H1 supplies actual historical emotion annotations. It is an oracle-history diagnostic. [H1 protocol](<../research_docs/docs/research/CASE_B2_H1_Evaluation_Protocol.md>)
+- H2 supplies predicted history. The guarded runner cross-fits ridge teachers across participants, imposes a one-tick delay, and keeps held-person targets outside teacher fitting. The label-free replay reproduces model inputs from calibrated waveforms. [H2 source](<../source_code/training/case_v2_causal_h0_h2.py.md>) · [Replay](<../source_code/tools/diagnostics/audit_case_v2_causal_replay.py.md>) · [Four-method H0/H2 evidence](<../research_docs/docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md>)
+
+The primary guarded development splits use participants 1–25. The 26–30 independent test cohort remains sealed. Recognition labels and future targets are separate from predictors and are aligned according to the particular dataset’s export contract.

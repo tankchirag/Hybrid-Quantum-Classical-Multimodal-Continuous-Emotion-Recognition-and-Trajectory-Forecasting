@@ -1,0 +1,12 @@
+# Project architecture
+
+The wrappers adapt batch tensors, route modalities through feature encoders and tokenizers, fuse modalities, and use a shared temporal encoder–decoder with separate current recognition and future forecasting heads. The waveform interface routes each 500 ms high-frequency physiology frame to its frame encoder before the 2 Hz temporal path. OMG can supply cached audio, video and text embeddings with source and modality availability masks. [Encoder registry](<source_code/models/encoders/encoder_registry.py.md>) · [Tokenizer](<source_code/models/tokenizers/tokenizer.py.md>) · [Waveform interface](<source_code/models/wrappers/case_waveform_interface.py.md>) · [Temporal core](<source_code/models/temporal/transformer_ed.py.md>) · [Architecture comparison](<research_docs/docs/architecture_comparison.md>)
+
+| Method | Fusion and implementation |
+|---|---|
+| B1 | Classical attention over modality tokens. [Wrapper](<source_code/models/wrappers/baseline_b1.py.md>) · [Fusion](<source_code/models/fusion/classical_fusion.py.md>) |
+| B2 | Projected modality concatenation. [Wrapper](<source_code/models/wrappers/baseline_b2.py.md>) · [Fusion](<source_code/models/fusion/unified_concat_fusion.py.md>) |
+| B3 | Learned projections and parameterized quantum circuit fusion. [Wrapper](<source_code/models/wrappers/baseline_b3.py.md>) · [Fusion](<source_code/models/fusion/pqc_fusion.py.md>) · [Circuit](<source_code/quantum/unified_pqc.py.md>) |
+| QSAL | Quantum-transformed queries, keys and values with Gaussian attention. [Wrapper](<source_code/models/wrappers/qsal.py.md>) · [Fusion](<source_code/models/fusion/qsal_fusion.py.md>) · [Attention](<source_code/models/attention/gaussian_attention.py.md>) · [Quantum layer](<source_code/quantum/qsal_layer.py.md>) |
+
+Compare circuit variants through matched controls on equivalent keys and seed budgets. Simulator runtime improvements and attribution measure different questions. [Controls](<source_code/models/fusion/omg_circuit_controls.py.md>) · [Runtime study](<research_docs/docs/B3_QSAL_Runtime_Optimisation_Results_and_Thesis_Report.md>)
