@@ -1,0 +1,74 @@
+[
+  {
+    "key": [
+      1,
+      "boring-1",
+      289500
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9899999999906868,
+    "varying_cells_fraction": 0.92453125,
+    "support_age_limit_ms": 10
+  },
+  {
+    "key": [
+      1,
+      "scary-2",
+      2315500
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9900000002235174,
+    "varying_cells_fraction": 0.9359833333333333,
+    "support_age_limit_ms": 10
+  },
+  {
+    "key": [
+      10,
+      "scary-2",
+      289500
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9899999999906868,
+    "varying_cells_fraction": 0.9459708333333333,
+    "support_age_limit_ms": 10
+  },
+  {
+    "key": [
+      10,
+      "scary-1",
+      2312500
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9900000002235174,
+    "varying_cells_fraction": 0.9539416666666667,
+    "support_age_limit_ms": 10
+  },
+  {
+    "key": [
+      25,
+      "amusing-1",
+      289500
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9899999999906868,
+    "varying_cells_fraction": 0.9415229166666667,
+    "support_age_limit_ms": 10
+  },
+  {
+    "key": [
+      25,
+      "boring-2",
+      2314000
+    ],
+    "changed_future_rows": 5000,
+    "max_waveform_difference": 0.0,
+    "latest_source_ms_before_cutoff": 0.9900000002235174,
+    "varying_cells_fraction": 0.9326645833333334,
+    "support_age_limit_ms": 10
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h0",
+    "max_absolute_error": [
+      5.21540641784668e-08,
+      7.450580596923828e-08
+    ],
+    "no_annotations": true,
+    "source_checkpoint": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h0_42/best.pt"
+  },
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h2",
+    "max_absolute_error": [
+      2.9802322387695312e-08,
+      7.450580596923828e-08
+    ],
+    "no_annotations": true,
+    "source_checkpoint": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h2_42/best.pt"
+  }
+]

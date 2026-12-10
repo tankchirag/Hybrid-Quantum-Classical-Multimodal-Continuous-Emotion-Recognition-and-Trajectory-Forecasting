@@ -1,0 +1,42 @@
+{
+  "fit": {
+    "participants": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "examples": 480
+  },
+  "inner": {
+    "participants": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "examples": 160
+  },
+  "confirmation": {
+    "participants": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "examples": 160
+  }
+}

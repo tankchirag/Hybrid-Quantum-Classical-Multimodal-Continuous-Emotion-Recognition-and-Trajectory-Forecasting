@@ -26,7 +26,7 @@ def write(path, data):
 def table(path, rows):
     if rows:
         with path.open("x", newline="") as stream:
-            writer = csv.DictWriter(stream, fieldnames=list(dict.fromkeys(k for row in rows for k in row)))
+            writer = csv.DictWriter(stream, fieldnames=list(dict.fromkeys(k for row in rows for k in row)), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
 

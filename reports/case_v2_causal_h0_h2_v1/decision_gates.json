@@ -1,0 +1,112 @@
+{
+  "rule": "Both channels and held cohorts, every paired seed direction favorable, upper paired 95% bound below zero",
+  "method_gates": {
+    "b1": {
+      "recognition_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_eda_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_own_current_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "first_future_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      },
+      "terminal_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      }
+    },
+    "b2": {
+      "recognition_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_eda_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_own_current_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "first_future_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      },
+      "terminal_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      }
+    },
+    "b3": {
+      "recognition_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_eda_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_own_current_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "first_future_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      },
+      "terminal_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      }
+    },
+    "qsal": {
+      "recognition_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_h0": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_eda_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "forecast_versus_own_current_persistence": {
+        "complete": true,
+        "passed": false
+      },
+      "first_future_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      },
+      "terminal_displacement_versus_zero_change": {
+        "complete": true,
+        "passed": false
+      }
+    }
+  },
+  "clipped_teacher_result_scope": "exploratory follow-up on previously studied cohorts",
+  "clipped_teacher_comparisons": 72,
+  "sealed_test_accessed": false
+}
