@@ -1,0 +1,119 @@
+{
+  "gpu_cap_minutes": 180,
+  "jobs": [
+    {
+      "JobID": "13330",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "18",
+      "TimelimitRaw": "8",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13330.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "18",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "4416K"
+    },
+    {
+      "JobID": "13331",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "155",
+      "TimelimitRaw": "18",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13331.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "155",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "2939148K"
+    },
+    {
+      "JobID": "13332",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "66",
+      "TimelimitRaw": "24",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13332.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "66",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "1998920K"
+    },
+    {
+      "JobID": "13333",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "66",
+      "TimelimitRaw": "24",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13333.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "66",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "1999764K"
+    },
+    {
+      "JobID": "13334",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "67",
+      "TimelimitRaw": "24",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13334.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "67",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "1997472K"
+    }
+  ],
+  "gpu_total_allocated_seconds": 372,
+  "gpu_total_requested_minutes": 98,
+  "max_concurrent_gpu_allocations": 1,
+  "private_root": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ"
+}

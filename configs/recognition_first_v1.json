@@ -1,0 +1,20 @@
+{
+  "base": "03d506f18aaf96f4a058fd19958a2dfce7fa2dfe",
+  "integration": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "dataset": "omg_native_va_windows_full_dev_candidate_v2",
+  "cap_per_source": 24,
+  "confirmation_group_seed": 917,
+  "confirmation_sources": 10,
+  "crossfit_seeds": [17,31],
+  "crossfit_folds": 3,
+  "reference_checkpoint_seeds": [42,43],
+  "modality_alpha": 1000,
+  "state_dynamics_alpha": 1000,
+  "precision_mse_floor": 0.0001,
+  "primary": {
+    "recognition": "Sum of VA source-macro current MSE. Coverage blend must improve over its static blend control, pooled ridge and each frozen B2 checkpoint in both held partitions and fit fold seeds; 95% source-paired confirmation bounds for blend versus pooled and both B2 must exclude zero.",
+    "future_level": "Same-state fitted correction versus predicted-current hold and independent frozen B2 direct outputs; compare source-macro VA future-level MSE. A recognition improvement transfers only if matched holds also improve over comparator holds.",
+    "future_change": "First-future and terminal displacement must beat the same-state zero-change comparator in both VA channels on both held partitions and seeds; require a favorable source-paired confirmation interval in first-future error. Anchored change and native label-movement strata are secondary."
+  },
+  "budget": {"cpu_worker_minutes": 8, "gpu_planned_minutes": 0, "gpu_ceiling_minutes": 120}
+}

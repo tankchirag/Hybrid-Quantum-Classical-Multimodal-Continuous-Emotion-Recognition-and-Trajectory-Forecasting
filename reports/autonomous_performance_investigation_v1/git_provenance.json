@@ -1,0 +1,24 @@
+{
+  "branch": "research/omg-expressive-information-v1",
+  "research_base": "76f6f543357e77d33769f112b418e9037724cb61",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "published_commit": "Commit adding this provenance file",
+  "files_sha256": {
+    "configs/autonomous_performance_v1.json": "3d373a2149d04ea890a85de3226013139b13f6053900644ed6d96a97de8a1271",
+    "configs/autonomous_case_extrapolation_v1.json": "6d5ef7a1707d6512f32926ce0a2381b896707b245409e9334d146614f0ff9b12",
+    "configs/autonomous_omg_breadth_v1.json": "d5920cb9cbefb5c42376cab6cdfc0d36929835ef62e17bc53ca61cc46e60c54b",
+    "slurm/autonomous_performance.sbatch": "32636f5f04763c21c43520c8ed090860e6414eb8b5d0d908a167e53e35a62ed2",
+    "slurm/autonomous_case_extrapolation.sbatch": "020be37c81802c1f992251d7ab79f10f3daf31370d965fc4d21afc3eeb07e661",
+    "slurm/autonomous_omg_breadth.sbatch": "559044997feeb4d95716f3088eeaa49776f45cc4a5d229fea81269cf05d0ed44",
+    "tools/diagnostics/autonomous_performance.py": "97c0c5d2175760681981ba03c5a5142887e3569703f54840687b8b0105f22e5a",
+    "tools/diagnostics/autonomous_case_extrapolation.py": "fbfe2a2a507249355cd57f4a88fe35a39d719ac552e3bb66b5eb68742dd57f43",
+    "tools/diagnostics/autonomous_omg_breadth.py": "a29fb6de5fe4fdb8f9c8bdb4e3b8a4fd6624c01134a05271c9a09f2028871047",
+    "tools/diagnostics/assemble_autonomous_performance.py": "bc622562309340ac9d3665550f4e0f39f1d92782b498d86e00eb4b12cc792dd6",
+    "tools/diagnostics/case_raw_representation.py": "c872ae9ad41dd7be9661467beb66f6daebdcb576d729ceb73286eab1af4af207",
+    "tools/diagnostics/omg_expressive_information.py": "0e7c6d5104d0bc723694475c095ca57b901e584baf743e5485cd763ee0889a67",
+    "training/training_quantum_attribution.py": "4683c28aa496c1fa61cee78a475bee53069e22484f4dbdd4628a0fd03575c640",
+    "tests/test_autonomous_performance.py": "755ed8932c748ed101d7dce951c13442b92479b900c54d0aa2fbb7373ec52064"
+  },
+  "tests_passed": 63,
+  "prior_checkpoint_manifest": "../training_generalization_quantum_attribution_v1/checkpoint_manifest.json"
+}

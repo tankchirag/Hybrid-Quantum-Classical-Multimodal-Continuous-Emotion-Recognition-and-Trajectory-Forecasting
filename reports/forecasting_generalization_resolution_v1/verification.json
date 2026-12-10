@@ -1,0 +1,20 @@
+{
+  "tests_passed": 204,
+  "focused_repeat_passed": 2,
+  "checkpoint_hashes_verified": 4,
+  "jobs": {
+    "13321": "collation failure before training",
+    "13322": "all four trials completed"
+  },
+  "artifact_sha256": {
+    "checkpoints_and_selected_metrics.json": "ca18faec4236d1dbb75da81f45a04da3f93e866ad189458ef7819f2acaf357fd",
+    "curves.csv": "5db814593e1eb497a905ac64d5a7f63fabc58ba1dd8adbcbd8df7b9455b4ea37",
+    "displacement.svg": "9ce653a3098072686aaabe417fa34d4033ec810c0e8fb960604989f9b28135d6",
+    "horizons.csv": "56349bf201171e426b5f648ca14d430a6cd2e56620f5b9aa2c672230f60a3c2d",
+    "paired_subject_intervals.csv": "078cf7a2de196b55f9a0ef765c1e734298ceb81c101cbd47ef95af446bc2898c",
+    "provenance.json": "bbd21c3781ed1098165dc86c9902f0823af47566f12125ac08bd4fee324d8d42",
+    "references.json": "aa82cb2f07a52851dfbbb937f85fdbbf517b96655520d37bf6013b180c892459",
+    "resources.psv": "8293ffa14880990c907821cb8e8844864d8339dbb935fc7e113893b770cd5d33",
+    "verification.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -158,7 +158,8 @@ def joint(stats, field):
 
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
-        seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer):
+        seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer,
+        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
@@ -180,6 +181,8 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
                 if deadline is not None and time.monotonic() > deadline:
                     raise TimeoutError("Per-arm compute budget consumed; completed epochs preserved")
                 batch = to_device(raw,DEVICE)
+                if training_batch_fn is not None:
+                    batch = training_batch_fn(batch)
                 opt.zero_grad(set_to_none=True)
                 if step == 0:
                     hooks,activations = activation_hooks(model)
@@ -193,6 +196,8 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
                     loss = (pred[0]-target[0]).square().mean()+.5*(pred[1]-target[1]).square().mean()
                 else:
                     loss = objective(pred,target,arm)
+                if auxiliary_loss_fn is not None:
+                    loss = loss + auxiliary_loss_fn(pred,target)
                 if domain=="case":
                     loss = 2*loss
                 if not torch.isfinite(loss):
@@ -243,6 +248,8 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
             temporary = out/"replacement.pt"
             torch.save({"model":model.state_dict(),"optimizer":opt.state_dict(),**best},temporary)
             temporary.replace(checkpoint)
+        if epoch and archive_epoch_weights:
+            torch.save(model.state_dict(), out/f"model_{epoch:02d}.pt")
         torch.cuda.synchronize()
         row = {"epoch":epoch,"seconds":time.monotonic()-started,"lr":lr,"next_lr":opt.param_groups[0]["lr"],
                "criterion":criterion, "gradient_clip":clip,"steps":steps,"components_first_update":diagnostics,

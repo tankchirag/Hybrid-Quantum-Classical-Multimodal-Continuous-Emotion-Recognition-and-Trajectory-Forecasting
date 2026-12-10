@@ -1,0 +1,20 @@
+{
+  "branch": "research/omg-expressive-information-v1",
+  "research_base": "03d506f18aaf96f4a058fd19958a2dfce7fa2dfe",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "published_commit": "Commit adding this provenance file",
+  "files_sha256": {
+    "configs/recognition_first_v1.json": "f833c0d6bb331185b6f5cd20145bacb1650a4343b7af26ca705feba6ca2e9e0f",
+    "configs/recognition_shape_v1.json": "edd0c79a5fc706e3ebdab146728926acd27fa8457f9c234006ee6170b034ea89",
+    "slurm/recognition_first.sbatch": "1b80446778bbbf1abe7a908afe9e62f01fb4fb9b0fcb73b5c7a11d663ac32f40",
+    "slurm/recognition_shape.sbatch": "144b0c061750bf82c451d48acd811f375f88ef7215db767670e4dd2ce765054f",
+    "tools/diagnostics/recognition_first.py": "8dd852ab63cc2f305d0253ba320e1156cad7f2f4bb073219a3d2e3875588598d",
+    "tools/diagnostics/recognition_shape.py": "a95ded9ba62ceb1447194437b9fd002fec7ab9b83d77af99b1d26f0c8b4b6768",
+    "tools/diagnostics/assemble_recognition_first.py": "6e8cb52ad5f60bafe07a0b346a8f273c282074cb959c1d95d5e1993740abfd9e",
+    "tools/diagnostics/omg_expressive_information.py": "0e7c6d5104d0bc723694475c095ca57b901e584baf743e5485cd763ee0889a67",
+    "training/convergence_pilot.py": "a0760351d2fff9c69ce2d15b00133d93088047db85b61f963467b9a92d597d61",
+    "training/training_quantum_attribution.py": "4683c28aa496c1fa61cee78a475bee53069e22484f4dbdd4628a0fd03575c640",
+    "tests/test_recognition_first.py": "81c1c41a4b44f461804d2a12445a78f56a3b5eb9d10a4aec028cdc807be9bfd4"
+  },
+  "tests_passed": 67
+}

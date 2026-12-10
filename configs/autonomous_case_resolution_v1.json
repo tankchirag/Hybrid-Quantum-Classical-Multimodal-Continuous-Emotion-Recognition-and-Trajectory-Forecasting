@@ -1,0 +1,9 @@
+{
+  "base":"88c8bc51938d1803f0be1ff625618c92b71efd4d","integration":"9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "seeds":[42,43],"epochs":9,"fit":[11,25],"inner":[6,10],"confirmation":[1,5],
+  "guard_ms":5000,"windows_per_video":2,"quantiles":[0.01,0.99],"alpha":100,
+  "arms":["reference","winsor","eda"],
+  "primary":"Apply the same earliest inner joint-level minimum to each arm; require lower joint MSE on both groups and seeds and upper paired confirmation bound below zero. Require EDA hold superiority before production promotion. Epoch 3 and final are predeclared exposure checks.",
+  "motion":"Compare first-future and terminal change with zero change in both channels and held groups; require a favorable participant-paired confirmation interval.",
+  "gpu_budget_minutes":120,"smoke_limit_minutes":6,"study_limit_minutes":24
+}

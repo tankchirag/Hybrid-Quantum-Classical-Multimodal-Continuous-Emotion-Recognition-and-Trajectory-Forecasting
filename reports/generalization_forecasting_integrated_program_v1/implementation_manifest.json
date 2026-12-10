@@ -1,0 +1,27 @@
+{
+  "branch": "research/omg-expressive-information-v1",
+  "research_base": "37c7e58a5f5714c746ba2181525934897680b35f",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "files_sha256": {
+    "configs/case_integrated_program_v1.json": "6d8c9653f5c754fa3bdfc4a55724d0c7b352b1ffc1a79ecb75cc5fc0050eab00",
+    "configs/omg_attribution_followup_v1.json": "ccd087874a252d691b1a15e00e501ada2f2cadd7032f6a502e4490f9ce114839",
+    "training/case_guarded_waveform.py": "f5b69898a89d7873034d75e56b65dafa4347a1a953cbe7956f8d9ca11f48b25e",
+    "training/case_integrated_program.py": "8d42ddcf7ab03748478e39a318dfca4409223346a84853409cd0ed3a41adc62b",
+    "training/convergence_pilot.py": "a0760351d2fff9c69ce2d15b00133d93088047db85b61f963467b9a92d597d61",
+    "tools/diagnostics/assemble_integrated_program.py": "12f050aa49f76cca9114b328172b1c1196ba27aa157adec32ce8ac360277b486",
+    "tools/diagnostics/omg_attribution_contract.py": "27e2110892db72ce8a713199ed3ab59cc51965f730cadd478af28ea564e778d9",
+    "tools/diagnostics/integrated_group_diagnostics.py": "f0855c000d4245869401172cd699ec1e21bfa398a7656b947f2c0b910bdc5b5f",
+    "tools/diagnostics/case_raw_representation.py": "c872ae9ad41dd7be9661467beb66f6daebdcb576d729ceb73286eab1af4af207",
+    "slurm/case_integrated_program.sbatch": "9d4e0de251deb0f83fb16cfb5da69ca75821822941735128db379b5decff1ffe",
+    "slurm/omg_attribution_contract.sbatch": "db8e7f85f682d11c422138d00def5c448918b0ce437c5de0917d3edfe2bb5117",
+    "tests/test_case_integrated_program.py": "9892172743f8c19063a1db0277f8fdc3acb210651ddff73808ef832c42f635a5",
+    "models/fusion/omg_circuit_controls.py": "cf3936859aaea2887d741af0a64886a78355735c0006bd7b8ae62b861f56e764"
+  },
+  "checkpoint_index": "selected_checkpoints.json",
+  "case_source_index": "case_provenance.json",
+  "tests": {
+    "passed": 38,
+    "command": "python -m pytest -q -p no:cacheprovider tests/test_case_integrated_program.py tests/test_case_guarded_waveform.py tests/test_case_raw_remediation.py tests/test_final_multiseed.py tests/test_convergence_remediation.py tests/test_omg_matched_pchip_and_controls.py tests/test_omg_training_batch.py tests/test_omg_optimizer_registration.py"
+  },
+  "publication": "See the commit adding this manifest; weights and original data are external."
+}

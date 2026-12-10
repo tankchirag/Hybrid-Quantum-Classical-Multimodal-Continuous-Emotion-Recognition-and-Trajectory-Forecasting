@@ -1,0 +1,80 @@
+{
+  "diagnostic_weights": {
+    "direct_42": {
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/direct_42/model_03.pt",
+        "sha256": "c9016acf34a4fedf640a687fe42498e18a332b63e76c4eed105af2d633942cd8"
+      }
+    },
+    "recognition_42": {
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/recognition_42/model_03.pt",
+        "sha256": "3744bab0181b863e3f6ebc2cebe90d1e816aa9e17f67f07bb776c1a7fba71cbf"
+      }
+    },
+    "forecast_only_42": {
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/forecast_only_42/model_03.pt",
+        "sha256": "f024a26727e3e93bcc7d0ae9a42880cc891287578a74676a941ca39479074e6f"
+      }
+    },
+    "direct_43": {
+      "2": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/direct_43/model_02.pt",
+        "sha256": "d20d0a6cd241ad3c1bc78d06b911bdcf05beed53b71db31d0b55da2954d23699"
+      },
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/direct_43/model_03.pt",
+        "sha256": "7371eb59114955c80e86b27c0ba13abd0948f96dfcaf6720dfbe5da3f6117f5a"
+      }
+    },
+    "recognition_43": {
+      "1": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/recognition_43/model_01.pt",
+        "sha256": "28999eca846e37039488bb20f43e6aa80708729398964ade06f6d7857f13a0c3"
+      },
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/recognition_43/model_03.pt",
+        "sha256": "47da5936749454c21f470454a28e78d928479556908621a8f0456c3be82793a6"
+      }
+    },
+    "forecast_only_43": {
+      "2": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/forecast_only_43/model_02.pt",
+        "sha256": "9b9c9d23be7381d4b2051eb8595df8426268d535e509a8e6a9a9f74bd7733aa2"
+      },
+      "3": {
+        "path": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce/study/forecast_only_43/model_03.pt",
+        "sha256": "3b94a146309e657d3f2b43ba14dacb23bc601c0862b78dbef601edab43fa3e0b"
+      }
+    }
+  },
+  "selected_epochs": {
+    "direct_42": {
+      "recognition": 3,
+      "forecast": 3,
+      "fixed": 3
+    },
+    "recognition_42": {
+      "recognition": 3,
+      "fixed": 3
+    },
+    "forecast_only_42": {
+      "forecast": 3,
+      "fixed": 3
+    },
+    "direct_43": {
+      "recognition": 2,
+      "forecast": 2,
+      "fixed": 3
+    },
+    "recognition_43": {
+      "recognition": 1,
+      "fixed": 3
+    },
+    "forecast_only_43": {
+      "forecast": 2,
+      "fixed": 3
+    }
+  }
+}

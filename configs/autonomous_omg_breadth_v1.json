@@ -1,0 +1,10 @@
+{
+  "scope": "Native OMG fit-source diversity sensitivity, fixed equal labeled-window budget",
+  "window_budget": 96,
+  "source_counts": [8,23],
+  "selection_seeds": [17,31,53],
+  "source_cap": 32,
+  "ridge_alpha": 1000,
+  "primary": "Group-macro joint recognition and forecast MSE. Hold all evaluation keys fixed. Compare broader and concentrated fits at exactly 96 windows; use maximum common spread within each chosen fit source. Report each draw and both held cohorts. Retain all-fit ridge as an unequal-budget contextual reference.",
+  "interpretation": "Contrasts jointly change source coverage, within-source redundancy, and placement across sequences. Source resampling estimates held-group uncertainty conditional on these three fit draws."
+}

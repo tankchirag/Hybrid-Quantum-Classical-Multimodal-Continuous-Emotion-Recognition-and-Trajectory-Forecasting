@@ -1,0 +1,269 @@
+{
+  "scope": "Production wrapper and optimizer contract, one development update per treatment; no accuracy inference",
+  "manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+  "config_sha256": {
+    "b1": "93f6cd9e7542068a63891a7d51a6ddffc1e87b40aaee7be20ee087a67da66a4e",
+    "b2": "7ff032fdccef6f4bf7b3f5339440f3c4d4e142ae1c6bc24960aead54a0f11cd6",
+    "b3": "57654435b83188438e270f921e6722222d96d155297c832a94664e4331490aaa",
+    "qsal": "d1ed2ebccf07edf7d53d4281d92016de9bd3a990cb50f022f79a563acc10183e"
+  },
+  "fit_groups": 33,
+  "inner_groups": 17,
+  "batch_mask_fraction": {
+    "audio": 1.0,
+    "text": 1.0,
+    "video": 0.949999988079071
+  },
+  "treatments": {
+    "b1": {
+      "production": {
+        "shared_initial_sha256": "bb80176cc87b4a9186e79f9b34e06c23eda8e221ec64a52795f5e90960f06d80",
+        "map_initial_sha256": [],
+        "map_trainable_parameters": [],
+        "map_weights_changed": [],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 7.27880859375,
+        "seconds": 1.7995831230655313
+      }
+    },
+    "b2": {
+      "production": {
+        "shared_initial_sha256": "153e1a026ad0a3fe75107bad5ced973a2f9f18bb6fdc4af536808bebb974cc5a",
+        "map_initial_sha256": [],
+        "map_trainable_parameters": [],
+        "map_weights_changed": [],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 10.761432647705078,
+        "seconds": 0.15880176587961614
+      }
+    },
+    "b3": {
+      "trainable": {
+        "shared_initial_sha256": "abd88c0c4b99b9f66c7a1b0ab44e65be5c60bc3b4f8a0bf6825edff9b3e62d79",
+        "map_initial_sha256": [
+          "09906f15454279d632946d35ae83a7e9b74da7893c6aae3f1cdc387c186f9148"
+        ],
+        "map_trainable_parameters": [
+          24
+        ],
+        "map_weights_changed": [
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 7.394784927368164,
+        "seconds": 0.184146179119125
+      },
+      "frozen": {
+        "shared_initial_sha256": "abd88c0c4b99b9f66c7a1b0ab44e65be5c60bc3b4f8a0bf6825edff9b3e62d79",
+        "map_initial_sha256": [
+          "09906f15454279d632946d35ae83a7e9b74da7893c6aae3f1cdc387c186f9148"
+        ],
+        "map_trainable_parameters": [
+          0
+        ],
+        "map_weights_changed": [
+          false
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 7.3946733474731445,
+        "seconds": 0.1765490008983761
+      },
+      "nonentangling": {
+        "shared_initial_sha256": "abd88c0c4b99b9f66c7a1b0ab44e65be5c60bc3b4f8a0bf6825edff9b3e62d79",
+        "map_initial_sha256": [
+          "09906f15454279d632946d35ae83a7e9b74da7893c6aae3f1cdc387c186f9148"
+        ],
+        "map_trainable_parameters": [
+          24
+        ],
+        "map_weights_changed": [
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 7.146196365356445,
+        "seconds": 0.1745347899850458
+      },
+      "classical": {
+        "shared_initial_sha256": "abd88c0c4b99b9f66c7a1b0ab44e65be5c60bc3b4f8a0bf6825edff9b3e62d79",
+        "map_initial_sha256": [
+          "6468a2a2e311de2c872e88e269ddb282d108789a07d542cac8c5b6536d36dc5c"
+        ],
+        "map_trainable_parameters": [
+          24
+        ],
+        "map_weights_changed": [
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 7.129268169403076,
+        "seconds": 0.14869085792452097
+      }
+    },
+    "qsal": {
+      "trainable": {
+        "shared_initial_sha256": "560dd4bc69dd473f5ac3e58fa84fa84adb77707ac7b8b7e940f0baddd5ddc70b",
+        "map_initial_sha256": [
+          "392bbe6f1fc49ab78039259d4f3e38dc48787e260a363df26a5f60ff37176149",
+          "355a04aa10d25cf35e5a29a8a426c01a150e6705556b705efb2bbd8d5c1d0ef1",
+          "cdc12706756b2858ab1537550711625d8907a88ab2de7584d021641c6e321cb0"
+        ],
+        "map_trainable_parameters": [
+          24,
+          24,
+          24
+        ],
+        "map_weights_changed": [
+          true,
+          true,
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 6.786413192749023,
+        "seconds": 0.2333045748528093
+      },
+      "frozen": {
+        "shared_initial_sha256": "560dd4bc69dd473f5ac3e58fa84fa84adb77707ac7b8b7e940f0baddd5ddc70b",
+        "map_initial_sha256": [
+          "392bbe6f1fc49ab78039259d4f3e38dc48787e260a363df26a5f60ff37176149",
+          "355a04aa10d25cf35e5a29a8a426c01a150e6705556b705efb2bbd8d5c1d0ef1",
+          "cdc12706756b2858ab1537550711625d8907a88ab2de7584d021641c6e321cb0"
+        ],
+        "map_trainable_parameters": [
+          0,
+          0,
+          0
+        ],
+        "map_weights_changed": [
+          false,
+          false,
+          false
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 6.786375522613525,
+        "seconds": 0.21714328089728951
+      },
+      "nonentangling": {
+        "shared_initial_sha256": "560dd4bc69dd473f5ac3e58fa84fa84adb77707ac7b8b7e940f0baddd5ddc70b",
+        "map_initial_sha256": [
+          "392bbe6f1fc49ab78039259d4f3e38dc48787e260a363df26a5f60ff37176149",
+          "355a04aa10d25cf35e5a29a8a426c01a150e6705556b705efb2bbd8d5c1d0ef1",
+          "cdc12706756b2858ab1537550711625d8907a88ab2de7584d021641c6e321cb0"
+        ],
+        "map_trainable_parameters": [
+          24,
+          24,
+          24
+        ],
+        "map_weights_changed": [
+          true,
+          true,
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 6.706996440887451,
+        "seconds": 0.2150717710610479
+      },
+      "classical": {
+        "shared_initial_sha256": "560dd4bc69dd473f5ac3e58fa84fa84adb77707ac7b8b7e940f0baddd5ddc70b",
+        "map_initial_sha256": [
+          "e235202026a544fe74eec9e52734f90c2f25d80b64dc7a2e56c197704ac463a7",
+          "e235202026a544fe74eec9e52734f90c2f25d80b64dc7a2e56c197704ac463a7",
+          "e235202026a544fe74eec9e52734f90c2f25d80b64dc7a2e56c197704ac463a7"
+        ],
+        "map_trainable_parameters": [
+          24,
+          24,
+          24
+        ],
+        "map_weights_changed": [
+          true,
+          true,
+          true
+        ],
+        "recognition_shape": [
+          2,
+          2
+        ],
+        "forecast_shape": [
+          2,
+          10,
+          2
+        ],
+        "finite_gradient_l2": 6.459954261779785,
+        "seconds": 0.14124290901236236
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "JobID": "13356",
+      "Partition": "cpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "28",
+      "TimelimitRaw": "8",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13356.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "28",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "4276K"
+    },
+    {
+      "JobID": "13357",
+      "Partition": "cpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "18",
+      "TimelimitRaw": "4",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13357.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "18",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "4280K"
+    }
+  ],
+  "worker_cpu_wall_seconds": 46,
+  "gpu_allocation_minutes": 0,
+  "gpu_ceiling_minutes": 120,
+  "private_run_root": "/hpc/faststorage/chandrayan/recognition_first.OJNOWY7k"
+}

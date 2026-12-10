@@ -1,0 +1,546 @@
+{
+  "case/b2/late_weight/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/case_b2_late_weight_42/best.pt",
+    "epoch": 3,
+    "criterion": 0.7509182034766154,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "53312d817580e23096fe0e209b7a5208a2a5f343205414b9f775b89820cf43da",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298938368
+  },
+  "case/b2/late_weight/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/case_b2_late_weight_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.7496293780084993,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "170e6bb704accf729db21c336b9411b2cca9a61e3d42b49328206223cf7b0cc8",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298938368
+  },
+  "case/b2/reference/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/case_b2_reference_42/best.pt",
+    "epoch": 3,
+    "criterion": 0.7503268185158997,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "47b8886e02145aa1245f02945d47b51de6edc36edac5857bbce8f9b6202dd9d1",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299655168
+  },
+  "case/b2/reference/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/case_b2_reference_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.7470337930714167,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "3f2d550bf18ee634c2f380db974ddb86838d7f12c65781a9397c5f6146ebb8d2",
+    "parameter_count": 8123204,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 254,
+      "optimizer_parameter_tensors": 254,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298936320
+  },
+  "omg/b2/dropout/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_dropout_42/best.pt",
+    "epoch": 5,
+    "criterion": 0.4029881803811911,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "15cb8393d88b2c8b406140fdf9e7dacfa3922ccfbc6bb0b045bd9cc5253a6d09",
+    "parameter_count": 7860804,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 154,
+      "optimizer_parameter_tensors": 154,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 230733824
+  },
+  "omg/b2/dropout/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_dropout_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.4039687757270739,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "e26b1ba36bbfc6294ab40bba367ffd9d2b0c24c59e100a97964cea7995f002fc",
+    "parameter_count": 7860804,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 154,
+      "optimizer_parameter_tensors": 154,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 230733824
+  },
+  "omg/b2/reference/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_reference_42/best.pt",
+    "epoch": 5,
+    "criterion": 0.3945636665311587,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "7223aa3ccc2d4e8879d42be179514f13802304900582fa9e0a4eb6bb1118f7b7",
+    "parameter_count": 7860804,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 154,
+      "optimizer_parameter_tensors": 154,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 230733824
+  },
+  "omg/b2/reference/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_reference_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.405998480899999,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "d6b4fcbfdcb462406e6898140f184f57624ac040f83d3ab98678eca179019300",
+    "parameter_count": 7860804,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 154,
+      "optimizer_parameter_tensors": 154,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 230733824
+  },
+  "omg/b3/classical/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_b3_classical_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.4310616869975895,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "09a89a6f39061dc8ec9820b0399fbe7ec1b6b49e2fe7e17c54d8b69a2368a166",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 158,
+      "optimizer_parameter_tensors": 158,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226697216
+  },
+  "omg/b3/frozen/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_b3_frozen_42/best.pt",
+    "epoch": 2,
+    "criterion": 0.43505731561248573,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "6ec5025fd172316d80dc5be01077dc766f89ea28e684eec74a28cf0d397e3a27",
+    "parameter_count": 7729656,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 155,
+      "optimizer_parameter_tensors": 155,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226689024
+  },
+  "omg/b3/nonentangling/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_b3_nonentangling_42/best.pt",
+    "epoch": 2,
+    "criterion": 0.42724655722764404,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "acbb4fd99d7fd0dea2e5111331268af989da5ea303a9598a052c6eba38e4b958",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226695168
+  },
+  "omg/b3/trainable/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_b3_trainable_42/best.pt",
+    "epoch": 2,
+    "criterion": 0.4356267238720594,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "0d9754697d9d5b7065346609526b6b6cda9dd7c19ccaef8a6b83e7a704f41d4f",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226691072
+  },
+  "omg/qsal/classical/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_qsal_classical_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.47028216369011827,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "892de8155fbf0117402e747e9df4f2c32fadc17698e8bfaf649e35486a6df374",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 159,
+      "optimizer_parameter_tensors": 159,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228125696
+  },
+  "omg/qsal/frozen/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_qsal_frozen_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.44822227468830533,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "21bb36eac1c0b80bde89130a2d264c373ba08825e6a440a1178bb0208691da40",
+    "parameter_count": 7788425,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 150,
+      "optimizer_parameter_tensors": 150,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228094976
+  },
+  "omg/qsal/nonentangling/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_qsal_nonentangling_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.4491304656065789,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "8ca89c54a11956cc334911caab9d340fb574bb20ebd593f780e87c7ebc439717",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228116480
+  },
+  "omg/qsal/trainable/42": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum42/omg_qsal_trainable_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.4480322075623382,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "ca35efb5fd1573c7ae69a8bf76e8276b453b50ac69f4da53f3c6b158e61ddf94",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228110336
+  },
+  "omg/b3/classical/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_b3_classical_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.41207985727883434,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "194a19c45baa2b0d5fc641ba06b1ab12fb6148e0f0401a2e53026d638d718c2d",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 158,
+      "optimizer_parameter_tensors": 158,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226697216
+  },
+  "omg/b3/frozen/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_b3_frozen_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.42365166954079864,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "4a864ea2d72b6148c51b3bbb07004a6646ab9bb66e7ec212e3c9f93d4eb7bcd2",
+    "parameter_count": 7729656,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 155,
+      "optimizer_parameter_tensors": 155,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226689024
+  },
+  "omg/b3/nonentangling/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_b3_nonentangling_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4204572716330671,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "1f909e7d1f04e885369bf8320255d3c7f847d0424a8f2fe96bc7a538f1e48f51",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226695168
+  },
+  "omg/b3/trainable/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_b3_trainable_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4237922639722991,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "f17480b18c8fe670c7a8589a52f25aeca1cec62fe3e70dfc57c58fecc7902cc5",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226691072
+  },
+  "omg/qsal/classical/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_qsal_classical_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4306097496040852,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "459a538783d903243e49e56a198c9643a021f89e4e18627873981f64d11896ec",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 159,
+      "optimizer_parameter_tensors": 159,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228125696
+  },
+  "omg/qsal/frozen/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_qsal_frozen_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4055020935997805,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "5ae63ebd861a0e442b59985160460cdf16a52db01c29acfcedd96b091f474daf",
+    "parameter_count": 7788425,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 150,
+      "optimizer_parameter_tensors": 150,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228094976
+  },
+  "omg/qsal/nonentangling/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_qsal_nonentangling_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4052543235011399,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "f58c34e2b91595d407bb2a1ac750e9533c34ee9d5c99a4294920df43a2890683",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228116480
+  },
+  "omg/qsal/trainable/43": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum43/omg_qsal_trainable_43/best.pt",
+    "epoch": 3,
+    "criterion": 0.4053831506137024,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "bd901f2f33a1709f1c3e2263eed8fc8585aa92d2e670c0c8757913c4d48deac6",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228110336
+  },
+  "omg/b3/classical/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_b3_classical_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.4168376943288261,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "4bfac6218ea9840d4fe4a90b57b1f024fd8d724458f30553ea6f08d9f3be1d88",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 158,
+      "optimizer_parameter_tensors": 158,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226698240
+  },
+  "omg/b3/frozen/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_b3_frozen_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.4197781580151059,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "d06b3b36ff4f2d2aa44f1431cd42f4ca5e2c02ce5a50d39dda70f27e1aefca7b",
+    "parameter_count": 7729656,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 155,
+      "optimizer_parameter_tensors": 155,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226688000
+  },
+  "omg/b3/nonentangling/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_b3_nonentangling_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.4194852958137156,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "920561032f16457a79297f33e0887678513bd578408a0b3c5f28d8fff349fe13",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226695168
+  },
+  "omg/b3/trainable/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_b3_trainable_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.41984545488145053,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "f20698c4e19062ccb8641afc966990a98929699b7fceb1daa146ac3d078e0e07",
+    "parameter_count": 7729680,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 157,
+      "optimizer_parameter_tensors": 157,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 226691072
+  },
+  "omg/qsal/classical/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_qsal_classical_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.43478179840295683,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "e25d459a2eee9564060bc53c47d05787e8d05b6eae7e219f344917618cf6527c",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 159,
+      "optimizer_parameter_tensors": 159,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228134912
+  },
+  "omg/qsal/frozen/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_qsal_frozen_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.4388099983046713,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "4d05d10552095180d95d8dade11eb53cbe98623d8c93e27921f8268630a3e096",
+    "parameter_count": 7788425,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 150,
+      "optimizer_parameter_tensors": 150,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228104192
+  },
+  "omg/qsal/nonentangling/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_qsal_nonentangling_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.43776972348207305,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "c6d7a579bb06463ef1f3fd3d02e4d06d8d88d223b870c838e4735c8e75fd55ab",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228116480
+  },
+  "omg/qsal/trainable/44": {
+    "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/quantum44/omg_qsal_trainable_44/best.pt",
+    "epoch": 3,
+    "criterion": 0.4387463978348345,
+    "criterion_field": "group_macro_mse",
+    "checkpoint_sha256": "7bea3e41a491c5ae9ebe1dc15d1144b4c40aaa5334453c1c17c8bfc253ad9742",
+    "parameter_count": 7788497,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 156,
+      "optimizer_parameter_tensors": 156,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 228111360
+  }
+}

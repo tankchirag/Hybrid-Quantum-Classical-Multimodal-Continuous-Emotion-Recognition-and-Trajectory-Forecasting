@@ -1,0 +1,35 @@
+{
+  "case_v1_historical": "Retrospective full-record participant normalization",
+  "case_v2_historical": "Retrospective; low-rate full-record participant statistics applied to high-frequency waveform",
+  "case_guarded": {
+    "status": "Nominally guarded causal research diagnostic",
+    "verified": [
+      "DAQ and joystick archive available for allowed participants",
+      "finite and strictly increasing stream timestamps",
+      "past-only input support and raw post-cutoff invariance on three real examples",
+      "fit-only scaling",
+      "fixed disjoint cohort and exact ordered keys"
+    ],
+    "nominal": [
+      "MATLAB-derived order and elapsed durations",
+      "5 s guard on intersection of DAQ and joystick schedule spans"
+    ],
+    "unknown": [
+      "Independent actual playback onset and offset clock events",
+      "effective sensor timing and joystick response latency"
+    ],
+    "label_support": "Complete observable target timestamps required for retrospective scoring; no VA targets enter model forward.",
+    "causal_export_required_now": false,
+    "sealed_participants_opened": false
+  },
+  "omg": {
+    "status": "Native development primary; PCHIP secondary reconstruction",
+    "limitations": [
+      "Source and modality missingness",
+      "unverified decoded-support times and transcript availability",
+      "single-frame video features",
+      "utterance-assigned labels and constant-future windows"
+    ],
+    "official_test_opened": false
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "jobs": [
+    {
+      "JobID": "13836",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "58",
+      "TimelimitRaw": "6",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13836.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "58",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "1487156K"
+    },
+    {
+      "JobID": "13837",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "138",
+      "TimelimitRaw": "18",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13837.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "138",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "2935724K"
+    },
+    {
+      "JobID": "13838",
+      "Partition": "gpu",
+      "State": "COMPLETED",
+      "ElapsedRaw": "247",
+      "TimelimitRaw": "30",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13838.batch",
+      "Partition": "",
+      "State": "COMPLETED",
+      "ElapsedRaw": "247",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "3367980K"
+    }
+  ],
+  "actual_gpu_seconds": 443,
+  "requested_gpu_minutes": 54,
+  "gpu_ceiling_minutes": 120,
+  "max_concurrent_gpu_allocations": 1,
+  "private_run_root": "/hpc/faststorage/chandrayan/case_multitask_benchmark.u32ZSFce"
+}

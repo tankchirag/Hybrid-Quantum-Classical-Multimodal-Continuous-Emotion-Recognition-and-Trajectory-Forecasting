@@ -1,0 +1,12 @@
+{
+  "base": "76f6f543357e77d33769f112b418e9037724cb61",
+  "integration": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "case": {"guard_ms": 5000, "rows_per_participant_clip": 6, "fit_participants": [11,25], "held_cohorts": [[1,5],[6,10]], "clip_suffixes": ["1","2"], "ridge_alpha": 100, "phase_scale_seconds": 120},
+  "omg": {"confirmation_source_seed": 917, "confirmation_sources": 10, "cap_per_source": 32, "ridge_alpha": 1000, "shuffle_seeds": [11,23,37]},
+  "primary": {
+    "case": "Equal-participant sum of VA recognition and forecast MSE. On identical held keys compare clip-familiar fit and crossed held-clip fit. Compare stimulus-phase plus residualized physiology to phase-only and report zero-change skill separately.",
+    "omg": "Equal-source sum of VA recognition and forecast MSE, plus first-future displacement skill. Compare ordered feature contrast with both pooled and within-mask shuffled contrast separately on the two frozen held partitions.",
+    "promotion": "For a deployable candidate require lower joint MSE on each held cohort and a paired confirmation interval below zero without more than 5% degradation in any central endpoint. A forecast motion claim additionally requires positive change skill in both channels and lower paired change error versus persistence on each held cohort."
+  },
+  "budget": {"cpu_worker_minutes": 12, "gpu_minutes_planned": 0, "gpu_ceiling": 120}
+}

@@ -1,0 +1,2015 @@
+{
+  "schema": 1,
+  "experiments": [
+    {
+      "id": "case_multitask",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Removing co-supervision improves a task",
+      "conclusion": "Forecast-level B2/B1 gains; recognition-only B2 and motion gates failed",
+      "artifacts": {
+        "report": [
+          "docs/research/CASE_Recognition_Forecasting_and_Literature_Benchmark_v1.md"
+        ],
+        "code": [
+          "training/case_multitask_benchmark.py",
+          "training/case_multitask_extension.py",
+          "tools/diagnostics/assemble_case_multitask_benchmark.py",
+          "tools/diagnostics/assemble_case_multitask_extension.py"
+        ],
+        "config": [
+          "configs/case_multitask_benchmark_v1.json",
+          "configs/case_multitask_extension_v1.json"
+        ],
+        "launcher": [
+          "slurm/case_multitask_benchmark.sbatch",
+          "slurm/case_multitask_extension.sbatch"
+        ],
+        "tests": [
+          "tests/test_case_multitask_benchmark.py"
+        ],
+        "metrics": [
+          "reports/case_recognition_forecasting_benchmark_v1/experiment_matrix.csv",
+          "reports/case_recognition_forecasting_benchmark_v1/wrapper_screen_comparison.csv"
+        ],
+        "split": [
+          "reports/case_recognition_forecasting_benchmark_v1/provenance.json"
+        ],
+        "checkpoint": [
+          "reports/case_recognition_forecasting_benchmark_v1/checkpoint_manifest.json",
+          "reports/case_recognition_forecasting_benchmark_v1/wrapper_screen.json"
+        ]
+      },
+      "limits": [
+        "Full resolved package lock for historical worker not archived"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/CASE_Recognition_Forecasting_and_Literature_Benchmark_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/case_multitask_benchmark.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "training/case_multitask_extension.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_case_multitask_benchmark.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_case_multitask_extension.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/case_multitask_benchmark_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "configs/case_multitask_extension_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/case_multitask_benchmark.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/case_multitask_extension.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_case_multitask_benchmark.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/case_recognition_forecasting_benchmark_v1/experiment_matrix.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/case_recognition_forecasting_benchmark_v1/wrapper_screen_comparison.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/case_recognition_forecasting_benchmark_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/case_recognition_forecasting_benchmark_v1/checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/case_recognition_forecasting_benchmark_v1/wrapper_screen.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch --time=00:06:00 slurm/case_multitask_benchmark.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/smoke\" --smoke",
+        "sbatch --time=00:18:00 slurm/case_multitask_benchmark.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_case_multitask_benchmark \"$PRIVATE/study\" \"$FRESH_REPORT\"",
+        "sbatch slurm/case_multitask_extension.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study\" \"$PRIVATE/extension\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_case_multitask_extension \"$PRIVATE/extension\" \"$FRESH_REPORT\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 15,
+        "visible_paths": 15,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "recognition_first",
+      "commit": "d74f2f2",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "A better inferred state improves held future levels",
+      "conclusion": "Some confirmation transfer; no robust coverage or motion improvement",
+      "artifacts": {
+        "report": [
+          "docs/research/Recognition_First_Generalization_and_Forecasting_Research_v1.md"
+        ],
+        "code": [
+          "tools/diagnostics/recognition_first.py",
+          "tools/diagnostics/recognition_shape.py",
+          "tools/diagnostics/assemble_recognition_first.py"
+        ],
+        "config": [
+          "configs/recognition_first_v1.json",
+          "configs/recognition_shape_v1.json"
+        ],
+        "launcher": [
+          "slurm/recognition_first.sbatch",
+          "slurm/recognition_shape.sbatch"
+        ],
+        "tests": [
+          "tests/test_recognition_first.py"
+        ],
+        "metrics": [
+          "reports/recognition_first_generalization_v1/group_metrics.csv",
+          "reports/recognition_first_generalization_v1/shape_followup.json"
+        ],
+        "split": [
+          "reports/recognition_first_generalization_v1/provenance.json"
+        ],
+        "checkpoint": [
+          "reports/recognition_first_generalization_v1/provenance.json"
+        ]
+      },
+      "limits": [
+        "No new checkpoints; prior B2 bytes referenced"
+      ],
+      "resolved_commit": "d74f2f23364b79afe891dbfa4ea2b3009195b5a2",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Recognition_First_Generalization_and_Forecasting_Research_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "tools/diagnostics/recognition_first.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/recognition_shape.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_recognition_first.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/recognition_first_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "configs/recognition_shape_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/recognition_first.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/recognition_shape.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_recognition_first.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/recognition_first_generalization_v1/group_metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/recognition_first_generalization_v1/shape_followup.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/recognition_first_generalization_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/recognition_first_generalization_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/recognition_first.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$PRIVATE/study\"",
+        "sbatch slurm/recognition_shape.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$PRIVATE/study\" \"$PRIVATE/shape.json\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_recognition_first \"$PRIVATE/study\" \"$PRIVATE/shape.json\" \"$FRESH_REPORT\" reports/training_generalization_quantum_attribution_v1"
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 2,
+        "visible_paths": 2,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "bottleneck",
+      "commit": "03d506f",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Shift, ordering and source breadth explain failure modes",
+      "conclusion": "Bounded readout limits extrapolation; breadth point estimates improved",
+      "artifacts": {
+        "report": [
+          "docs/research/Autonomous_Performance_Bottleneck_Investigation_v1.md"
+        ],
+        "code": [
+          "tools/diagnostics/autonomous_performance.py",
+          "tools/diagnostics/autonomous_case_extrapolation.py",
+          "tools/diagnostics/autonomous_omg_breadth.py",
+          "tools/diagnostics/assemble_autonomous_performance.py"
+        ],
+        "config": [
+          "configs/autonomous_performance_v1.json",
+          "configs/autonomous_case_extrapolation_v1.json",
+          "configs/autonomous_omg_breadth_v1.json"
+        ],
+        "launcher": [
+          "slurm/autonomous_performance.sbatch",
+          "slurm/autonomous_case_extrapolation.sbatch",
+          "slurm/autonomous_omg_breadth.sbatch"
+        ],
+        "tests": [
+          "tests/test_autonomous_performance.py"
+        ],
+        "metrics": [
+          "reports/autonomous_performance_investigation_v1/metrics.csv",
+          "reports/autonomous_performance_investigation_v1/paired_comparisons.json"
+        ],
+        "split": [
+          "reports/autonomous_performance_investigation_v1/provenance.json"
+        ],
+        "checkpoint": []
+      },
+      "limits": [
+        "Closed-form diagnostic; no checkpoint expected"
+      ],
+      "resolved_commit": "03d506f18aaf96f4a058fd19958a2dfce7fa2dfe",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Autonomous_Performance_Bottleneck_Investigation_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "tools/diagnostics/autonomous_performance.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/autonomous_case_extrapolation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/autonomous_omg_breadth.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_autonomous_performance.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/autonomous_performance_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "configs/autonomous_case_extrapolation_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "configs/autonomous_omg_breadth_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/autonomous_performance.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/autonomous_case_extrapolation.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/autonomous_omg_breadth.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_autonomous_performance.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/autonomous_performance_investigation_v1/metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/autonomous_performance_investigation_v1/paired_comparisons.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/autonomous_performance_investigation_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": []
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/autonomous_performance.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$OMG_DEV\" \"$PRIVATE/study\"",
+        "sbatch slurm/autonomous_case_extrapolation.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study/case.json\" \"$PRIVATE/robust.json\"",
+        "sbatch slurm/autonomous_omg_breadth.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$PRIVATE/study/omg.json\" \"$PRIVATE/breadth.json\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_autonomous_performance \"$PRIVATE/study\" \"$FRESH_REPORT\" --robust \"$PRIVATE/robust.json\" --breadth \"$PRIVATE/breadth.json\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "quantum_controls",
+      "commit": "76f6f54",
+      "rq": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Trainable circuits beat matched controls; objective and dropout improve B2",
+      "conclusion": "Neither attribution gate and neither B2 intervention passed",
+      "artifacts": {
+        "report": [
+          "docs/research/Training_Generalization_Forecasting_and_Quantum_Attribution_v1.md"
+        ],
+        "code": [
+          "training/training_quantum_attribution.py",
+          "tools/diagnostics/assemble_training_quantum_attribution.py"
+        ],
+        "config": [
+          "configs/training_quantum_attribution_v1.json",
+          "configs/omg_attribution_followup_v1.json"
+        ],
+        "launcher": [
+          "slurm/training_quantum_attribution.sbatch"
+        ],
+        "tests": [
+          "tests/test_training_quantum_attribution.py"
+        ],
+        "metrics": [
+          "reports/training_generalization_quantum_attribution_v1/experiment_matrix.csv",
+          "reports/training_generalization_quantum_attribution_v1/quantum_attribution_metrics.csv"
+        ],
+        "split": [
+          "reports/training_generalization_quantum_attribution_v1/split_and_input_provenance.json"
+        ],
+        "checkpoint": [
+          "reports/training_generalization_quantum_attribution_v1/checkpoint_manifest.json"
+        ]
+      },
+      "limits": [
+        "Historical resolved environment incomplete"
+      ],
+      "resolved_commit": "76f6f543357e77d33769f112b418e9037724cb61",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Training_Generalization_Forecasting_and_Quantum_Attribution_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/training_quantum_attribution.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_training_quantum_attribution.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/training_quantum_attribution_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "configs/omg_attribution_followup_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/training_quantum_attribution.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_training_quantum_attribution.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/training_generalization_quantum_attribution_v1/experiment_matrix.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/training_generalization_quantum_attribution_v1/quantum_attribution_metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/training_generalization_quantum_attribution_v1/split_and_input_provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/training_generalization_quantum_attribution_v1/checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch --time=00:08:00 slurm/training_quantum_attribution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$CASE_RAW\" \"$PRIVATE/smoke\" smoke 42",
+        "sbatch --time=00:18:00 slurm/training_quantum_attribution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$CASE_RAW\" \"$PRIVATE/b2\" b2 42",
+        "sbatch --time=00:24:00 slurm/training_quantum_attribution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$CASE_RAW\" \"$PRIVATE/quantum42\" quantum 42",
+        "sbatch --time=00:24:00 slurm/training_quantum_attribution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$CASE_RAW\" \"$PRIVATE/quantum43\" quantum 43",
+        "sbatch --time=00:24:00 slurm/training_quantum_attribution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV\" \"$CASE_RAW\" \"$PRIVATE/quantum44\" quantum 44",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_training_quantum_attribution \"$PRIVATE\" \"$FRESH_REPORT\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 32,
+        "visible_paths": 32,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "integrated_case",
+      "commit": "d86c4c3",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Offset augmentation and increment supervision improve held performance",
+      "conclusion": "Offset negative; increment level point benefit did not transfer to motion",
+      "artifacts": {
+        "report": [
+          "docs/research/Generalization_and_Forecasting_Integrated_Remediation_Program_v1.md"
+        ],
+        "code": [
+          "training/case_integrated_program.py",
+          "tools/diagnostics/assemble_integrated_program.py",
+          "tools/diagnostics/integrated_group_diagnostics.py"
+        ],
+        "config": [
+          "configs/case_integrated_program_v1.json"
+        ],
+        "launcher": [
+          "slurm/case_integrated_program.sbatch"
+        ],
+        "tests": [
+          "tests/test_case_integrated_program.py"
+        ],
+        "metrics": [
+          "reports/generalization_forecasting_integrated_program_v1/experiment_matrix.csv",
+          "reports/generalization_forecasting_integrated_program_v1/paired_comparisons.json"
+        ],
+        "split": [
+          "reports/generalization_forecasting_integrated_program_v1/case_provenance.json"
+        ],
+        "checkpoint": [
+          "reports/generalization_forecasting_integrated_program_v1/selected_checkpoints.json"
+        ]
+      },
+      "limits": [
+        "CPU replay wrapper was a worker submission; module retained"
+      ],
+      "resolved_commit": "d86c4c333585555352bfb1da0043ce426fe52140",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Generalization_and_Forecasting_Integrated_Remediation_Program_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/case_integrated_program.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_integrated_program.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/integrated_group_diagnostics.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/case_integrated_program_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/case_integrated_program.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_case_integrated_program.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/generalization_forecasting_integrated_program_v1/experiment_matrix.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/generalization_forecasting_integrated_program_v1/paired_comparisons.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/generalization_forecasting_integrated_program_v1/case_provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/generalization_forecasting_integrated_program_v1/selected_checkpoints.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/case_integrated_program.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/smoke\" --smoke",
+        "sbatch slurm/case_integrated_program.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study\"",
+        "sbatch slurm/omg_attribution_contract.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$OMG_DEV_WINDOWS\" \"$PRIVATE/attribution.json\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_integrated_program \"$PRIVATE\" \"$FRESH_RESULTS\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 6,
+        "visible_paths": 6,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "guarded_waveform",
+      "commit": "37c7e58",
+      "rq": [
+        "RQ3"
+      ],
+      "hypothesis": "High-rate waveform adds useful movement information",
+      "conclusion": "Only small level differences; no repeatable motion gain",
+      "artifacts": {
+        "report": [
+          "docs/research/Forecasting_and_Generalization_Resolution_v1.md"
+        ],
+        "code": [
+          "training/case_guarded_waveform.py",
+          "tools/diagnostics/case_guarded_waveform_results.py",
+          "tools/diagnostics/plot_case_guarded_waveform.py"
+        ],
+        "config": [
+          "configs/forecasting_generalization_resolution_v1.json"
+        ],
+        "launcher": [
+          "slurm/guarded_case_waveform.sbatch"
+        ],
+        "tests": [
+          "tests/test_case_guarded_waveform.py"
+        ],
+        "metrics": [
+          "reports/forecasting_generalization_resolution_v1/curves.csv",
+          "reports/forecasting_generalization_resolution_v1/paired_subject_intervals.csv"
+        ],
+        "split": [
+          "reports/forecasting_generalization_resolution_v1/provenance.json"
+        ],
+        "checkpoint": [
+          "reports/forecasting_generalization_resolution_v1/checkpoints_and_selected_metrics.json"
+        ]
+      },
+      "limits": [
+        "No verified actual playback timestamps"
+      ],
+      "resolved_commit": "37c7e58a5f5714c746ba2181525934897680b35f",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Forecasting_and_Generalization_Resolution_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/case_guarded_waveform.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/case_guarded_waveform_results.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/plot_case_guarded_waveform.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/forecasting_generalization_resolution_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/guarded_case_waveform.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_case_guarded_waveform.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/forecasting_generalization_resolution_v1/curves.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/forecasting_generalization_resolution_v1/paired_subject_intervals.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/forecasting_generalization_resolution_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/forecasting_generalization_resolution_v1/checkpoints_and_selected_metrics.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/guarded_case_waveform.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_ORIGINAL_ROOT\" \"$FRESH_PRIVATE_RUN\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.case_guarded_waveform_results --private \"$FRESH_PRIVATE_RUN\" --out \"$FRESH_RESULTS\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.plot_case_guarded_waveform \"$FRESH_RESULTS\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "omg_depth",
+      "commit": "13af877",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Smaller decoder improves transfer",
+      "conclusion": "One-block decoder worsened held levels",
+      "artifacts": {
+        "report": [
+          "docs/research/Focused_Generalization_and_Forecasting_Improvement_v1.md"
+        ],
+        "code": [
+          "training/omg_decoder_depth.py",
+          "tools/diagnostics/omg_decoder_depth_results.py",
+          "tools/diagnostics/plot_omg_decoder_depth.py"
+        ],
+        "config": [
+          "configs/focused_generalization_forecasting_v1.json"
+        ],
+        "launcher": [
+          "slurm/focused_generalization_forecasting_v1.sbatch"
+        ],
+        "tests": [
+          "tests/test_omg_decoder_depth.py"
+        ],
+        "metrics": [
+          "reports/focused_generalization_forecasting_v1/curves.csv",
+          "reports/focused_generalization_forecasting_v1/paired_uncertainty.csv"
+        ],
+        "split": [
+          "reports/focused_generalization_forecasting_v1/trial_manifest.json"
+        ],
+        "checkpoint": [
+          "reports/focused_generalization_forecasting_v1/trial_manifest.json"
+        ]
+      },
+      "limits": [
+        "One optimization seed"
+      ],
+      "resolved_commit": "13af877c195998864d4edd2599ddb40f479abe33",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Focused_Generalization_and_Forecasting_Improvement_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/omg_decoder_depth.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/omg_decoder_depth_results.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/plot_omg_decoder_depth.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/focused_generalization_forecasting_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/focused_generalization_forecasting_v1.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_omg_decoder_depth.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/focused_generalization_forecasting_v1/curves.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/focused_generalization_forecasting_v1/paired_uncertainty.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/focused_generalization_forecasting_v1/trial_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/focused_generalization_forecasting_v1/trial_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/focused_generalization_forecasting_v1.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.omg_decoder_depth_results \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.plot_omg_decoder_depth \"$FRESH_AGGREGATES\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "raw_and_signal_probes",
+      "commit": "5855e25",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Nominal guarded raw physiology is available; centering improves transfer",
+      "conclusion": "Raw recovery and level centering evidence, no motion claim",
+      "artifacts": {
+        "report": [
+          "docs/research/Generalization_Overfitting_and_Forecasting_Root_Cause_Remediation_v1.md"
+        ],
+        "code": [
+          "tools/diagnostics/case_raw_representation.py",
+          "tools/diagnostics/omg_signal_probe.py",
+          "tools/diagnostics/plot_root_cause.py"
+        ],
+        "config": [
+          "configs/generalization_forecasting_remediation_v1.json"
+        ],
+        "launcher": [],
+        "tests": [
+          "tests/test_case_raw_remediation.py"
+        ],
+        "metrics": [
+          "reports/generalization_forecasting_remediation_v1/case_centered.json",
+          "reports/generalization_forecasting_remediation_v1/omg_probe.json"
+        ],
+        "split": [
+          "reports/generalization_forecasting_remediation_v1/verification.json"
+        ],
+        "checkpoint": []
+      },
+      "limits": [
+        "Historical CPU Slurm wrap submission is not a dedicated tracked launcher"
+      ],
+      "resolved_commit": "5855e25eff197b40a4fda463d9b76037d6903f73",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Generalization_Overfitting_and_Forecasting_Root_Cause_Remediation_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "tools/diagnostics/case_raw_representation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/omg_signal_probe.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/plot_root_cause.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/generalization_forecasting_remediation_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [],
+        "tests": [
+          {
+            "path": "tests/test_case_raw_remediation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/generalization_forecasting_remediation_v1/case_centered.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/generalization_forecasting_remediation_v1/omg_probe.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/generalization_forecasting_remediation_v1/verification.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": []
+      },
+      "documented_command_first_lines": [
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.case_raw_representation \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.omg_signal_probe \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.case_waveform_preflight \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.verify_root_cause_baseline \\"
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "full_production",
+      "commit": "754aa28",
+      "rq": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Production models generalize and forecast on historical protocols",
+      "conclusion": "Retrospective CASE levels competitive with ridge; native intervals and motion inconclusive",
+      "artifacts": {
+        "report": [
+          "docs/research/Controlled_Multiseed_B1_B2_B3_QSAL_Comparison_v1.md"
+        ],
+        "code": [
+          "training/final_multiseed.py",
+          "tools/diagnostics/final_multiseed_results.py",
+          "tools/diagnostics/render_final_multiseed.py"
+        ],
+        "config": [
+          "configs/final_multiseed_v1.json"
+        ],
+        "launcher": [
+          "slurm/final_multiseed_v1.sbatch",
+          "slurm/final_multiseed_publish_v1.sbatch"
+        ],
+        "tests": [
+          "tests/test_final_multiseed.py"
+        ],
+        "metrics": [
+          "reports/final_multiseed_comparison_v1/case/selected_metrics.csv",
+          "reports/final_multiseed_comparison_v1/omg/selected_metrics.csv"
+        ],
+        "split": [
+          "reports/final_multiseed_comparison_v1/case/inputs.json",
+          "reports/final_multiseed_comparison_v1/omg/inputs.json"
+        ],
+        "checkpoint": [
+          "reports/final_multiseed_comparison_v1/case/checkpoint_manifest.json",
+          "reports/final_multiseed_comparison_v1/omg/checkpoint_manifest.json"
+        ]
+      },
+      "limits": [
+        "Legacy CASE normalization; numeric comparisons are retrospective"
+      ],
+      "resolved_commit": "754aa287f76d1ea8dc7dc43b4aae5459084a16d3",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Controlled_Multiseed_B1_B2_B3_QSAL_Comparison_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/final_multiseed.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/final_multiseed_results.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/render_final_multiseed.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/final_multiseed_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/final_multiseed_v1.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/final_multiseed_publish_v1.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_final_multiseed.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/final_multiseed_comparison_v1/case/selected_metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/final_multiseed_comparison_v1/omg/selected_metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/final_multiseed_comparison_v1/case/inputs.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/final_multiseed_comparison_v1/omg/inputs.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/final_multiseed_comparison_v1/case/checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "reports/final_multiseed_comparison_v1/omg/checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "legacy_v1_v2",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Waveform improves historical CASE",
+      "conclusion": "Models are compared on historical keys, not causal release",
+      "artifacts": {
+        "report": [
+          "docs/research/case_v1_v2_controlled_b2_protocol.md"
+        ],
+        "code": [
+          "training/train_case_v1_v2_controlled_b2.py",
+          "tools/diagnostics/evaluate_case_v1_v2_controlled_b2.py"
+        ],
+        "launcher": [
+          "slurm/case_v1_v2_controlled_b2_train.sbatch",
+          "slurm/case_v1_v2_controlled_evaluate.sbatch"
+        ],
+        "tests": [
+          "tests/test_case_v1_v2_controlled_trainer.py",
+          "tests/test_case_v1_v2_controlled_evaluation.py"
+        ]
+      },
+      "limits": [
+        "Multiple historical run variants; no single consolidated machine-readable checkpoint or environment identity in this entry"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/case_v1_v2_controlled_b2_protocol.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/train_case_v1_v2_controlled_b2.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/evaluate_case_v1_v2_controlled_b2.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/case_v1_v2_controlled_b2_train.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/case_v1_v2_controlled_evaluate.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_case_v1_v2_controlled_trainer.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tests/test_case_v1_v2_controlled_evaluation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "legacy_grouped_b2",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "B2 transfers across legacy CASE subject folds",
+      "conclusion": "Grouped architecture and evaluation code preserved; guard and fit-only scaling differ",
+      "artifacts": {
+        "report": [
+          "docs/research/CASE_B2_Generalisation_Investigation_End_to_End_2026-12-06.md"
+        ],
+        "code": [
+          "training/train_case_b2_grouped_cv.py",
+          "tools/diagnostics/evaluate_case_b2_grouped_cv_trajectories.py"
+        ],
+        "launcher": [
+          "slurm/case_b2_grouped_cv.sbatch",
+          "slurm/case_b2_grouped_cv_trajectory.sbatch"
+        ]
+      },
+      "limits": [
+        "No consolidated exact invocation, metrics and weight index in this registry entry"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/CASE_B2_Generalisation_Investigation_End_to_End_2026-12-06.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/train_case_b2_grouped_cv.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/evaluate_case_b2_grouped_cv_trajectories.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/case_b2_grouped_cv.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/case_b2_grouped_cv_trajectory.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "legacy_task_isolation",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Single-task training improves guarded or retrospective levels",
+      "conclusion": "Retrospective Fold 1 level gains; guarded replication differs for recognition",
+      "artifacts": {
+        "report": [
+          "docs/research/case_v2_b2_controlled_ablations_20261206.md"
+        ],
+        "code": [
+          "training/train_case_v2_recognition_only.py",
+          "training/train_case_v2_forecast_only.py",
+          "tools/diagnostics/evaluate_case_v2_recognition_only_pair.py",
+          "tools/diagnostics/evaluate_case_v2_forecast_only_pair.py"
+        ],
+        "launcher": [
+          "slurm/case_v2_recognition_only.sbatch",
+          "slurm/case_v2_forecast_only.sbatch"
+        ],
+        "tests": [
+          "tests/test_case_v2_recognition_only.py",
+          "tests/test_case_v2_forecast_only.py"
+        ]
+      },
+      "limits": [
+        "Historical absolute checkpoint hashes are not consolidated in this entry; reports point at run folders"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/case_v2_b2_controlled_ablations_20261206.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/train_case_v2_recognition_only.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "training/train_case_v2_forecast_only.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/evaluate_case_v2_recognition_only_pair.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/evaluate_case_v2_forecast_only_pair.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/case_v2_recognition_only.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "slurm/case_v2_forecast_only.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_case_v2_recognition_only.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tests/test_case_v2_forecast_only.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "convergence_remediation",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Verified optimizer and selection sustain training under grouped splits",
+      "conclusion": "Fixed-evaluation metrics and optimizer coverage verified; held rebound persists",
+      "artifacts": {
+        "report": [
+          "docs/research/End_to_End_Training_Convergence_and_Generalization_Remediation_v1.md"
+        ],
+        "code": [
+          "training/convergence_smoke.py",
+          "training/convergence_pilot.py",
+          "tools/diagnostics/convergence_results.py"
+        ],
+        "config": [
+          "configs/convergence_remediation_v1.json"
+        ],
+        "launcher": [
+          "slurm/convergence_remediation_v1.sbatch"
+        ],
+        "tests": [
+          "tests/test_convergence_remediation.py"
+        ],
+        "metrics": [
+          "reports/convergence_remediation_v1/learning_curves.csv"
+        ],
+        "split": [
+          "reports/convergence_remediation_v1/splits.json"
+        ]
+      },
+      "limits": [
+        "Stage-specific historical binary/environment provenance incomplete"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/End_to_End_Training_Convergence_and_Generalization_Remediation_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/convergence_smoke.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "training/convergence_pilot.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/convergence_results.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/convergence_remediation_v1.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/convergence_remediation_v1.sbatch",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_convergence_remediation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/convergence_remediation_v1/learning_curves.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/convergence_remediation_v1/splits.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch slurm/convergence_remediation_v1.sbatch smoke \"$PWD\" \"$PROJECT_PYTHON\" \\",
+        "sbatch --time=02:00:00 slurm/convergence_remediation_v1.sbatch pilot \"$PWD\" \"$PROJECT_PYTHON\" \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.convergence_loader_integrity \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.convergence_results \\",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.plot_convergence \"$FRESH_REPORT\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.convergence_cache_benchmark \\",
+        "\"$PROJECT_PYTHON\" -B -m pytest -q -p no:cacheprovider tests/test_convergence_remediation.py \\"
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "omg_cpu_remediation",
+      "commit": "88c8bc5",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Objective or missingness handling improves native OMG",
+      "conclusion": "No robust improvement over ridge across the matched diagnostics",
+      "artifacts": {
+        "report": [
+          "docs/research/OMG_Optimization_Generalization_and_Forecasting_Remediation_v1.md"
+        ],
+        "code": [
+          "training/omg_production_remediation.py"
+        ],
+        "config": [
+          "configs/omg_production_remediation_cpu_v1.yaml"
+        ],
+        "tests": [
+          "tests/test_omg_production_remediation.py"
+        ],
+        "metrics": [
+          "reports/omg_generalization_forecasting_remediation_v1/selected_metrics.csv"
+        ],
+        "split": [
+          "reports/omg_generalization_forecasting_remediation_v1/experiment_provenance.json"
+        ]
+      },
+      "limits": [
+        "CPU execution via documented module; not a full production GPU comparator"
+      ],
+      "resolved_commit": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/OMG_Optimization_Generalization_and_Forecasting_Remediation_v1.md",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/omg_production_remediation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/omg_production_remediation_cpu_v1.yaml",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_omg_production_remediation.py",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/omg_generalization_forecasting_remediation_v1/selected_metrics.csv",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/omg_generalization_forecasting_remediation_v1/experiment_provenance.json",
+            "tracked": true,
+            "at_recorded_commit": true,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "python -B -m training.omg_production_remediation \\",
+        "python -B -m tools.diagnostics.omg_production_contract_check \\",
+        "python -B -m tools.diagnostics.omg_protocol_coverage \\",
+        "python -B -m tools.diagnostics.summarize_omg_production_remediation --root \"$NEW_REPORT_ROOT\"",
+        "python -B -m pytest -q -p no:cacheprovider tests/test_omg_*.py tests/test_case_v2_*.py tests/test_pretrained_encoders_compatibility.py",
+        "sbatch slurm/omg_production_remediation_review_v1.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \\"
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 0,
+        "visible_paths": 0,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    },
+    {
+      "id": "joint_case_resolution",
+      "commit": "publication",
+      "rq": [
+        "RQ2",
+        "RQ3"
+      ],
+      "hypothesis": "Exposure, clipping or EDA-only input close the guarded baseline gap",
+      "conclusion": "See paired metrics and decision log",
+      "artifacts": {
+        "report": [
+          "docs/research/Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md"
+        ],
+        "code": [
+          "training/autonomous_case_resolution.py",
+          "tools/diagnostics/assemble_autonomous_case_resolution.py",
+          "tools/diagnostics/audit_research_registry.py",
+          "tools/diagnostics/case_eda_motion_transfer.py"
+        ],
+        "config": [
+          "configs/autonomous_case_resolution_v1.json",
+          "configs/research_experiment_registry_v1.json",
+          "configs/case_eda_motion_transfer_v1.json",
+          "configs/research_checkpoint_recovery_v1.json"
+        ],
+        "launcher": [
+          "slurm/autonomous_case_resolution.sbatch",
+          "slurm/case_eda_motion_transfer.sbatch",
+          "slurm/research_checkpoint_recovery.sbatch"
+        ],
+        "tests": [
+          "tests/test_autonomous_case_resolution.py"
+        ],
+        "metrics": [
+          "reports/autonomous_generalization_resolution_v1/experiment_matrix.csv",
+          "reports/autonomous_generalization_resolution_v1/paired_comparisons.json",
+          "reports/autonomous_generalization_resolution_v1/eda_crossed_clip_motion.json"
+        ],
+        "split": [
+          "reports/autonomous_generalization_resolution_v1/provenance.json"
+        ],
+        "checkpoint": [
+          "reports/autonomous_generalization_resolution_v1/checkpoint_manifest.json",
+          "reports/autonomous_generalization_resolution_v1/recovered_checkpoint_manifest.json"
+        ],
+        "environment": [
+          "reports/autonomous_generalization_resolution_v1/environment.json"
+        ],
+        "historical_commands": [
+          "reports/autonomous_generalization_resolution_v1/recovered_historical_commands.psv"
+        ]
+      },
+      "limits": [
+        "Guarded nominal timing and reused development cohorts"
+      ],
+      "resolved_commit": "publication",
+      "status": {
+        "report": [
+          {
+            "path": "docs/research/Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "code": [
+          {
+            "path": "training/autonomous_case_resolution.py",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/assemble_autonomous_case_resolution.py",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/audit_research_registry.py",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "tools/diagnostics/case_eda_motion_transfer.py",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "config": [
+          {
+            "path": "configs/autonomous_case_resolution_v1.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "configs/research_experiment_registry_v1.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "configs/case_eda_motion_transfer_v1.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "configs/research_checkpoint_recovery_v1.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "launcher": [
+          {
+            "path": "slurm/autonomous_case_resolution.sbatch",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "slurm/case_eda_motion_transfer.sbatch",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "slurm/research_checkpoint_recovery.sbatch",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_autonomous_case_resolution.py",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "metrics": [
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/experiment_matrix.csv",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/paired_comparisons.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/eda_crossed_clip_motion.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "split": [
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/provenance.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "checkpoint": [
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          },
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/recovered_checkpoint_manifest.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "environment": [
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/environment.json",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ],
+        "historical_commands": [
+          {
+            "path": "reports/autonomous_generalization_resolution_v1/recovered_historical_commands.psv",
+            "tracked": true,
+            "at_recorded_commit": null,
+            "present": true
+          }
+        ]
+      },
+      "documented_command_first_lines": [
+        "sbatch --time=00:06:00 slurm/autonomous_case_resolution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/smoke\" --smoke",
+        "sbatch --time=00:24:00 slurm/autonomous_case_resolution.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study\"",
+        "sbatch slurm/case_eda_motion_transfer.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$CASE_RAW\" \"$PRIVATE/study/provenance.json\" \"$PRIVATE/transfer.json\"",
+        "sbatch slurm/research_checkpoint_recovery.sbatch \"$PWD\" \"$PROJECT_PYTHON\" \"$PRIVATE/recovered_checkpoints.json\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.assemble_autonomous_case_resolution \"$PRIVATE/study\" \"$FRESH_REPORT\" --transfer \"$PRIVATE/transfer.json\" --recovered \"$PRIVATE/recovered_checkpoints.json\" --scheduler \"$PRIVATE/scheduler.psv\"",
+        "\"$PROJECT_PYTHON\" -B -m tools.diagnostics.audit_research_registry --registry configs/research_experiment_registry_v1.json --out \"$FRESH_REPORT/experiment_registry_audit.json\""
+      ],
+      "checkpoint_paths": {
+        "absolute_records": 49,
+        "visible_paths": 49,
+        "scope": "Presence only; historical bytes are not rehashed here"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "inputs": {
+    "seqs_order.txt": "927aef9f68e5000dfe767c7fd49ff00ee7ec5699d955bbc6539f37d8961f02e4",
+    "videos_duration.txt": "6505d2849afebd5d7ae18b088c87063c55997016c4a3ca058d37e47a2fa52f24",
+    "sub1_DAQ.txt": "841a61943d5fd71536004e7c7c1d9de98d43cd2c8efd405e18e4b7f64b7b4235",
+    "sub1_joystick.txt": "fa6cba8c4ae3a2297076bb34591829bf9903da81417d7b8495bc710a1afe49b1",
+    "sub2_DAQ.txt": "be65317298f3f20b2b7736aefc77e922f701b88f912d0e2366c7972c9074ee98",
+    "sub2_joystick.txt": "bb44eb0214ae7564b711ff18822ab1e19215c564aefc4a59460355b7d7062930",
+    "sub3_DAQ.txt": "810de178e57f3c8a3030e43d857fc47897d1e36b2941d266d0111776b2496765",
+    "sub3_joystick.txt": "91337a41f5d793d448515d8e6345c8d8d50eff5a17df37f02e677785eb431a3a",
+    "sub4_DAQ.txt": "9958b4d970bbe5bb58af7753137e10a57b45878f0eccd998f5e1c8f81425fb1c",
+    "sub4_joystick.txt": "e5832cbf66864e3859bca9e8844b779458cc357775e781dd4adfe8a6447d46f4",
+    "sub5_DAQ.txt": "7b13f762b81ab9821728e18011f9e90bd878f5d5601d33addbbdc7a7292fdb6e",
+    "sub5_joystick.txt": "8b97f440b5cac687a43686fd91d40f05f6358d4fc92c3edaf9aae1ab9cc58434",
+    "sub6_DAQ.txt": "cf121853a8c205f705ca5dd14205f94c4d81abb53808774ecbd1d2178ea3c815",
+    "sub6_joystick.txt": "7c97ac0bf796c28e117e3493ba31d5d37fd745cd546fd486886e7c05bab1bf9c",
+    "sub7_DAQ.txt": "135c093b8f6f3a5d284142a705b00797539216a9dac83709199b2aa4222c9f1c",
+    "sub7_joystick.txt": "d91e237c24e6483353ef724ad1418ac50f6fe5ff6afecc27d22c5e0274078c14",
+    "sub8_DAQ.txt": "b3a4296a8f505bf8b30da624eb43de94563a66c52df6f6916ed5ee5ce1fc39fd",
+    "sub8_joystick.txt": "0072c2128830306ca4f1a4bba167f1fc3bf12a3af8bc618c9492c7df85a69175",
+    "sub9_DAQ.txt": "35067ea0741aef6ec84081ad0e5a7439dc7ecacc0eae3f7ab2bd56c8459f69af",
+    "sub9_joystick.txt": "5dc45729200cfb1cd32bc2be6627a287c05f4e8070d8b43cf61594bb25792883",
+    "sub10_DAQ.txt": "8f5c324cc0dd3fa4275c67add24c33cda91c42070f170cb316617f4b676358b6",
+    "sub10_joystick.txt": "8190feba3bce713fd9e6233445eec4b55697b48a6dd64088e960a0c953c0387b",
+    "sub11_DAQ.txt": "3f6f07912b801e72061005f67ed9b2f6bf6c8ca8f8c612ae8c23e866d393954c",
+    "sub11_joystick.txt": "4426c0b98114041107ac415dbeb3244b959c71b0d638cb6546654a992ea3c9ff",
+    "sub12_DAQ.txt": "48aa0d2b067a860f593e8864e49bbcb5962c8a08f974e343dd6be9e9f6bd6fff",
+    "sub12_joystick.txt": "0782bd61f00acdbcf77319ea26d94ead588656c34ad4ee098520f43e84f391e3",
+    "sub13_DAQ.txt": "d8058d57ae40dd61778df6fa7e51e57489087e38e5377462668c7ccd2d419e25",
+    "sub13_joystick.txt": "5cd993e2c183ebc2038220255c09f1f61c6553b18302bdd34d8564ac02a37c37",
+    "sub14_DAQ.txt": "3731b651a1ea6a018a180d4dee83eeeb8407af3865f44f8cf2190e419c5275fd",
+    "sub14_joystick.txt": "9a991f8bf80b2e19a8ada27f172b18da833bb98be0d170625464ac3e6a3ffbba",
+    "sub15_DAQ.txt": "592291ddd0f68fb47108b90ca95f39c2650b90eb58ad0591d5deb7b077765671",
+    "sub15_joystick.txt": "fab2d4fe553bf4f1dd801caca197776a177a8730126bd688313727d5ec37d32f",
+    "sub16_DAQ.txt": "905d7a47672ec0dfb6fa5908f70b504437ddb75b883442dc24c9aeb7834c193a",
+    "sub16_joystick.txt": "b00da0fe6c2740cb859d54e7b15a3ab1aa3e55ffbe5752b46554b78952bcb1fb",
+    "sub17_DAQ.txt": "2037d61f2191d3aabd86d4a97bddbf52d6294a51851d159ea5057c406c20766c",
+    "sub17_joystick.txt": "de0eed040a7c50685ce3c6f06bc717b3fdb606b6f4e25f57f79a0fdf5e24fa0f",
+    "sub18_DAQ.txt": "bb053c86785d1ecadbb050381ac21b6d4506d210a3f751b50a6f426b2b2c3061",
+    "sub18_joystick.txt": "87c4f30be576aff1cd8fa67ab9633095c9ff64118368e1923ac1c24a3f592ec2",
+    "sub19_DAQ.txt": "889d3139416477c18a5f1d9ac8d50abda16ee399b979535963d32e4d255c6ad8",
+    "sub19_joystick.txt": "b7930736b76bc32eb876bc4f6266db3756d9e2f11bd4ba9038d59724dcced4a2",
+    "sub20_DAQ.txt": "e901b577b50bf4a36c32eebcbe94a84137e5a27d344ee08b2af3d25f5b41559a",
+    "sub20_joystick.txt": "80a41c280441eb7806f55dcb0db62b8580806e5564ec5c14a37bc01da58f07ce",
+    "sub21_DAQ.txt": "344c3c0b33475243e7181c4c59c3f23386b4a1e144ddc430d6ec6fb310051229",
+    "sub21_joystick.txt": "b7e63e95cd8734a4f82d432c29d9f3c7b575645a0ab3a73c1d5ad18a7ae25910",
+    "sub22_DAQ.txt": "26ce10748b1a6f9fbad4eaeac952777bdff4fbc4ecb787c02aa22fe4b1edc740",
+    "sub22_joystick.txt": "abcf05a2579f8ea9feeb7d3a98053ec14cd9fb76b9ac0670340ad528f579fda8",
+    "sub23_DAQ.txt": "5b898c664a5a13954fdb3400f0c01f3c3461a0f0f5cafb9e96a64726c80a9543",
+    "sub23_joystick.txt": "506c07a183d7d7162fa7c83ac6ab0b6cbf73858f263d5e2d54e060fbbc02c98c",
+    "sub24_DAQ.txt": "39733e0f2b7392bc093cda858bc6cb70269cd7116782025b5c5df1d79ab59818",
+    "sub24_joystick.txt": "4557f00401869ab2d1cf0bc5cacd1764bc231a780f1cc9bd65a23bbec88ef5f8",
+    "sub25_DAQ.txt": "de75c8632761162125f4195f07f775dd36567485a78b7487cf0370597c5be163",
+    "sub25_joystick.txt": "3fdf03ed191cfb139715f421f0c16e60818008cc017ec43d256a8706844b0584"
+  },
+  "cutoff_checks": [
+    {
+      "participant": 1,
+      "postcutoff_rows": 2162100,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    },
+    {
+      "participant": 10,
+      "postcutoff_rows": 2162202,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    },
+    {
+      "participant": 25,
+      "postcutoff_rows": 2162101,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    }
+  ],
+  "parts": {
+    "fit": {
+      "windows": 240,
+      "independent_groups": 15,
+      "ordered_window_sha256": "b82f5666b7624ffa6bc4b4812511fcb7dad31dbfbc49acdba9ef3408e66ecda0"
+    },
+    "inner": {
+      "windows": 80,
+      "independent_groups": 5,
+      "ordered_window_sha256": "7f83a9d431f5bc7a2964c0aaf0dabf39eedca94e55fe1e8d5cd2c8df831ccadd"
+    },
+    "confirmation": {
+      "windows": 80,
+      "independent_groups": 5,
+      "ordered_window_sha256": "d1151d41ba11aecb2d63d5913f78f899fe4e55b681fb8831f14882584da15929"
+    }
+  },
+  "plan_sha256": "3e677804bbbe7dba71c39df0495f5273917ea9c86ccb14a54d786b3950364100",
+  "code_sha256": "8571ba2a90f460d2b24b1f3f3d180b9448bda3150e6e38a40987759f34bd4d85",
+  "runner_sha256": "1403259d0f4771bca6eb4cf57f813d6a539600de4944395c9d663d06f854e239",
+  "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+  "assembler_sha256": "16c6940b109c8d44923a2a095a48cad7356f368b19f69216fb5e93956acdb053"
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "ranked_hypotheses": [
+    "Cross-group shift and schedule shortcuts",
+    "Weak transferable motion signal and persistent labels",
+    "Independent source scarcity",
+    "Representation/learning limitations",
+    "Production implementation defect"
+  ],
+  "stages": [
+    {
+      "stage": "A",
+      "decision": "Reuse validated guarded CASE, approved native OMG and the prior 24 quantum comparison cells."
+    },
+    {
+      "stage": "B",
+      "hypothesis": "Clip familiarity explains part of transfer and chronology improves reusable motion.",
+      "experiment": "Matched CASE person/clip crossing and native OMG within-mask shuffle.",
+      "observation": "Crossed CASE transfer deteriorated; chronology did not improve native OMG confirmation or zero-change skill.",
+      "decision": "Test extreme CASE extrapolation and OMG fit-source breadth separately."
+    },
+    {
+      "stage": "C-D",
+      "hypothesis": "A large component of CASE degradation is numerical extrapolation.",
+      "experiment": "Held-invariant output-range bound and fit-only 1st/99th percentile feature clipping.",
+      "observation": "Largest cell 11.85102\u21920.80852\u21920.58241 versus schedule 0.33917.",
+      "decision": "Retain only as diagnostic guard; no predictor promotion."
+    },
+    {
+      "stage": "D-E",
+      "hypothesis": "More independent OMG sources can outperform redundant windows at fixed count.",
+      "experiment": "96 windows from 8 versus 23 fit sources across three draws and two held cohorts.",
+      "observation": "All six paired point estimates favor breadth; two cohort intervals include zero.",
+      "decision": "Treat source breadth as favorable design evidence, conditional on draw and target distributions."
+    },
+    {
+      "stage": "E-F",
+      "decision": "No recipe promoted. Report bounded negative circuit finding and prioritize independent group support."
+    }
+  ],
+  "sealed_data_used": false,
+  "new_checkpoints": false
+}

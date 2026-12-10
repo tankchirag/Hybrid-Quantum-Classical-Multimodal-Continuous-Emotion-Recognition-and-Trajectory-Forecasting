@@ -1,0 +1,63 @@
+{
+  "archive": "/hpc/faststorage/chandrayan/thesis_source_archive/case/original_complete",
+  "inspected_files": {
+    "README.md": "f8e92a35840df9f5f76a163fe205e25f9e61144a5aa8f10a1bf4bf5183491f1b",
+    "data/README_data.md": "c25ebdf92ab10c4b259f743a92d0e09af41116d7e04e42e1ff4b548a3f6096af",
+    "metadata/README_metadata.md": "0993fc7621f6e89480c13e4dba96258ecb8dbed33115aeb4b40e7cf35d872fe5",
+    "scripts/README_scripts.md": "a2f32bf3b492022142a9936fad6cde7390bf049c5d9d6e5c1edf4199dbc1cc8d",
+    "metadata/seqs_order.txt": "927aef9f68e5000dfe767c7fd49ff00ee7ec5699d955bbc6539f37d8961f02e4",
+    "metadata/videos_duration.txt": "6505d2849afebd5d7ae18b088c87063c55997016c4a3ca058d37e47a2fa52f24",
+    "metadata/videos.xlsx": "7bba830d351211450aab64489fdeb86efcb9757226b4c1575478bfb90665c475",
+    "scripts/s02_extractSubdata.m": "17a98832cafa49d3944d7c95488b9c98441e7d9a2ef22740d9e29be49cee75b3",
+    "scripts/s03_v1_transformData.m": "1894e356d6b337dd3613c5235d0cd6b8bcea3d8955e61ced413ca96183ca5642",
+    "scripts/s03_v2_interTransformData.m": "1d82221694ece58673415fe79153a586961c6d3b3e665a46db9a87bc80e08ed6",
+    "scripts/f_labelData.m": "35bf3f4adea6459d8776ed00d8acf84b66a2599ae17d277fbec154035c7f08f9"
+  },
+  "participant_metadata_schema": [
+    "Participant-ID",
+    "Sex",
+    "Age-Group",
+    "Video Sequence Used"
+  ],
+  "raw_schema": {
+    "daq_fields": 9,
+    "joystick_fields": 3,
+    "time_unit": "seconds",
+    "approximate_hz": [
+      1000,
+      20
+    ]
+  },
+  "derived_payload_counts": {
+    "initial": 0,
+    "interpolated/physiological": 0,
+    "interpolated/annotations": 0,
+    "non-interpolated/physiological": 0,
+    "non-interpolated/annotations": 0
+  },
+  "timing_conclusion": "Derived labels use nearest timestamp to cumulative nominal duration. No independent playback event evidence found.",
+  "cutoff_checks": [
+    {
+      "participant": 1,
+      "postcutoff_rows": 2162100,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    },
+    {
+      "participant": 10,
+      "postcutoff_rows": 2162202,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    },
+    {
+      "participant": 25,
+      "postcutoff_rows": 2162101,
+      "frame_cells": 480000,
+      "max_absolute_difference": 0.0,
+      "latest_input_ms_relative_to_cutoff": -0.9899999999906868
+    }
+  ],
+  "sealed_participant_recordings_accessed": false
+}

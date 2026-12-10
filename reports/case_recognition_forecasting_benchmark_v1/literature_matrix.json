@@ -1,0 +1,60 @@
+{
+  "units": {
+    "author": "[0.5, 9.5]",
+    "from_normalized_slope": 4.5,
+    "from_normalized_intercept": 5
+  },
+  "sources": [
+    {
+      "citation": "Sharma et al. 2019",
+      "url": "https://doi.org/10.1038/s41597-019-0209-0",
+      "role": "Data descriptor, not a held-subject learner benchmark"
+    },
+    {
+      "citation": "Mercado-Diaz et al. 2026",
+      "url": "https://doi.org/10.3390/app16073240",
+      "role": "Traditional EDA ridge method family approximated",
+      "published_evaluation": "30 LOSO, nested five-fold tuning, mean of subject RMSE",
+      "published_rmse_valence_arousal": {
+        "traditional_eda_ridge": [
+          1.128,
+          1.039
+        ],
+        "eda_graph_ridge": [
+          0.714,
+          0.801
+        ]
+      },
+      "local_evaluation": "25 development LOSO; causal endpoint summaries, fixed alpha; not an exact reproduction",
+      "local_rmse_valence_arousal": [
+        1.7326083470570512,
+        1.6577179250412406
+      ]
+    },
+    {
+      "citation": "Coles et al. 2025 EPiC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12187420/",
+      "code": "https://github.com/Emognition/EPiC-2023-competition",
+      "role": "Context; positive-offset physiology allowed under official protocol"
+    },
+    {
+      "citation": "D'Amelio et al. 2023",
+      "url": "https://doi.org/10.1109/ACIIW59127.2023.10388155",
+      "role": "Context; past/future feature contrast"
+    },
+    {
+      "citation": "Vu et al. 2025",
+      "url": "https://doi.org/10.1016/j.bspc.2025.107831",
+      "role": "Context; exact information/split match unverified",
+      "published_rmse_valence_arousal": [
+        1.089,
+        1.064
+      ]
+    },
+    {
+      "citation": "CorrNet",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795677/",
+      "role": "Classification context; accuracy cannot be compared to RMSE"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "jobs": [
+    {
+      "JobID": "13323",
+      "State": "COMPLETED",
+      "ElapsedRaw": "74",
+      "TimelimitRaw": "7",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13323.batch",
+      "State": "COMPLETED",
+      "ElapsedRaw": "74",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "2074268K"
+    },
+    {
+      "JobID": "13324",
+      "State": "FAILED",
+      "ElapsedRaw": "7",
+      "TimelimitRaw": "7",
+      "ExitCode": "1:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13324.batch",
+      "State": "FAILED",
+      "ElapsedRaw": "7",
+      "TimelimitRaw": "",
+      "ExitCode": "1:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "4308K"
+    },
+    {
+      "JobID": "13325",
+      "State": "COMPLETED",
+      "ElapsedRaw": "139",
+      "TimelimitRaw": "20",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13325.batch",
+      "State": "COMPLETED",
+      "ElapsedRaw": "139",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker4",
+      "AllocTRES": "cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=24G,node=1",
+      "MaxRSS": "2943892K"
+    },
+    {
+      "JobID": "13326",
+      "State": "COMPLETED",
+      "ElapsedRaw": "10",
+      "TimelimitRaw": "7",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13326.batch",
+      "State": "COMPLETED",
+      "ElapsedRaw": "10",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "4288K"
+    },
+    {
+      "JobID": "13327",
+      "State": "COMPLETED",
+      "ElapsedRaw": "136",
+      "TimelimitRaw": "7",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "billing=2,cpu=2,mem=12G,node=1",
+      "MaxRSS": ""
+    },
+    {
+      "JobID": "13327.batch",
+      "State": "COMPLETED",
+      "ElapsedRaw": "136",
+      "TimelimitRaw": "",
+      "ExitCode": "0:0",
+      "NodeList": "zits-slurmworker2",
+      "AllocTRES": "cpu=2,mem=12G,node=1",
+      "MaxRSS": "1854104K"
+    }
+  ],
+  "failed_13324": "Raw dataset items were passed to a generic collator; retry 13326 used the production OMG collator.",
+  "gpu_total_elapsed_seconds": 213,
+  "gpu_total_requested_minutes": 27,
+  "gpu_cap_minutes": 90,
+  "maximum_concurrent_gpu_allocations": 1,
+  "private_run_root": "/hpc/faststorage/chandrayan/case_integrated_program.pJ0zPynk"
+}

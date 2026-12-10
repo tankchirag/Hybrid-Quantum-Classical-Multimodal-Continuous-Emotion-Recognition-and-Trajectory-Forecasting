@@ -1,0 +1,8 @@
+{
+  "scope": "Diagnostic follow-up dated 2026-12-09 after observing large crossed CASE physiology errors. Same exact keys and two reused cohorts. No independent confirmation claim.",
+  "fit_quantiles": [0.01, 0.99],
+  "output_bounds": [-1,1],
+  "primary": "Joint group-macro MSE: conditional residual versus prediction clipping only, and prediction clipping versus fit-only feature winsorization with prediction clipping. Compare to schedule-only in each of four crossed cells. Report signed paired participant-bootstrap differences and first-future skill.",
+  "gate": "Robustness correction is a diagnostic improvement only. Promote as a candidate physiological predictor only if it improves on schedule alone in both cohorts with positive change skill.",
+  "cpu_time_limit_minutes": 8
+}

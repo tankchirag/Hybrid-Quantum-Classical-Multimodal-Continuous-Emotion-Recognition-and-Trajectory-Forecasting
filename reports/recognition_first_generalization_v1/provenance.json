@@ -1,0 +1,64 @@
+{
+  "checkpoint_replays": {
+    "42": {
+      "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_reference_42/best.pt",
+      "epoch": 5,
+      "criterion": 0.3945636665311587,
+      "criterion_field": "group_macro_mse",
+      "checkpoint_sha256": "7223aa3ccc2d4e8879d42be179514f13802304900582fa9e0a4eb6bb1118f7b7",
+      "parameter_count": 7860804,
+      "optimizer_registration": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "gpu_peak_bytes": 230733824
+    },
+    "43": {
+      "path": "/hpc/faststorage/chandrayan/training_quantum_attribution.wMux9cnZ/b2/omg_b2_reference_43/best.pt",
+      "epoch": 2,
+      "criterion": 0.405998480899999,
+      "criterion_field": "group_macro_mse",
+      "checkpoint_sha256": "d6b4fcbfdcb462406e6898140f184f57624ac040f83d3ab98678eca179019300",
+      "parameter_count": 7860804,
+      "optimizer_registration": {
+        "trainable_parameter_tensors": 154,
+        "optimizer_parameter_tensors": 154,
+        "missing_parameters": [],
+        "extra_parameter_ids": [],
+        "duplicate_parameter_references": 0,
+        "complete": true
+      },
+      "gpu_peak_bytes": 230733824
+    }
+  },
+  "parts": {
+    "fit": {
+      "windows": 318,
+      "independent_groups": 23,
+      "ordered_window_sha256": "f454399286a48c6b9d5f492a0dc7d69677b3acbdd8a951290271a26ccd205fa2"
+    },
+    "inner": {
+      "windows": 244,
+      "independent_groups": 17,
+      "ordered_window_sha256": "58666e54d58e7644b22ca3de6d76cbfe2890dd9a97fbcd294430aeb500e2bea4"
+    },
+    "confirmation": {
+      "windows": 173,
+      "independent_groups": 10,
+      "ordered_window_sha256": "028a0a96b620f75d46b92b1bb171c25c3aa1d6837359efce29d28ae876a85d7c"
+    }
+  },
+  "manifest_sha256": "d49c7f2c4870c3f6628604c7c87b743a9996b9fd859e35a813a1f6c0328a8b31",
+  "previous_manifest_sha256": "29c45d7b4af983f40a3bfef45fd384ea0e012855ffb185768c106c98c425a50c",
+  "previous_provenance_sha256": "b95f782e14dcfcad99bb7cfc35adbefc1878536ebeb4de614d239022db094d2b",
+  "plan_sha256": "f833c0d6bb331185b6f5cd20145bacb1650a4343b7af26ca705feba6ca2e9e0f",
+  "runner_sha256": "8dd852ab63cc2f305d0253ba320e1156cad7f2f4bb073219a3d2e3875588598d",
+  "seconds": 10.689554671989754,
+  "gpu": false,
+  "assembler_sha256": "6e8cb52ad5f60bafe07a0b346a8f273c282074cb959c1d95d5e1993740abfd9e",
+  "prior_training_history_sha256": "e5694561f263acdfa25f4cbbd8c5c40f1ab9d21f33881ea1578e12d106bcfb6a"
+}

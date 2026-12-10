@@ -1,0 +1,136 @@
+{
+  "tasks": {
+    "recognition": false,
+    "forecast": true
+  },
+  "motions": {
+    "direct": {
+      "skills": {
+        "inner": {
+          "42": {
+            "first_future_displacement": {
+              "valence": -0.052074346719223286,
+              "arousal": -0.026564984111015377
+            },
+            "terminal_displacement": {
+              "valence": -0.018179697754380886,
+              "arousal": -0.0017495606561759303
+            }
+          },
+          "43": {
+            "first_future_displacement": {
+              "valence": 0.005489551045551488,
+              "arousal": -0.010496490244229273
+            },
+            "terminal_displacement": {
+              "valence": 0.004531365168699009,
+              "arousal": -0.0038144333160996524
+            }
+          }
+        },
+        "confirmation": {
+          "42": {
+            "first_future_displacement": {
+              "valence": -0.026741657889214787,
+              "arousal": -0.04312940399266241
+            },
+            "terminal_displacement": {
+              "valence": -0.003557059338849644,
+              "arousal": 0.035714493509310996
+            }
+          },
+          "43": {
+            "first_future_displacement": {
+              "valence": -0.006737966087456693,
+              "arousal": 0.04323530669156217
+            },
+            "terminal_displacement": {
+              "valence": -0.0038020890452754585,
+              "arousal": 0.05625462200979214
+            }
+          }
+        }
+      },
+      "confirmation_change_minus_zero": {
+        "mean": 6.63213082589209e-05,
+        "interval": [
+          3.7890754174441096e-05,
+          9.534462005831302e-05
+        ],
+        "confidence": 0.95,
+        "anonymous_group_differences": [
+          8.570071076974273e-05,
+          2.5767454644665122e-05,
+          0.00011831047595478594,
+          6.573693826794624e-05,
+          3.6090961657464504e-05
+        ]
+      },
+      "passed": false
+    },
+    "forecast_only": {
+      "skills": {
+        "inner": {
+          "42": {
+            "first_future_displacement": {
+              "valence": 0.014180468633731125,
+              "arousal": -0.005654050750129036
+            },
+            "terminal_displacement": {
+              "valence": 0.021383431182795842,
+              "arousal": 0.0019503861271419343
+            }
+          },
+          "43": {
+            "first_future_displacement": {
+              "valence": -0.009427390187902063,
+              "arousal": 0.001696778745674976
+            },
+            "terminal_displacement": {
+              "valence": -0.004484960453296827,
+              "arousal": 0.000602590149298643
+            }
+          }
+        },
+        "confirmation": {
+          "42": {
+            "first_future_displacement": {
+              "valence": 0.0011317030698900776,
+              "arousal": -0.009548146512156297
+            },
+            "terminal_displacement": {
+              "valence": 0.003340719589732033,
+              "arousal": 0.01846193574464372
+            }
+          },
+          "43": {
+            "first_future_displacement": {
+              "valence": -0.00504165582396654,
+              "arousal": 0.019445355102541972
+            },
+            "terminal_displacement": {
+              "valence": -0.0017285936229511911,
+              "arousal": 0.048190326700134456
+            }
+          }
+        }
+      },
+      "confirmation_change_minus_zero": {
+        "mean": -1.5756458742544056e-05,
+        "interval": [
+          -4.749288782477379e-05,
+          1.722253509797156e-05
+        ],
+        "confidence": 0.95,
+        "anonymous_group_differences": [
+          -3.5861972719430923e-05,
+          4.7602050472050905e-05,
+          9.262323146685958e-06,
+          -6.595579907298088e-05,
+          -3.3828895539045334e-05
+        ]
+      },
+      "passed": false
+    }
+  }
+}
