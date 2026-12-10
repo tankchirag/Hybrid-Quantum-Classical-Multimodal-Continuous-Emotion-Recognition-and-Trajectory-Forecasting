@@ -60,7 +60,7 @@ def splits(groups, config):
     return {name: np.flatnonzero(np.isin(groups, config[name])) for name in names}
 
 
-def crossfit(features, target, groups, config):
+def crossfit(features, target, groups, config, *, clip_quantiles=None):
     parts = splits(groups, config)
     fit = parts["fit"]
     held = np.sort(np.concatenate((parts["inner"], parts["confirmation"])))
@@ -74,15 +74,22 @@ def crossfit(features, target, groups, config):
         scoring = held if identifier == len(folds) else fit[np.isin(groups[fit], excluded)]
         if set(groups[training]) & set(groups[scoring]) or np.any(identities[scoring] >= 0):
             raise ValueError("Teacher fit/prediction overlap")
-        intercept, coefficient = affine_teacher(features[training, -1], target[training],
+        train_features = features[training, -1]
+        eval_features = features[scoring]
+        bounds = {}
+        if clip_quantiles is not None:
+            lower, upper = np.quantile(train_features, clip_quantiles, axis=0)
+            bounds = {"feature_lower": lower.tolist(), "feature_upper": upper.tolist()}
+            train_features = train_features.clip(lower, upper)
+            eval_features = eval_features.clip(lower, upper)
+        intercept, coefficient = affine_teacher(train_features, target[training],
                                                 groups[training], config["ridge_alpha"])
-        for index in scoring:
-            predictions[index] = predicted_history(features[index], intercept, coefficient, 120)
-        current[scoring] = features[scoring, -1] @ coefficient + intercept
+        for index, sequence in zip(scoring, eval_features, strict=True):
+            predictions[index] = predicted_history(sequence, intercept, coefficient, 120)
+        current[scoring] = eval_features[:, -1] @ coefficient + intercept
         identities[scoring] = identifier
-        models.append({"id": identifier, "fit_groups": sorted(map(int, set(groups[training]))),
-                       "excluded_prediction_groups": list(map(int, excluded)),
-                       "intercept": intercept.tolist(), "coefficients": coefficient.tolist()})
+        models.append({"id": identifier, "fit_groups": sorted(map(int, set(groups[training]))), "excluded_prediction_groups": list(map(int, excluded)),
+                       "intercept": intercept.tolist(), "coefficients": coefficient.tolist(), **bounds})
     if np.any(identities < 0):
         raise ValueError("Missing out-of-subject teacher prediction")
     return predictions, current, identities, models
@@ -190,8 +197,10 @@ def infer_calibrated_window(model, waveform, scale, teacher=None):
         raise ValueError("Expected finite calibrated CASE (120,500,8) waveforms")
     values = np.zeros((120, 2), np.float32)
     if teacher is not None:
-        values = predicted_history(waveform_features(waveform, 10),
-                                   np.asarray(teacher["intercept"]),
+        features = waveform_features(waveform, 10)
+        if "feature_lower" in teacher:
+            features = features.clip(teacher["feature_lower"], teacher["feature_upper"])
+        values = predicted_history(features, np.asarray(teacher["intercept"]),
                                    np.asarray(teacher["coefficients"]), 120)
     center, sd = [np.asarray(x, dtype=np.float32) for x in scale]
     signals = signal_tensors(waveform.astype(np.float32), center, sd, values)
@@ -279,15 +288,18 @@ def train(args, config):
     exclusions = set(args.exclude_pair or ())
     seeds = args.seeds if args.seeds else config["seeds"]
     views = {name: View(wave, supervision, loaded["scale"], name == "h2") for name in ("h0", "h2")}
+    conditions = args.conditions or ("h0", "h2")
     deadline = time.monotonic() + args.minutes * 60
     json_out(args.out / "run.json", {"git_sha": revision(), "config": config, "methods": methods,
-             "seeds": seeds, "excluded_pairs": sorted(exclusions), "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(0),
+             "seeds": seeds, "conditions": conditions, "excluded_pairs": sorted(exclusions),
+             "teacher_variant": loaded.get("teacher_variant", "raw_waveform_ridge"), "torch": str(torch.__version__), "gpu": torch.cuda.get_device_name(0),
              "prepared_provenance_sha256": sha(args.prepared / "provenance.json")})
     for seed in seeds:
         for method in methods:
             if f"{method}:{seed}" in exclusions:
                 continue
-            for condition, view in views.items():
+            for condition in conditions:
+                view = views[condition]
                 output = args.out / f"{method}_{condition}_{seed}"
                 pilot.fit("case", method, "direct", view, view, fit, inner, groups[fit], groups[inner],
                           config["epochs"], output, seed=seed, deadline=deadline,
@@ -368,6 +380,7 @@ def main():
     parser.add_argument("--seeds", nargs="+", type=int)
     parser.add_argument("--minutes", type=float, default=45)
     parser.add_argument("--exclude-pair", action="append")
+    parser.add_argument("--conditions", nargs="+", choices=("h0", "h2"))
     args = parser.parse_args()
     args.out.mkdir()
     config = json.loads(args.config.read_text())

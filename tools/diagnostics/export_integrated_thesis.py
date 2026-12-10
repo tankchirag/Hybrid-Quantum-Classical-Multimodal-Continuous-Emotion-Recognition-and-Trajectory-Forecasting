@@ -49,7 +49,7 @@ def encode(record):
     return (json.dumps(record, indent=2, sort_keys=True) + "\n").encode()
 
 
-def export(revision, date, destination):
+def export(revision, date, destination, archive_name=None, *, required=(), timestamp=None):
     commit = git("rev-parse", "--verify", revision + "^{commit}").decode().strip()
     if git("rev-parse", f"refs/heads/{BRANCH}").decode().strip() != commit:
         raise ValueError(f"{commit} is not the local {BRANCH} tip")
@@ -70,7 +70,7 @@ def export(revision, date, destination):
         if not body.strip() or SENSITIVE.search(body):
             raise ValueError(f"Unexpected empty or sensitive Markdown {path}")
         files[path] = body
-    missing = REQUIRED - files.keys()
+    missing = (REQUIRED | set(required)) - files.keys()
     if missing:
         raise ValueError(f"Missing required documents: {sorted(missing)}")
 
@@ -94,6 +94,8 @@ def export(revision, date, destination):
                 "scope": "Regular Markdown blobs at the exact commit, with original paths",
                 "files": rows,
             }
+            if timestamp is not None:
+                manifest["generation_timestamp"] = timestamp
             package.writestr(ZipInfo(MANIFEST), encode(manifest), compress_type=ZIP_DEFLATED)
         with ZipFile(candidate) as package:
             expected = set(files) | {MANIFEST}
@@ -106,7 +108,7 @@ def export(revision, date, destination):
                 extracted = temporary / "extracted" / PurePosixPath(row["path"])
                 if digest(extracted.read_bytes()) != row["sha256"]:
                     raise ValueError(f"Extraction hash mismatch: {row['path']}")
-        stem = f"Thesis_Complete_Research_Documentation_{date}"
+        stem = archive_name or f"Thesis_Complete_Research_Documentation_{date}"
         version = 1
         while True:
             name = stem if version == 1 else f"{stem}_v{version}"
@@ -133,7 +135,13 @@ if __name__ == "__main__":
     parser.add_argument("--commit", required=True)
     parser.add_argument("--date", required=True)
     parser.add_argument("--destination", type=Path, required=True)
+    parser.add_argument("--name", help="Archive filename stem without .zip")
+    parser.add_argument("--timestamp", help="Export generation timestamp with timezone")
+    parser.add_argument("--require", action="append", default=[], help="Additional required Markdown path")
     args = parser.parse_args()
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date):
         parser.error("--date must be YYYY-MM-DD")
-    export(args.commit, args.date, args.destination.resolve())
+    if args.name and not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", args.name):
+        parser.error("--name must be a basename without an extension")
+    export(args.commit, args.date, args.destination.resolve(), args.name,
+           required=args.require, timestamp=args.timestamp)
