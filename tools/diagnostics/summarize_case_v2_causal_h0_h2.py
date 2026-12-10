@@ -43,7 +43,11 @@ def summarize(run, out, prepared, replay=None):
     reference = read(prepared / "references.json")
     records, curves, checkpoints, metrics, horizons, motion, pairs = [], [], [], [], [], [], []
     arms, replay_checks, direction, forecast_examples = {}, [], [], []
-    write(out / "git_and_workload_provenance.json", [read(p) for p in sorted(run.glob("*/run.json"))])
+    workload = {p.parent: read(p) for p in sorted(run.glob("*/run.json"))}
+    primary = [path for path, meta in workload.items()
+               if meta.get("teacher_variant", "raw_waveform_ridge") == "raw_waveform_ridge"]
+    followups = [path for path in workload if path not in primary]
+    write(out / "git_and_workload_provenance.json", list(workload.values()))
     write(out / "causal_waveform_correctness.json", read(prepared / "waveform_audit.json"))
     write(out / "teacher_crossfit.json", read(prepared / "teacher_models.json"))
     write(out / "baselines.json", reference)
@@ -61,12 +65,12 @@ def summarize(run, out, prepared, replay=None):
         for seed in config["seeds"]:
             for condition in ("h0", "h2"):
                 name = f"{method}_{condition}_{seed}"
-                candidates = [p for p in sorted(run.glob(f"*/{name}")) if (p / "held_results.json").exists()]
+                candidates = [p / name for p in primary if (p / name / "held_results.json").exists()]
                 meta = {"method": method, "seed": seed, "condition": condition}
                 if len(candidates) > 1:
                     raise ValueError(f"Duplicate completed arm {name}")
                 if not candidates:
-                    partial = list(run.glob(f"*/{name}/epoch_*.json"))
+                    partial = [file for path in primary for file in (path / name).glob("epoch_*.json")]
                     records.append({**meta, "status": "incomplete" if partial else "not measured",
                                     "last_recorded_epoch": max((int(p.stem[-2:]) for p in partial), default=None)})
                     continue
@@ -162,11 +166,15 @@ def summarize(run, out, prepared, replay=None):
                                           "seed_mean_differences": np.mean(differences, axis=1).tolist(),
                                           "paired_group_differences": scores.tolist()})
     table(out / "experiment_matrix.csv", records)
-    table(out / "training_curves.csv", curves)
     table(out / "recognition_metrics.csv", [r for r in metrics if r["task"] == "recognition"])
     table(out / "forecast_level_metrics.csv", [r for r in metrics if r["task"] == "forecast"])
     table(out / "forecast_horizons.csv", horizons)
     table(out / "forecast_change_metrics.csv", motion)
+    clipped_checkpoints, clipped_results = clipped_followup(
+        followups, workload, arms, curves, forecast_examples)
+    write(out / "clipped_teacher_followup.json", clipped_results)
+    write(out / "clipped_teacher_checkpoint_manifest.json", clipped_checkpoints)
+    write(out / "decision_gates.json", assess_gates(pairs, records, clipped_results))
     write(out / "checkpoint_manifest.json", checkpoints)
     write(out / "paired_subject_uncertainty.json", pairs)
     write(out / "stimulus_forecast_errors.json", [
@@ -174,9 +182,92 @@ def summarize(run, out, prepared, replay=None):
         for (m, s, c), held in arms.items() for split, result in held.items()])
     write(out / "prediction_direction_strata.json", direction)
     write(out / "label_free_replay_parity.json", replay_checks)
+    table(out / "training_curves.csv", curves)
     figure(curves, out / "learning_curves.svg")
     example_figure(forecast_examples, run / "predeclared_trajectory_examples.svg")
     return len(checkpoints)
+
+
+def interval(sample):
+    draws = np.random.default_rng(42).choice(sample, (10000, len(sample))).mean(1)
+    return np.quantile(draws, (.025, .975)).tolist()
+
+
+def clipped_followup(paths, workload, arms, curves, examples):
+    checkpoints, comparisons = [], []
+    actual = {}
+    for directory in paths:
+        for path in sorted(directory.glob("b2_h2_*")):
+            if not (path / "held_results.json").exists():
+                continue
+            seed = int(path.name.rsplit("_", 1)[1])
+            selection = read(path / "selection.json")
+            checkpoint = path / "best.pt"
+            if sha(checkpoint) != selection["checkpoint_sha256"] or seed in actual:
+                raise ValueError(f"Clipped teacher checkpoint mismatch: {path}")
+            checkpoints.append({"seed": seed, "path": str(checkpoint),
+                                **selection, "training_provenance": workload[directory]})
+            actual[seed] = read(path / "held_results.json")
+            for file in sorted(path.glob("epoch_*.json")):
+                row = read(file)
+                fit = row["evaluation"]["train"]
+                curves.append(dict(method="b2", condition="h2 clipped", seed=seed, epoch=row["epoch"],
+                                   inner_joint_mse=row["criterion"],
+                                   fit_joint_mse=sum(fit[t][c]["mse"] for t in TASKS[:2] for c in CHANNELS),
+                                   lr=row["lr"], seconds=row["seconds"], updates=len(row["steps"])))
+            examples.append(({"method": "b2", "seed": seed, "condition": "h2 clipped"},
+                             path / "example_private.npz"))
+    for split in ("inner", "confirmation"):
+        for task in TASKS:
+            for channel in CHANNELS:
+                for reference in ("h0", "h2", "zero_history_control"):
+                    differences, levels = [], []
+                    for seed, result in sorted(actual.items()):
+                        paired = arms.get(("b2", seed, reference))
+                        if reference == "zero_history_control":
+                            baseline = result[split][reference]
+                        elif paired:
+                            baseline = paired[split]["metrics"]
+                        else:
+                            continue
+                        model = result[split]["metrics"]
+                        if task not in baseline:
+                            continue
+                        level = model[task][channel]
+                        differences.append(np.asarray(level["anonymous_group_mse"])
+                                           - baseline[task][channel]["anonymous_group_mse"])
+                        levels.append(level)
+                    if differences:
+                        scores = np.mean(differences, axis=0)
+                        comparisons.append({"split": split, "task": task, "channel": channel,
+                                            "reference": reference, "seed_pairs": len(differences),
+                                            "group_mean": float(scores.mean()), "ci95": interval(scores),
+                                            "seed_mean_differences": np.mean(differences, axis=1).tolist(),
+                                            "mean_clipped_h2_mse": float(np.mean([d["mse"] for d in levels]))})
+    return checkpoints, comparisons
+
+
+def assess_gates(pairs, records, clipped):
+    gate = {}
+    for method in sorted({record["method"] for record in records}):
+        scoped = [r for r in pairs if r["method"] == method]
+        checks = {}
+        for task, reference in (
+            ("recognition", "h0"),
+            ("forecast", "h0"),
+            ("forecast", "eda_persistence"),
+            ("forecast", "own_current_persistence"),
+            ("first_future_displacement", "zero_change"),
+            ("terminal_displacement", "zero_change"),
+        ):
+            rows = [r for r in scoped if r["task"] == task and r["comparison"] == f"h2_minus_{reference}"]
+            complete = len(rows) == 4 and all(r["seed_pairs"] == 3 for r in rows)
+            passed = complete and all(r["ci95"][1] < 0 and max(r["seed_mean_differences"]) < 0 for r in rows)
+            checks[f"{task}_versus_{reference}"] = {"complete": complete, "passed": passed}
+        gate[method] = checks
+    return {"rule": "Both channels and held cohorts, every paired seed direction favorable, upper paired 95% bound below zero",
+            "method_gates": gate, "clipped_teacher_result_scope": "exploratory follow-up on previously studied cohorts",
+            "clipped_teacher_comparisons": len(clipped), "sealed_test_accessed": False}
 
 
 def figure(curves, destination):

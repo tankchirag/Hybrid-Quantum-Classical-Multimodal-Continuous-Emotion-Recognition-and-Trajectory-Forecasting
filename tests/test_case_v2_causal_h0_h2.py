@@ -20,20 +20,21 @@ def test_history_uses_previous_tick_and_local_waveform_only():
     np.testing.assert_allclose(original[-1], features[-2] @ coefficients, rtol=1e-6)
 
 
-def test_out_of_subject_history_ignores_scoring_labels():
+@pytest.mark.parametrize("clip_quantiles", (None, (.01, .99)))
+def test_out_of_subject_history_ignores_scoring_labels(clip_quantiles):
     rng = np.random.default_rng(42)
     groups = np.arange(1, 26)
     features = rng.normal(size=(25, 111, 32))
     labels = rng.normal(size=(25, 2))
     config = {"fit": list(range(11, 26)), "inner": list(range(6, 11)),
               "confirmation": list(range(1, 6)), "ridge_alpha": 100}
-    original, _, _, models = crossfit(features, labels, groups, config)
+    original, _, _, models = crossfit(features, labels, groups, config, clip_quantiles=clip_quantiles)
     held_labels = labels.copy()
     held_labels[:10] += 1000
-    changed, _, _, _ = crossfit(features, held_labels, groups, config)
+    changed, _, _, _ = crossfit(features, held_labels, groups, config, clip_quantiles=clip_quantiles)
     np.testing.assert_array_equal(original, changed)
     labels[10:13] += 1000
-    changed, _, _, _ = crossfit(features, labels, groups, config)
+    changed, _, _, _ = crossfit(features, labels, groups, config, clip_quantiles=clip_quantiles)
     np.testing.assert_array_equal(original[10:13], changed[10:13])
     for model in models:
         assert not set(model["fit_groups"]) & set(model["excluded_prediction_groups"])
