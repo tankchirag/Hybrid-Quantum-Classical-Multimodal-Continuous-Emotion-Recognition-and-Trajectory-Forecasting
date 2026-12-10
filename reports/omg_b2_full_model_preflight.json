@@ -1,0 +1,12 @@
+{
+  "audit": "omg_b2_full_model_integration",
+  "timestamp_utc": "2026-12-04T20:26:51.363318+00:00",
+  "config": "/hpc/home/chandrayan/projects/thesis-omg-phase2/configs/omg_b2_full_dev.yaml",
+  "window_dir": "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_native_va_windows_full_dev_candidate_v2",
+  "git_commit": "d18d7537fa22cdf08c9c702cad0b334dd02bd352",
+  "status": "BLOCKED",
+  "error_type": "AssertionError",
+  "error": "Selected batch has no missing observations; cannot test hidden-feature invariance",
+  "traceback": "Traceback (most recent call last):\n  File \"/hpc/home/chandrayan/projects/thesis-omg-phase2/tools/diagnostics/diagnose_omg_b2_integration.py\", line 197, in main\n    report.update(run(args))\n                  ~~~^^^^^^\n  File \"/hpc/home/chandrayan/projects/thesis-omg-phase2/tools/diagnostics/diagnose_omg_b2_integration.py\", line 139, in run\n    raise AssertionError(\n    ...<2 lines>...\n    )\nAssertionError: Selected batch has no missing observations; cannot test hidden-feature invariance\n",
+  "training_approved": false
+}
