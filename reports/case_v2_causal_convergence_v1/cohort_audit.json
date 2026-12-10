@@ -1,0 +1,233 @@
+{
+  "waveform_hashes_verified": 200,
+  "splits": {
+    "fit": {
+      "windows": 2505,
+      "participant_clip_count": 120,
+      "participants": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "distinct_clips": [
+        "amusing-1",
+        "amusing-2",
+        "boring-1",
+        "boring-2",
+        "relaxed-1",
+        "relaxed-2",
+        "scary-1",
+        "scary-2"
+      ],
+      "window_counts_per_participant": {
+        "11": 167,
+        "12": 167,
+        "13": 167,
+        "14": 167,
+        "15": 167,
+        "16": 167,
+        "17": 167,
+        "18": 167,
+        "19": 167,
+        "20": 167,
+        "21": 167,
+        "22": 167,
+        "23": 167,
+        "24": 167,
+        "25": 167
+      },
+      "gap_ms_quantiles": [
+        500.0,
+        2500.0,
+        5000.0,
+        5000.0,
+        5000.0
+      ],
+      "adjacent_input_overlap_quantiles": [
+        0.9166666666666666,
+        0.9166666666666666,
+        0.9166666666666666,
+        0.9583333333333334,
+        0.9916666666666667
+      ],
+      "total_window_seconds": 150300,
+      "union_recording_seconds": 16585.0,
+      "endpoint_fraction_outside_fit_central_98pct": [
+        0.0198769128409847,
+        0.019773785761809715,
+        0.019886892880904856,
+        0.019474384564204923,
+        0.018905522288755822,
+        0.016623419827012643,
+        0.01821024617431803,
+        0.01655688622754491
+      ],
+      "target_mean": [
+        0.0357852429151535,
+        0.09114687144756317
+      ],
+      "target_sd": [
+        0.38829106092453003,
+        0.36758407950401306
+      ],
+      "terminal_abs_change_mean": [
+        0.05837499722838402,
+        0.05475436523556709
+      ]
+    },
+    "inner": {
+      "windows": 160,
+      "participant_clip_count": 40,
+      "participants": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "distinct_clips": [
+        "amusing-1",
+        "amusing-2",
+        "boring-1",
+        "boring-2",
+        "relaxed-1",
+        "relaxed-2",
+        "scary-1",
+        "scary-2"
+      ],
+      "window_counts_per_participant": {
+        "6": 32,
+        "7": 32,
+        "8": 32,
+        "9": 32,
+        "10": 32
+      },
+      "gap_ms_quantiles": [
+        10000.0,
+        20000.0,
+        22500.0,
+        30000.0,
+        40000.0
+      ],
+      "adjacent_input_overlap_quantiles": [
+        0.3333333333333333,
+        0.5,
+        0.625,
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "total_window_seconds": 9600,
+      "union_recording_seconds": 5350.0,
+      "endpoint_fraction_outside_fit_central_98pct": [
+        0.010833333333333334,
+        0.03234375,
+        0.0,
+        0.08328125,
+        0.0,
+        0.09098958333333333,
+        0.05911458333333333,
+        0.19364583333333332
+      ],
+      "target_mean": [
+        0.08117732405662537,
+        0.0012030511861667037
+      ],
+      "target_sd": [
+        0.4024696946144104,
+        0.4065830111503601
+      ],
+      "terminal_abs_change_mean": [
+        0.044892050325870514,
+        0.054325759410858154
+      ]
+    },
+    "confirmation": {
+      "windows": 160,
+      "participant_clip_count": 40,
+      "participants": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "distinct_clips": [
+        "amusing-1",
+        "amusing-2",
+        "boring-1",
+        "boring-2",
+        "relaxed-1",
+        "relaxed-2",
+        "scary-1",
+        "scary-2"
+      ],
+      "window_counts_per_participant": {
+        "1": 32,
+        "2": 32,
+        "3": 32,
+        "4": 32,
+        "5": 32
+      },
+      "gap_ms_quantiles": [
+        10000.0,
+        20000.0,
+        22500.0,
+        30000.0,
+        40000.0
+      ],
+      "adjacent_input_overlap_quantiles": [
+        0.3333333333333333,
+        0.5,
+        0.625,
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "total_window_seconds": 9600,
+      "union_recording_seconds": 5340.0,
+      "endpoint_fraction_outside_fit_central_98pct": [
+        0.029322916666666667,
+        0.06197916666666667,
+        0.09203125,
+        0.6176041666666666,
+        0.046510416666666665,
+        0.01453125,
+        0.134375,
+        0.4461979166666667
+      ],
+      "target_mean": [
+        -0.03026335872709751,
+        0.13287298381328583
+      ],
+      "target_sd": [
+        0.49535638093948364,
+        0.5081545114517212
+      ],
+      "terminal_abs_change_mean": [
+        0.052203524857759476,
+        0.05474547669291496
+      ]
+    }
+  },
+  "channels": [
+    "ecg",
+    "bvp",
+    "gsr",
+    "rsp",
+    "skt",
+    "emg_zygo",
+    "emg_coru",
+    "emg_trap"
+  ]
+}

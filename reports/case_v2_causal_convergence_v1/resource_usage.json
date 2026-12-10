@@ -1,0 +1,56 @@
+{
+  "jobs": [
+    {
+      "job": 14174,
+      "state": "COMPLETED",
+      "elapsed_seconds": 42,
+      "limit_minutes": 10,
+      "gpu": false,
+      "allocated_resources": "billing=2,cpu=2,mem=8G,node=1"
+    },
+    {
+      "job": 14175,
+      "state": "COMPLETED",
+      "elapsed_seconds": 361,
+      "limit_minutes": 35,
+      "gpu": true,
+      "allocated_resources": "billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=18G,node=1"
+    },
+    {
+      "job": 14222,
+      "state": "COMPLETED",
+      "elapsed_seconds": 302,
+      "limit_minutes": 20,
+      "gpu": false,
+      "allocated_resources": "billing=2,cpu=2,mem=8G,node=1"
+    },
+    {
+      "job": 14223,
+      "state": "COMPLETED",
+      "elapsed_seconds": 14,
+      "limit_minutes": 10,
+      "gpu": false,
+      "allocated_resources": "billing=2,cpu=2,mem=8G,node=1"
+    },
+    {
+      "job": 14224,
+      "state": "COMPLETED",
+      "elapsed_seconds": 9,
+      "limit_minutes": 15,
+      "gpu": false,
+      "allocated_resources": "billing=2,cpu=2,mem=8G,node=1"
+    },
+    {
+      "job": 14225,
+      "state": "COMPLETED",
+      "elapsed_seconds": 30,
+      "limit_minutes": 10,
+      "gpu": false,
+      "allocated_resources": "billing=2,cpu=2,mem=8G,node=1"
+    }
+  ],
+  "gpu_elapsed_seconds": 361,
+  "gpu_reserved_minutes": 35,
+  "ceiling_minutes": 180,
+  "research_cpu_tests_passed": 110
+}

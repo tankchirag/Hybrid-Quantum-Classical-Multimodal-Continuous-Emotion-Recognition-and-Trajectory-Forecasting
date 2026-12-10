@@ -1,0 +1,1154 @@
+[
+  {
+    "seed": 42,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.16768527030944824,
+        "first_future_mse": 0.0036800713278353214
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.21872487664222717,
+        "first_future_mse": 0.009591847658157349
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.17407464981079102,
+        "first_future_mse": 7.988719153217971e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.1742595136165619,
+        "first_future_mse": 0.010759664699435234
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.19909891486167908,
+        "first_future_mse": 0.0062537589110434055
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.20768360793590546,
+        "first_future_mse": 5.994085586280562e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.26486796140670776,
+        "first_future_mse": 0.01102504599839449
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.4140802025794983,
+        "first_future_mse": 0.009411951526999474
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.29912906885147095,
+        "first_future_mse": 0.00010855288564926013
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.18535058200359344,
+        "first_future_mse": 0.008755466900765896
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.18029575049877167,
+        "first_future_mse": 0.009823272004723549
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2990933358669281,
+        "first_future_mse": 0.00017566359019838274
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.16768527030944824,
+        "first_future_mse": 0.0036800713278353214
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.21872487664222717,
+        "first_future_mse": 0.009591847658157349
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.17407464981079102,
+        "first_future_mse": 7.988719153217971e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.1742595136165619,
+        "first_future_mse": 0.010759664699435234
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.19909891486167908,
+        "first_future_mse": 0.0062537589110434055
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.20768360793590546,
+        "first_future_mse": 5.994085586280562e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.26486796140670776,
+        "first_future_mse": 0.01102504599839449
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.4140802025794983,
+        "first_future_mse": 0.009411951526999474
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.29912906885147095,
+        "first_future_mse": 0.00010855288564926013
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.18535058200359344,
+        "first_future_mse": 0.008755466900765896
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.18029575049877167,
+        "first_future_mse": 0.009823272004723549
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2990933358669281,
+        "first_future_mse": 0.00017566359019838274
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.16331298649311066,
+        "first_future_mse": 0.0035986038856208324
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.28665030002593994,
+        "first_future_mse": 0.009882749989628792
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.17009350657463074,
+        "first_future_mse": 8.95858756848611e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.21145659685134888,
+        "first_future_mse": 0.01094905100762844
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.17721517384052277,
+        "first_future_mse": 0.006231321953237057
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.2251530885696411,
+        "first_future_mse": 7.488610572181642e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.16069969534873962,
+        "first_future_mse": 0.010912039317190647
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.2915037274360657,
+        "first_future_mse": 0.00960075855255127
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.23709163069725037,
+        "first_future_mse": 0.00011276105942670256
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.12740454077720642,
+        "first_future_mse": 0.00911635160446167
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.15047572553157806,
+        "first_future_mse": 0.009423797950148582
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.27412885427474976,
+        "first_future_mse": 0.00016773412062320858
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.15152569115161896,
+        "first_future_mse": 0.0038340925239026546
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.33158332109451294,
+        "first_future_mse": 0.009373351000249386
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.18826396763324738,
+        "first_future_mse": 6.303656118689105e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.18474081158638,
+        "first_future_mse": 0.01095474325120449
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.2744363248348236,
+        "first_future_mse": 0.006179820280522108
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.3145311772823334,
+        "first_future_mse": 5.3563231631414965e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.39888378977775574,
+        "first_future_mse": 0.011209333315491676
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.5710805058479309,
+        "first_future_mse": 0.009172637015581131
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.5562382340431213,
+        "first_future_mse": 9.418553236173466e-05
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.17890821397304535,
+        "first_future_mse": 0.00902050081640482
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.1897713989019394,
+        "first_future_mse": 0.009413729421794415
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.33669331669807434,
+        "first_future_mse": 0.00014478768571279943
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.17636388540267944,
+        "first_future_mse": 0.004101825878024101
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.23248817026615143,
+        "first_future_mse": 0.008994020521640778
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.1997838169336319,
+        "first_future_mse": 0.00011855905904667452
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.1922743171453476,
+        "first_future_mse": 0.011903702281415462
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.18860335648059845,
+        "first_future_mse": 0.005543773993849754
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.22238142788410187,
+        "first_future_mse": 0.00013677692913915962
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.2745414972305298,
+        "first_future_mse": 0.011763013899326324
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.4886045753955841,
+        "first_future_mse": 0.00874030776321888
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.33136701583862305,
+        "first_future_mse": 0.00015009396884124726
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.1533123403787613,
+        "first_future_mse": 0.009545701555907726
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.1801290065050125,
+        "first_future_mse": 0.008861931972205639
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2869412302970886,
+        "first_future_mse": 0.0001956874766619876
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.17636388540267944,
+        "first_future_mse": 0.004101825878024101
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.23248817026615143,
+        "first_future_mse": 0.008994020521640778
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.1997838169336319,
+        "first_future_mse": 0.00011855905904667452
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.1922743171453476,
+        "first_future_mse": 0.011903702281415462
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.18860335648059845,
+        "first_future_mse": 0.005543773993849754
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.22238142788410187,
+        "first_future_mse": 0.00013677692913915962
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.2745414972305298,
+        "first_future_mse": 0.011763013899326324
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.4886045753955841,
+        "first_future_mse": 0.00874030776321888
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.33136701583862305,
+        "first_future_mse": 0.00015009396884124726
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.1533123403787613,
+        "first_future_mse": 0.009545701555907726
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.1801290065050125,
+        "first_future_mse": 0.008861931972205639
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2869412302970886,
+        "first_future_mse": 0.0001956874766619876
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.30089613795280457,
+        "first_future_mse": 0.004112735390663147
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.2660646140575409,
+        "first_future_mse": 0.008833231404423714
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.236598938703537,
+        "first_future_mse": 8.685639477334917e-05
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.2504972517490387,
+        "first_future_mse": 0.011216677725315094
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.36838996410369873,
+        "first_future_mse": 0.005965002346783876
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.3709249496459961,
+        "first_future_mse": 7.004148937994614e-05
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.26418548822402954,
+        "first_future_mse": 0.011701863259077072
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.347890704870224,
+        "first_future_mse": 0.008709684014320374
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.2849348485469818,
+        "first_future_mse": 0.00011033144983230159
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.12707538902759552,
+        "first_future_mse": 0.009205186739563942
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.2085869163274765,
+        "first_future_mse": 0.009277346543967724
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2918057143688202,
+        "first_future_mse": 0.00015866146713960916
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.38561776280403137,
+        "first_future_mse": 0.004123440943658352
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.3235401213169098,
+        "first_future_mse": 0.008723724633455276
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.3112437427043915,
+        "first_future_mse": 8.266947406809777e-05
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.26440325379371643,
+        "first_future_mse": 0.010820651426911354
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.3757946193218231,
+        "first_future_mse": 0.006182725541293621
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.4643498361110687,
+        "first_future_mse": 5.629844599752687e-05
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.26164451241493225,
+        "first_future_mse": 0.0121178412809968
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.4374137222766876,
+        "first_future_mse": 0.008474333211779594
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.3883902132511139,
+        "first_future_mse": 0.00014294205175247043
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.10744015127420425,
+        "first_future_mse": 0.008812706917524338
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.16868522763252258,
+        "first_future_mse": 0.009614549577236176
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.31544211506843567,
+        "first_future_mse": 0.00016396338469348848
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.18609316647052765,
+        "first_future_mse": 0.004137607291340828
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.265908807516098,
+        "first_future_mse": 0.00876678992062807
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.15327702462673187,
+        "first_future_mse": 7.43839773349464e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "selected",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.20290882885456085,
+        "first_future_mse": 0.010904381051659584
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.18065428733825684,
+        "first_future_mse": 0.006187723483890295
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.219273179769516,
+        "first_future_mse": 5.5087581131374463e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.22408059239387512,
+        "first_future_mse": 0.011797594837844372
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.30704036355018616,
+        "first_future_mse": 0.00867250096052885
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.25198009610176086,
+        "first_future_mse": 9.291545575251803e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "selected",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.13430893421173096,
+        "first_future_mse": 0.00897199846804142
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.1605864316225052,
+        "first_future_mse": 0.009478379040956497
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.29752790927886963,
+        "first_future_mse": 0.00014696287689730525
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.18894334137439728,
+        "first_future_mse": 0.004434801172465086
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.28197145462036133,
+        "first_future_mse": 0.008529586717486382
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.20276260375976562,
+        "first_future_mse": 0.00012137139128753915
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "first_traversal",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.2967228591442108,
+        "first_future_mse": 0.011130120605230331
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.44862082600593567,
+        "first_future_mse": 0.005997687112540007
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.3858391344547272,
+        "first_future_mse": 9.654691530158743e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.21882228553295135,
+        "first_future_mse": 0.012353964149951935
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.3093564510345459,
+        "first_future_mse": 0.008283712901175022
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.19421814382076263,
+        "first_future_mse": 0.00017141900025308132
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "first_traversal",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.1251252442598343,
+        "first_future_mse": 0.00917306262999773
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.20057089626789093,
+        "first_future_mse": 0.009391623549163342
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.390067458152771,
+        "first_future_mse": 0.00018350459868088365
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.18609316647052765,
+        "first_future_mse": 0.004137607291340828
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.265908807516098,
+        "first_future_mse": 0.00876678992062807
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.15327702462673187,
+        "first_future_mse": 7.43839773349464e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "fixed_two",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.20290882885456085,
+        "first_future_mse": 0.010904381051659584
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.18065428733825684,
+        "first_future_mse": 0.006187723483890295
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.219273179769516,
+        "first_future_mse": 5.5087581131374463e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.22408059239387512,
+        "first_future_mse": 0.011797594837844372
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.30704036355018616,
+        "first_future_mse": 0.00867250096052885
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.25198009610176086,
+        "first_future_mse": 9.291545575251803e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "fixed_two",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.13430893421173096,
+        "first_future_mse": 0.00897199846804142
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.1605864316225052,
+        "first_future_mse": 0.009478379040956497
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.29752790927886963,
+        "first_future_mse": 0.00014696287689730525
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 28,
+        "forecast_mse": 0.23603445291519165,
+        "first_future_mse": 0.004107150714844465
+      },
+      "falling": {
+        "n": 40,
+        "forecast_mse": 0.33294716477394104,
+        "first_future_mse": 0.00865535531193018
+      },
+      "stable": {
+        "n": 92,
+        "forecast_mse": 0.21139946579933167,
+        "first_future_mse": 7.20321768312715e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "final",
+    "split": "inner",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 42,
+        "forecast_mse": 0.20997056365013123,
+        "first_future_mse": 0.010784899815917015
+      },
+      "falling": {
+        "n": 42,
+        "forecast_mse": 0.22411243617534637,
+        "first_future_mse": 0.006283220369368792
+      },
+      "stable": {
+        "n": 76,
+        "forecast_mse": 0.2649652063846588,
+        "first_future_mse": 5.365443212212995e-05
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "valence",
+    "strata": {
+      "rising": {
+        "n": 32,
+        "forecast_mse": 0.30578893423080444,
+        "first_future_mse": 0.01196986623108387
+      },
+      "falling": {
+        "n": 37,
+        "forecast_mse": 0.47456029057502747,
+        "first_future_mse": 0.00858380924910307
+      },
+      "stable": {
+        "n": 91,
+        "forecast_mse": 0.38656944036483765,
+        "first_future_mse": 0.00012754517956636846
+      }
+    }
+  },
+  {
+    "seed": 44,
+    "policy": "final",
+    "split": "confirmation",
+    "task": "forecast",
+    "channel": "arousal",
+    "strata": {
+      "rising": {
+        "n": 34,
+        "forecast_mse": 0.11559765785932541,
+        "first_future_mse": 0.00889221578836441
+      },
+      "falling": {
+        "n": 48,
+        "forecast_mse": 0.11939175426959991,
+        "first_future_mse": 0.009527665562927723
+      },
+      "stable": {
+        "n": 78,
+        "forecast_mse": 0.2805393636226654,
+        "first_future_mse": 0.00014897338405717164
+      }
+    }
+  }
+]

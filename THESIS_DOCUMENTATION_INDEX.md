@@ -32,6 +32,10 @@ The complete guarded development matrix compares H0 and cross-fitted H2 for all 
 
 The new development audit counts 31,436 valid cutoffs and compares B2 H0 on 2,505 versus 480 fit windows at matched update count. Broader coverage did not clear the EDA reference. The small-coverage four-method H0/H2 findings remain separate. [Coverage study](docs/research/CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md)
 
+## Guarded CASE-V2 complete-traversal B2
+
+Three seeds completed five true passes through the broader causal pool. The report separates checkpoint-selection effects, group shift, level accuracy and genuine motion. The prior full-coverage and H0/H2 studies remain protocol-specific. [Convergence and selection study](docs/research/CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md)
+
 ## Complete Markdown path inventory
 
 ### Repository root
@@ -112,6 +116,7 @@ The new development audit counts 31,436 valid cutoffs and compares B2 H0 on 2,50
 
 ### docs/research
 
+- [CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md](<docs/research/CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md>)
 - [CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md](<docs/research/CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md>)
 - [CASE_V2_Causal_H0_H2_Decision_Record_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Decision_Record_v1.md>)
 - [CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md>)
@@ -244,3 +249,8 @@ The new development audit counts 31,436 valid cutoffs and compares B2 H0 on 2,50
 
 - [Costed protocol](reports/case_v2_causal_full_coverage_v1/costed_protocol.md)
 - [Reproduction](reports/case_v2_causal_full_coverage_v1/reproduction.md)
+
+### reports/case_v2_causal_convergence_v1
+
+- [Convergence decision](reports/case_v2_causal_convergence_v1/decision.md)
+- [Reproduction](reports/case_v2_causal_convergence_v1/reproduction.md)
