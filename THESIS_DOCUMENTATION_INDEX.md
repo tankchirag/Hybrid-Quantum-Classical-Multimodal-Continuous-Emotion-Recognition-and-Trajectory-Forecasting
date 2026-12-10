@@ -28,6 +28,10 @@ Keep the independent-group unit, channel, seed, timing and comparator with every
 
 The complete guarded development matrix compares H0 and cross-fitted H2 for all four models and three seeds. Past-only waveforms and annotation-free replay passed. Neither condition beat EDA persistence on summed confirmation level error. Read this addendum alongside the December 10 historical status documents. [Causal CASE-V2 study](docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md)
 
+## Guarded CASE-V2 broader coverage
+
+The new development audit counts 31,436 valid cutoffs and compares B2 H0 on 2,505 versus 480 fit windows at matched update count. Broader coverage did not clear the EDA reference. The small-coverage four-method H0/H2 findings remain separate. [Coverage study](docs/research/CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md)
+
 ## Complete Markdown path inventory
 
 ### Repository root
@@ -108,6 +112,7 @@ The complete guarded development matrix compares H0 and cross-fitted H2 for all 
 
 ### docs/research
 
+- [CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md](<docs/research/CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md>)
 - [CASE_V2_Causal_H0_H2_Decision_Record_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Decision_Record_v1.md>)
 - [CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md>)
 - [Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md](<docs/research/Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md>)
@@ -234,3 +239,8 @@ The complete guarded development matrix compares H0 and cross-fitted H2 for all 
 ### reports/case_v2_causal_h0_h2_v1
 
 - [Reproduction and resources](<reports/case_v2_causal_h0_h2_v1/reproduction_and_resources.md>)
+
+### reports/case_v2_causal_full_coverage_v1
+
+- [Costed protocol](reports/case_v2_causal_full_coverage_v1/costed_protocol.md)
+- [Reproduction](reports/case_v2_causal_full_coverage_v1/reproduction.md)

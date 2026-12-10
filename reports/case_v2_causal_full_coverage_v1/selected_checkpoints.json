@@ -1,0 +1,116 @@
+[
+  {
+    "run": "b2_42",
+    "condition": "historical",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h0_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.6811853953768945,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "b09eb2e3cea58480decb81421f2a570beed5547d5fd35b7ed397bb7c2c7c13e5",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760
+  },
+  {
+    "run": "b2_42",
+    "condition": "broad",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/b2_42/broad/best.pt",
+    "epoch": 1,
+    "criterion": 0.7218278232893154,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "c2d344cae584f86ed36b706e5e4250a843078674ae03da5e489178f08683d7a1",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760
+  },
+  {
+    "run": "b2_43",
+    "condition": "historical",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.7661907666901427,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "033e1e19f8a72b66d66078f122af35a536f14495f7de06c2c2038728e7a622bb",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298080768
+  },
+  {
+    "run": "b2_43",
+    "condition": "broad",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/b2_43/broad/best.pt",
+    "epoch": 5,
+    "criterion": 0.688002881276551,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "c0c849bc1de5982652c661d3d0bd1d44e2209c8f6721e801ea65475c5b3ecd84",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760
+  },
+  {
+    "run": "b2_44",
+    "condition": "historical",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_44/best.pt",
+    "epoch": 1,
+    "criterion": 0.6781876684808867,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "68d84c6617999ae22a17d77edc6b3535651d045ece106c813a71d0d0b5ac9db6",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298064384
+  },
+  {
+    "run": "b2_44",
+    "condition": "broad",
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/b2_44/broad/best.pt",
+    "epoch": 1,
+    "criterion": 0.6790286240178115,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "be02b56f22e2924cfa21436f43a210920a06cd3187ae63d6b3675823ea9af229",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760
+  }
+]

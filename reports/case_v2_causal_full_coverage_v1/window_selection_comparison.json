@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "fit": {
+      "candidate_ticks": 35573,
+      "historical": 480,
+      "previous_candidate_grid": 1889,
+      "full": 18890,
+      "broad": 2505
+    },
+    "inner": {
+      "candidate_ticks": 11856,
+      "historical": 160,
+      "previous_candidate_grid": 630,
+      "full": 6296,
+      "broad": 835
+    },
+    "confirmation": {
+      "candidate_ticks": 11857,
+      "historical": 160,
+      "previous_candidate_grid": 626,
+      "full": 6250,
+      "broad": 831
+    }
+  },
+  "historical": "Four evenly spaced eligible positions on five-second stepping, requiring 125 valid frames",
+  "broad": "Five-second grid anchored at each first legal cutoff, plus prior anchors and last legal cutoff",
+  "full": "Every legal 500 ms cutoff with 120 valid history frames and 21 available label ticks",
+  "historical_parity": 800
+}
