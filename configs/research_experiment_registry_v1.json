@@ -600,5 +600,49 @@
     "limits": [
       "Guarded nominal timing and reused development cohorts"
     ]
+  },
+  {
+    "id": "case_causal_convergence_v1",
+    "commit": "b109e8c00355f83ee26d29cc733bf3fd27752a04",
+    "rq": [
+      "RQ2",
+      "RQ3"
+    ],
+    "hypothesis": "Complete traversals and an inner-only rule improve guarded B2 H0",
+    "conclusion": "Full traversal removed partial exposure; no promotion over causal EDA; motion and external generalization remain unverified",
+    "artifacts": {
+      "report": [
+        "docs/research/CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md"
+      ],
+      "code": [
+        "training/case_causal_convergence.py",
+        "tools/diagnostics/case_causal_convergence_results.py",
+        "tools/diagnostics/case_causal_convergence_cohorts.py"
+      ],
+      "config": [
+        "configs/case_causal_convergence_v1.json"
+      ],
+      "launcher": [
+        "slurm/case_causal_convergence.sbatch"
+      ],
+      "tests": [
+        "tests/test_case_causal_convergence.py"
+      ],
+      "metrics": [
+        "reports/case_v2_causal_convergence_v1/experiment_matrix.csv",
+        "reports/case_v2_causal_convergence_v1/paired_comparisons.json"
+      ],
+      "split": [
+        "reports/case_v2_causal_convergence_v1/cohort_audit.json"
+      ],
+      "checkpoint": [
+        "reports/case_v2_causal_convergence_v1/checkpoint_manifest.json"
+      ]
+    },
+    "limits": [
+      "Development-used participants and familiar stimuli",
+      "Nominal playback guard",
+      "B2 H0 only"
+    ]
   }
 ]

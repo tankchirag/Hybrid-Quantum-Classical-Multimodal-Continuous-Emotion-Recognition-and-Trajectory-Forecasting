@@ -1,0 +1,127 @@
+{
+  "held_summed_va_mse": {
+    "historical_480": {
+      "inner": {
+        "recognition": 0.34813287705183027,
+        "forecast": 0.3603884036342303
+      },
+      "confirmation": {
+        "recognition": 0.542616539200147,
+        "forecast": 0.5670463522275289
+      }
+    },
+    "historical_broad_selected": {
+      "inner": {
+        "recognition": 0.34642183606823285,
+        "forecast": 0.3498646115263303
+      },
+      "confirmation": {
+        "recognition": 0.5393924380342165,
+        "forecast": 0.5830500528216362
+      }
+    },
+    "historical_broad_fixed_9": {
+      "inner": {
+        "recognition": 0.37557271122932434,
+        "forecast": 0.40520453701416653
+      },
+      "confirmation": {
+        "recognition": 0.48653598775466284,
+        "forecast": 0.4925489659110705
+      }
+    },
+    "selected": {
+      "inner": {
+        "recognition": 0.3703954376280308,
+        "forecast": 0.39408874958753587
+      },
+      "confirmation": {
+        "recognition": 0.5149007628361384,
+        "forecast": 0.5406339665253957
+      }
+    },
+    "first_traversal": {
+      "inner": {
+        "recognition": 0.44392412627736727,
+        "forecast": 0.46310703456401825
+      },
+      "confirmation": {
+        "recognition": 0.5246942768494288,
+        "forecast": 0.5478968473772208
+      }
+    },
+    "fixed_two": {
+      "inner": {
+        "recognition": 0.4600639472405116,
+        "forecast": 0.46430087437232337
+      },
+      "confirmation": {
+        "recognition": 0.47035845269759496,
+        "forecast": 0.48277425616979597
+      }
+    },
+    "final": {
+      "inner": {
+        "recognition": 0.5659507955114047,
+        "forecast": 0.5631516908605894
+      },
+      "confirmation": {
+        "recognition": 0.6087622418999672,
+        "forecast": 0.6589285512765248
+      }
+    },
+    "eda_persistence": {
+      "inner": {
+        "recognition": 0.2782456959583133,
+        "forecast": 0.2903029239120303
+      },
+      "confirmation": {
+        "recognition": 0.43790945678656035,
+        "forecast": 0.44575996047194666
+      }
+    },
+    "robust_waveform_persistence": {
+      "inner": {
+        "recognition": 0.6453396354023624,
+        "forecast": 0.6511289743747833
+      },
+      "confirmation": {
+        "recognition": 0.47859221111444145,
+        "forecast": 0.48856432838416053
+      }
+    },
+    "train_mean": {
+      "inner": {
+        "recognition": 0.33744203895330427,
+        "forecast": 0.3533598363399506
+      },
+      "confirmation": {
+        "recognition": 0.5097025245428085,
+        "forecast": 0.5233693242073059
+      }
+    }
+  },
+  "selected_gate": {
+    "recognition": false,
+    "forecast": false
+  },
+  "selected_motion_intervals_below_zero": 0,
+  "selected_motion_comparisons": 8,
+  "inner_rebound": {
+    "full_traversal": [
+      0.2554559960961341,
+      0.596347627043724,
+      0.2420510113239288
+    ],
+    "broad_update_blocks": [
+      0.026042756438255377,
+      0.09030614420771599,
+      0.14647382795810693
+    ]
+  },
+  "H2": "not trained",
+  "broader_methods": "B1/B3/QSAL not trained",
+  "sealed_participants_accessed": false,
+  "development_only": true,
+  "nominate_for_independent_neural_evaluation": false
+}

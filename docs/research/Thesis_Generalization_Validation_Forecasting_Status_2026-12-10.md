@@ -1,5 +1,7 @@
 # Thesis generalization, validation and forecasting status
 
+> **CASE-V2 full-traversal addendum.** The three-seed B2 H0 study used five complete passes and inner-only checkpoint selection. Held-person gains were insufficient to displace causal EDA or justify four-method expansion. [Convergence study](CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md)
+
 > **Broader CASE-V2 development addendum.** The 5.22× B2 H0 coverage comparison kept optimizer exposure fixed. EDA remained stronger, so the four-method broad retraining gate was not met. [Coverage study](CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md)
 
 > **Subsequent CASE-V2 study.** The matched guarded waveform H0/H2 matrix is complete for all four wrappers across three seeds. No neural arm cleared the EDA reference or promotion gate. The original status below describes the earlier consolidation snapshot. [Causal CASE-V2 addendum](CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md)

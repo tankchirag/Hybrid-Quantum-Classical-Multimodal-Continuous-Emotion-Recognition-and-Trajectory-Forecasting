@@ -159,7 +159,8 @@ def joint(stats, field):
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
         seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer,
-        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False,fit_rows_for_epoch=None):
+        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False,fit_rows_for_epoch=None,
+        validation_field=None):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
@@ -235,7 +236,7 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
             if not all(np.isfinite(p).all() for p in pred):
                 raise FloatingPointError("Nonfinite split predictions")
             evaluations[name] = metric_fn(pred,truth,groups)
-        field = "mse" if domain=="case" else "group_macro_mse"
+        field = validation_field or ("mse" if domain=="case" else "group_macro_mse")
         if arm=="recognition":
             criterion = sum(evaluations["held"]["recognition"][c][field] for c in ("valence","arousal"))
         elif arm=="forecast_only":
