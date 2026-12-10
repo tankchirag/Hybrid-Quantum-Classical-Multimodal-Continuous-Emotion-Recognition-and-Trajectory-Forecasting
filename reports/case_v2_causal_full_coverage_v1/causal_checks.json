@@ -1,0 +1,386 @@
+[
+  {
+    "participant": 1,
+    "clip": "boring-1",
+    "cutoff_ms": 287000,
+    "removed_future_rows": 2164600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9251041666666666
+  },
+  {
+    "participant": 1,
+    "clip": "boring-1",
+    "cutoff_ms": 325000,
+    "removed_future_rows": 2126600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.92721875
+  },
+  {
+    "participant": 1,
+    "clip": "amusing-1",
+    "cutoff_ms": 525500,
+    "removed_future_rows": 1926100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9234791666666666
+  },
+  {
+    "participant": 1,
+    "clip": "amusing-1",
+    "cutoff_ms": 630500,
+    "removed_future_rows": 1821100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9268229166666667
+  },
+  {
+    "participant": 1,
+    "clip": "relaxed-1",
+    "cutoff_ms": 831000,
+    "removed_future_rows": 1620600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9189520833333333
+  },
+  {
+    "participant": 1,
+    "clip": "relaxed-1",
+    "cutoff_ms": 895500,
+    "removed_future_rows": 1556100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.93035625
+  },
+  {
+    "participant": 1,
+    "clip": "scary-1",
+    "cutoff_ms": 1096000,
+    "removed_future_rows": 1355600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9289645833333333
+  },
+  {
+    "participant": 1,
+    "clip": "scary-1",
+    "cutoff_ms": 1212500,
+    "removed_future_rows": 1239100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9359354166666667
+  },
+  {
+    "participant": 1,
+    "clip": "boring-2",
+    "cutoff_ms": 1413000,
+    "removed_future_rows": 1038600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9247583333333333
+  },
+  {
+    "participant": 1,
+    "clip": "boring-2",
+    "cutoff_ms": 1492500,
+    "removed_future_rows": 959100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.931225
+  },
+  {
+    "participant": 1,
+    "clip": "amusing-2",
+    "cutoff_ms": 1693500,
+    "removed_future_rows": 758100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9324520833333333
+  },
+  {
+    "participant": 1,
+    "clip": "amusing-2",
+    "cutoff_ms": 1786000,
+    "removed_future_rows": 665600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.94090625
+  },
+  {
+    "participant": 1,
+    "clip": "relaxed-2",
+    "cutoff_ms": 1986500,
+    "removed_future_rows": 465100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9268833333333333
+  },
+  {
+    "participant": 1,
+    "clip": "relaxed-2",
+    "cutoff_ms": 2052500,
+    "removed_future_rows": 399100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.92988125
+  },
+  {
+    "participant": 1,
+    "clip": "scary-2",
+    "cutoff_ms": 2253000,
+    "removed_future_rows": 198600,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9351041666666666
+  },
+  {
+    "participant": 1,
+    "clip": "scary-2",
+    "cutoff_ms": 2316500,
+    "removed_future_rows": 135100,
+    "max_difference": 0.0,
+    "varying_fraction": 0.93589375
+  },
+  {
+    "participant": 10,
+    "clip": "scary-2",
+    "cutoff_ms": 287000,
+    "removed_future_rows": 2164702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9461229166666667
+  },
+  {
+    "participant": 10,
+    "clip": "scary-2",
+    "cutoff_ms": 350000,
+    "removed_future_rows": 2101702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.94926875
+  },
+  {
+    "participant": 10,
+    "clip": "relaxed-2",
+    "cutoff_ms": 550500,
+    "removed_future_rows": 1901202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.945775
+  },
+  {
+    "participant": 10,
+    "clip": "relaxed-2",
+    "cutoff_ms": 617000,
+    "removed_future_rows": 1834702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9527895833333333
+  },
+  {
+    "participant": 10,
+    "clip": "boring-2",
+    "cutoff_ms": 817500,
+    "removed_future_rows": 1634202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9466041666666667
+  },
+  {
+    "participant": 10,
+    "clip": "boring-2",
+    "cutoff_ms": 897000,
+    "removed_future_rows": 1554702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9511854166666667
+  },
+  {
+    "participant": 10,
+    "clip": "amusing-2",
+    "cutoff_ms": 1097500,
+    "removed_future_rows": 1354202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9466333333333333
+  },
+  {
+    "participant": 10,
+    "clip": "amusing-2",
+    "cutoff_ms": 1190000,
+    "removed_future_rows": 1261702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9549729166666666
+  },
+  {
+    "participant": 10,
+    "clip": "boring-1",
+    "cutoff_ms": 1390500,
+    "removed_future_rows": 1061202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9414125
+  },
+  {
+    "participant": 10,
+    "clip": "boring-1",
+    "cutoff_ms": 1428500,
+    "removed_future_rows": 1023202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9502875
+  },
+  {
+    "participant": 10,
+    "clip": "amusing-1",
+    "cutoff_ms": 1629000,
+    "removed_future_rows": 822702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9457895833333333
+  },
+  {
+    "participant": 10,
+    "clip": "amusing-1",
+    "cutoff_ms": 1734000,
+    "removed_future_rows": 717702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9430666666666667
+  },
+  {
+    "participant": 10,
+    "clip": "relaxed-1",
+    "cutoff_ms": 1934500,
+    "removed_future_rows": 517202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9503895833333333
+  },
+  {
+    "participant": 10,
+    "clip": "relaxed-1",
+    "cutoff_ms": 1999500,
+    "removed_future_rows": 452202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9526666666666667
+  },
+  {
+    "participant": 10,
+    "clip": "scary-1",
+    "cutoff_ms": 2200000,
+    "removed_future_rows": 251702,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9428458333333334
+  },
+  {
+    "participant": 10,
+    "clip": "scary-1",
+    "cutoff_ms": 2316500,
+    "removed_future_rows": 135202,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9540583333333333
+  },
+  {
+    "participant": 25,
+    "clip": "amusing-1",
+    "cutoff_ms": 287000,
+    "removed_future_rows": 2164601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9410291666666667
+  },
+  {
+    "participant": 25,
+    "clip": "amusing-1",
+    "cutoff_ms": 392000,
+    "removed_future_rows": 2059601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.94268125
+  },
+  {
+    "participant": 25,
+    "clip": "scary-1",
+    "cutoff_ms": 592500,
+    "removed_future_rows": 1859101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9325979166666667
+  },
+  {
+    "participant": 25,
+    "clip": "scary-1",
+    "cutoff_ms": 709000,
+    "removed_future_rows": 1742601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.941075
+  },
+  {
+    "participant": 25,
+    "clip": "relaxed-1",
+    "cutoff_ms": 909500,
+    "removed_future_rows": 1542101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9342375
+  },
+  {
+    "participant": 25,
+    "clip": "relaxed-1",
+    "cutoff_ms": 974000,
+    "removed_future_rows": 1477601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9334645833333334
+  },
+  {
+    "participant": 25,
+    "clip": "boring-1",
+    "cutoff_ms": 1174500,
+    "removed_future_rows": 1277101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.93081875
+  },
+  {
+    "participant": 25,
+    "clip": "boring-1",
+    "cutoff_ms": 1212500,
+    "removed_future_rows": 1239101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.93498125
+  },
+  {
+    "participant": 25,
+    "clip": "amusing-2",
+    "cutoff_ms": 1413000,
+    "removed_future_rows": 1038601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9400604166666666
+  },
+  {
+    "participant": 25,
+    "clip": "amusing-2",
+    "cutoff_ms": 1505500,
+    "removed_future_rows": 946101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9441166666666667
+  },
+  {
+    "participant": 25,
+    "clip": "relaxed-2",
+    "cutoff_ms": 1706000,
+    "removed_future_rows": 745601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9352729166666667
+  },
+  {
+    "participant": 25,
+    "clip": "relaxed-2",
+    "cutoff_ms": 1772500,
+    "removed_future_rows": 679101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9398854166666667
+  },
+  {
+    "participant": 25,
+    "clip": "scary-2",
+    "cutoff_ms": 1973000,
+    "removed_future_rows": 478601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9337333333333333
+  },
+  {
+    "participant": 25,
+    "clip": "scary-2",
+    "cutoff_ms": 2036000,
+    "removed_future_rows": 415601,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9459208333333333
+  },
+  {
+    "participant": 25,
+    "clip": "boring-2",
+    "cutoff_ms": 2236500,
+    "removed_future_rows": 215101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9347208333333333
+  },
+  {
+    "participant": 25,
+    "clip": "boring-2",
+    "cutoff_ms": 2316500,
+    "removed_future_rows": 135101,
+    "max_difference": 0.0,
+    "varying_fraction": 0.9316208333333333
+  }
+]

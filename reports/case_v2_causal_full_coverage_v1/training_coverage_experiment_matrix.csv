@@ -1,0 +1,10 @@
+run,method,seed,epochs,distinct_windows,planned_updates,status
+b2_42,b2,42,9,2505,540,completed
+b2_43,b2,43,9,2505,540,completed
+b2_44,b2,44,9,2505,540,completed
+b1_broad,b1,,,,,not launched after B2 gate
+b3_broad,b3,,,,,not launched after B2 gate
+qsal_broad,qsal,,,,,not launched after B2 gate
+historical_b2_42,b2,42,9,480,540,archived; checkpoint re-evaluated
+historical_b2_43,b2,43,9,480,540,archived; checkpoint re-evaluated
+historical_b2_44,b2,44,9,480,540,archived; checkpoint re-evaluated

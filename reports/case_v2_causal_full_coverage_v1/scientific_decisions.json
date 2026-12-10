@@ -1,0 +1,41 @@
+{
+  "dense_fit_windows": 18890,
+  "broad_fit_windows": 2505,
+  "previous_fit_windows": 480,
+  "completed_b2_seeds": [
+    42,
+    43,
+    44
+  ],
+  "matched_updates": 540,
+  "primary_H0_only": true,
+  "confirmation_mean_mse": {
+    "historical": {
+      "inner": {
+        "recognition": 0.34813287705183027,
+        "forecast": 0.3603884036342303
+      },
+      "confirmation": {
+        "recognition": 0.5426165392001471,
+        "forecast": 0.5670463522275289
+      }
+    },
+    "broad": {
+      "inner": {
+        "recognition": 0.34642183606823285,
+        "forecast": 0.3498646115263303
+      },
+      "confirmation": {
+        "recognition": 0.5393924380342165,
+        "forecast": 0.5830500528216362
+      }
+    }
+  },
+  "broad_B1_B3_QSAL": "not launched after B2 baseline gate",
+  "H2_followup": "teacher only; no new H2 student",
+  "crossed_neural": "not evaluated",
+  "crossed_classical_clips": 8,
+  "sealed_access": false,
+  "promotion": "none",
+  "motion_ci_below_zero_change": 0
+}

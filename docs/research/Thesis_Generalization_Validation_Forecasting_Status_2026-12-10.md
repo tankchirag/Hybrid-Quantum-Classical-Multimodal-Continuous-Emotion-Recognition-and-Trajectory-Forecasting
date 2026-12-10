@@ -1,5 +1,7 @@
 # Thesis generalization, validation and forecasting status
 
+> **Broader CASE-V2 development addendum.** The 5.22× B2 H0 coverage comparison kept optimizer exposure fixed. EDA remained stronger, so the four-method broad retraining gate was not met. [Coverage study](CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md)
+
 > **Subsequent CASE-V2 study.** The matched guarded waveform H0/H2 matrix is complete for all four wrappers across three seeds. No neural arm cleared the EDA reference or promotion gate. The original status below describes the earlier consolidation snapshot. [Causal CASE-V2 addendum](CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md)
 
 10 December 2026. All results below are development evidence. CASE-V1 and legacy V2 are retrospective. Guarded CASE and native OMG use different inputs, targets and held groups, so their MSE values are on different experimental scales.

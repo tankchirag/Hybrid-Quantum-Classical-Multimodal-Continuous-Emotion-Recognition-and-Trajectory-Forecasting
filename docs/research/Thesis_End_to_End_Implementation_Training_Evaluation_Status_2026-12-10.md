@@ -1,5 +1,7 @@
 # Thesis implementation, training and evaluation status
 
+> **Broader CASE-V2 development addendum.** The 5.22× B2 H0 coverage comparison kept optimizer exposure fixed. EDA remained stronger, so the four-method broad retraining gate was not met. [Coverage study](CASE_V2_Causal_Full_Coverage_Generalization_and_Forecasting_v1.md)
+
 > **Subsequent CASE-V2 study.** The matched guarded waveform H0/H2 matrix is complete for all four wrappers across three seeds. No neural arm cleared the EDA reference or promotion gate. The original status below describes the earlier consolidation snapshot. [Causal CASE-V2 addendum](CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md)
 
 10 December 2026. B1, B2, B3 and QSAL are implemented and have each been trained end to end using the shared encoder/tokenizer, temporal Transformer encoder–decoder, recognition and forecast heads, and training/evaluation framework. The controlled experiments provide backward/optimizer and checkpoint reload evidence for all four via completed fits, optimizer coverage and restored selected predictions. Current CPU verification covers imports, adapters, forward and gradient contracts, including active QSAL and finite differences for circuit controls. Production architectures were preserved during integration.
