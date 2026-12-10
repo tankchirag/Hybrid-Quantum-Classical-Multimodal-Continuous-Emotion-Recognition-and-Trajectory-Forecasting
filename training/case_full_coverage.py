@@ -103,7 +103,7 @@ def prepare(raw, historical, out):
                     if not mask.all() or not np.array_equal(prefix, wave[i-119:i+1]):
                         raise ValueError("Removal of all future rows changed input")
                     checks.append(dict(participant=person, clip=clip, cutoff_ms=int(cutoff),
-                                       removed_future_rows=len(daq)-raw_end, max_difference=0.0,
+                                       removed_future_rows=int(len(daq)-raw_end), max_difference=0.0,
                                        varying_fraction=float(np.mean(prefix!=prefix[:,-1:]))))
             full_set = set(full)
             for i,tick in enumerate(ticks):
