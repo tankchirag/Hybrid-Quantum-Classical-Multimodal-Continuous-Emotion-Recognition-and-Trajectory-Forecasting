@@ -159,7 +159,7 @@ def joint(stats, field):
 
 def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,epochs,out,info=None,
         seed=42,deadline=None,*,metric_fn=metrics,model_optimizer_fn=model_optimizer,
-        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False):
+        training_batch_fn=None,auxiliary_loss_fn=None,archive_epoch_weights=False,fit_rows_for_epoch=None):
     out.mkdir()
     torch.manual_seed(seed)
     torch.cuda.reset_peak_memory_stats()
@@ -177,7 +177,8 @@ def fit(domain,method,arm,train,val,fit_rows,inner_rows,fit_groups,val_groups,ep
         steps, diagnostics, activations = [],{},{}
         if epoch:
             model.train()
-            for step,raw in enumerate(batches(train,fit_rows,domain,seed+epoch)):
+            epoch_rows = fit_rows if fit_rows_for_epoch is None else fit_rows_for_epoch(epoch)
+            for step,raw in enumerate(batches(train,epoch_rows,domain,seed+epoch)):
                 if deadline is not None and time.monotonic() > deadline:
                     raise TimeoutError("Per-arm compute budget consumed; completed epochs preserved")
                 batch = to_device(raw,DEVICE)

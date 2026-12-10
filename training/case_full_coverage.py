@@ -144,14 +144,141 @@ def prepare(raw, historical, out):
     write_csv(out/"causal_window_eligibility.csv",ledger)
 
 
+class IndexedWaveforms:
+    def __init__(self, directory, rows):
+        self.rows = rows
+        self.clips = {name: np.load(directory/name, mmap_mode="r") for name in {r[3] for r in rows}}
+
+    def __getitem__(self, index):
+        *_, name, tick, old, broad = self.rows[index]
+        return self.clips[name][tick-119:tick+1]
+
+
+def rotated_pool(pool, seed, width, epoch):
+    """Randomized circular exposure visits all pool rows before repeating."""
+    order = np.random.default_rng(seed).permutation(pool)
+    return order[(np.arange(width) + (epoch-1)*width) % len(order)]
+
+
+def score_checkpoint(path, view, rows, parts, groups, method, seed):
+    model, _, _ = matched.build(seed, "case", method, None, pilot.DEVICE, None)
+    model.load_state_dict(torch.load(path, map_location="cpu", weights_only=True)["model"])
+    results = {}
+    for split in ("inner", "confirmation"):
+        ids = parts[split]
+        prediction, truth = pilot.collect(view, ids, "case", model)
+        stats = matched.research_metrics(prediction, truth, groups[ids])
+        stats["stimulus_forecast_mse"] = {name: np.square(prediction[1][mask]-truth[1][mask]).mean((0,1)).tolist()
+            for name in sorted({rows[i][1] for i in ids})
+            for mask in [np.array([rows[i][1]==name for i in ids])]}
+        results[split] = stats
+    return results
+
+
+def references(view, rows, parts, groups, data, out):
+    ids = np.concatenate(tuple(parts.values()))
+    fit = np.arange(len(parts["fit"]))
+    x = np.stack([history(view.waveforms[i][:,-1,2:3]) for i in ids])
+    descriptors = np.stack([matched.waveform_features(view.waveforms[i],10)[-1] for i in ids])
+    y, f = data["now"][ids], data["future"][ids]
+    group = groups[ids]
+    clips = np.array([rows[i][1] for i in ids])
+    def score(train, held):
+        lower, upper = np.quantile(descriptors[train],(.01,.99),axis=0)
+        clipped = descriptors.clip(lower,upper)
+        ans = {}
+        for name, features in (("eda",x),("robust_waveform",clipped)):
+            now = ridge(features[train],y[train],features[held],group[train],alpha=100.)
+            future = ridge(features[train],f[train],features[held],group[train],alpha=100.)
+            hold = np.broadcast_to(now[:,None],future.shape)
+            for tag, curve in (("direct",future),("persistence",hold)):
+                ans[f"{name}_{tag}"] = matched.research_metrics((now,curve),(y[held],f[held]),group[held])
+        mean = (np.broadcast_to(y[train].mean(0),y[held].shape),
+                np.broadcast_to(f[train].mean(0),f[held].shape))
+        ans["train_mean"] = matched.research_metrics(mean,(y[held],f[held]),group[held])
+        return ans
+    fixed = {}
+    for split,start in (("inner",len(fit)),("confirmation",len(fit)+len(parts["inner"]))):
+        held = np.arange(start,start+len(parts[split]))
+        fixed[split] = score(fit,held)
+    json_out(out/"baselines.json",fixed)
+    crossed = {}
+    held = np.arange(len(fit)+len(parts["inner"]),len(ids))
+    for clip in sorted(MAIN):
+        crossed[clip] = score(fit[clips[fit]!=clip],held[clips[held]==clip])
+    json_out(out/"crossed_baselines.json",crossed)
+
+
+def execute(args):
+    torch.set_num_threads(1)
+    directory = args.prepared
+    prov = json.loads((directory/"provenance.json").read_text())
+    rows = json.loads((directory/"index.json").read_text())
+    with np.load(directory/"labels.npz",allow_pickle=False) as data:
+        labels = dict(data)
+    groups = np.array([row[0] for row in rows])
+    old = np.array([row[-2] for row in rows])
+    broad = np.array([row[-1] for row in rows])
+    parts = {split: np.flatnonzero(np.isin(groups, cohort)&(broad if split=="fit" else old))
+             for split,cohort in prov["splits"].items()}
+    reference_fit = np.flatnonzero(np.isin(groups,prov["splits"]["fit"])&old)
+    view = matched.View(IndexedWaveforms(directory,rows),labels,prov["frozen_scale"],False)
+    if args.stage=="baselines":
+        references(view,rows,parts,groups,labels,args.out)
+        return
+    if not torch.cuda.is_available():
+        raise ValueError("GPU allocation required")
+    deadline = time.monotonic()+args.minutes*60
+    json_out(args.out/"run.json",dict(source_commit=matched.revision(), prepared=str(directory),
+        provenance_sha256=sha(directory/"provenance.json"), fit_pool=len(parts["fit"]),
+        epochs=args.epochs, seed=args.seed, method=args.method, torch=str(torch.__version__),
+        gpu=torch.cuda.get_device_name(0), training_windows_per_epoch=480,
+        scale_source="historical frozen fit-participant scaler", train_curve_reference_windows=len(reference_fit)))
+    if args.reference:
+        old_dir = args.reference
+        ckpt = old_dir/"best.pt"
+        selection = json.loads((old_dir/"selection.json").read_text())
+        if sha(ckpt)!=selection["checkpoint_sha256"]:
+            raise ValueError("Historical checkpoint hash mismatch")
+        json_out(args.out/"historical.json",score_checkpoint(ckpt,view,rows,parts,groups,args.method,args.seed))
+        json_out(args.out/"historical_checkpoint.json",dict(path=str(ckpt),**selection))
+    arm = args.out/"broad"
+    pool = parts["fit"]
+    if len(pool)<480:
+        raise ValueError("Broad pool is smaller than matched exposure")
+    schedule = partial(rotated_pool,pool,args.seed,480)
+    fit_visits = np.concatenate([schedule(epoch) for epoch in range(1,args.epochs+1)])
+    json_out(args.out/"exposure.json",dict(distinct_windows=len(set(map(int,fit_visits))),
+        scheduled_visits=len(fit_visits), planned_optimizer_updates=len(fit_visits)//8,
+        windows_each_epoch=[list(map(int,schedule(ep))) for ep in range(1,args.epochs+1)]))
+    pilot.fit("case",args.method,"direct",view,view,reference_fit,parts["inner"],
+              groups[reference_fit],groups[parts["inner"]],args.epochs,arm,
+              seed=args.seed,deadline=deadline,metric_fn=detailed_metrics,
+              model_optimizer_fn=partial(matched.build,args.seed),fit_rows_for_epoch=schedule)
+    selected = arm/"best.pt"
+    result = json.loads((arm/"selection.json").read_text())
+    if sha(selected)!=result["checkpoint_sha256"]:
+        raise ValueError("New checkpoint hash mismatch")
+    json_out(args.out/"broad_checkpoint.json",dict(path=str(selected),**result))
+    json_out(args.out/"broad.json",score_checkpoint(selected,view,rows,parts,groups,args.method,args.seed))
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("prepare",))
+    parser.add_argument("stage", choices=("prepare","baselines","train"))
     for arg in ("raw","historical","out"):
-        parser.add_argument(f"--{arg}",type=Path,required=True)
+        parser.add_argument(f"--{arg}",type=Path,required=arg=="out")
+    parser.add_argument("--prepared",type=Path)
+    parser.add_argument("--reference",type=Path)
+    parser.add_argument("--seed",type=int,default=42)
+    parser.add_argument("--method",choices=("b1","b2","b3","qsal"),default="b2")
+    parser.add_argument("--epochs",type=int,default=9)
+    parser.add_argument("--minutes",type=float,default=25)
     args = parser.parse_args()
     args.out.mkdir()
-    prepare(args.raw.resolve(strict=True),args.historical,args.out)
+    if args.stage=="prepare":
+        prepare(args.raw.resolve(strict=True),args.historical,args.out)
+    else:
+        execute(args)
 
 
 if __name__ == "__main__":
