@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 42,
+    "updates": 360,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_42/broad/model_06.pt",
+    "epoch": 6,
+    "checkpoint_sha256": "4885a7fc0fa04f101fc5ebbde9d29e48ffcc2106a933fdb11a465d3a47102aae",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 42,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  },
+  {
+    "seed": 42,
+    "updates": 540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_42/broad/model_09.pt",
+    "epoch": 9,
+    "checkpoint_sha256": "1f9179aed98abb34379b55817d14235c606d26071213530693e45fadc43db3c0",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 42,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  },
+  {
+    "seed": 43,
+    "updates": 360,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_43/broad/model_06.pt",
+    "epoch": 6,
+    "checkpoint_sha256": "7967fa48985ccb338cfad65ccf047682c1ae3e23f41deef3837b05d6dcae71c3",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 43,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  },
+  {
+    "seed": 43,
+    "updates": 540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_43/broad/model_09.pt",
+    "epoch": 9,
+    "checkpoint_sha256": "b6a801842c610c214cd4f5005dd3b5cf48117635189480f738ac7775bf509ed3",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 43,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  },
+  {
+    "seed": 44,
+    "updates": 360,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_44/broad/model_06.pt",
+    "epoch": 6,
+    "checkpoint_sha256": "4ddc1e06e73272e3f4885a562e5f8a7a10235280b37cd48e44b6530e0e8e8bff",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 44,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  },
+  {
+    "seed": 44,
+    "updates": 540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/fixed_exposure/b2_44/broad/model_09.pt",
+    "epoch": 9,
+    "checkpoint_sha256": "a27ea788dedc27f5259e73bb3d3235c54a55e8712712ee6887331e01f8c0bfcc",
+    "distinct_windows": 2505,
+    "provenance": {
+      "source_commit": "57641cb734792c3f4120f8dd34a476208c704523",
+      "prepared": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_full_coverage_v1.CKoU32qH/prepared",
+      "provenance_sha256": "0f3dfed0a94613ce27daf52edcabb724db8418958696665399dfbe79cb026ee4",
+      "fit_pool": 2505,
+      "epochs": 9,
+      "seed": 44,
+      "method": "b2",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "training_windows_per_epoch": 480,
+      "scale_source": "historical frozen fit-participant scaler",
+      "train_curve_reference_windows": 480
+    }
+  }
+]

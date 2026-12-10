@@ -20,3 +20,5 @@ Submit fits in order with successful-job dependencies to keep one GPU active. Wa
 ```
 
 The previous study's fixed 480 fit anchors determine sensor scaling, and its 160 inner and 160 confirmation anchors determine scoring keys. The new fit pool broadens coverage without changing evaluation keys or scaling. No source raw data or checkpoint is written by the builder. The machine-readable experiment matrix distinguishes completed, incomplete and unexecuted arms.
+
+For the fixed-exposure diagnostic, repeat the three B2 training commands with fresh output paths under `fixed_exposure/`, omit `--reference`, and add `--fixed-checkpoints 6 9`. Run this on a single GPU allocation serially. Publish the lightweight outputs with `python -m tools.diagnostics.case_full_coverage_fixed --root "$out" --out "$out/published_fixed"` on a CPU worker. Original selected checkpoints and both exposure snapshots are preserved.

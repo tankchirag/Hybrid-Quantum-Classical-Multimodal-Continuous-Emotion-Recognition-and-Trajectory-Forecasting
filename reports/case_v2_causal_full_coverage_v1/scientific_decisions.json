@@ -37,5 +37,33 @@
   "crossed_classical_clips": 8,
   "sealed_access": false,
   "promotion": "none",
-  "motion_ci_below_zero_change": 0
+  "motion_ci_below_zero_change": 0,
+  "fixed_exposure_diagnostic": {
+    "epochs": {
+      "6": {
+        "inner": {
+          "recognition": 0.4114260042707125,
+          "forecast": 0.4394508133331934
+        },
+        "confirmation": {
+          "recognition": 0.5790156642595927,
+          "forecast": 0.6046938712398211
+        }
+      },
+      "9": {
+        "inner": {
+          "recognition": 0.37557271122932434,
+          "forecast": 0.40520453701416653
+        },
+        "confirmation": {
+          "recognition": 0.48653598775466284,
+          "forecast": 0.4925489659110705
+        }
+      }
+    },
+    "windows": 2505,
+    "post_hoc": true,
+    "motion_ci_below_zero_change": 0,
+    "motion_comparisons": 8
+  }
 }
