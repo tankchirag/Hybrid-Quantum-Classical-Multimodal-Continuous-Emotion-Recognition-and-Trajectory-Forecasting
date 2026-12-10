@@ -96,8 +96,6 @@
   "Training, evaluation and diagnostics": [
     "datasets/loaders/collate.py",
     "evaluation/case_trajectory_metrics.py",
-    "evaluation/eval_forecasting.py",
-    "evaluation/eval_recognition.py",
     "evaluation/evaluate_omg_checkpoints.py",
     "tools/audit/audit_omg_optimizer_registration.py",
     "tools/case_causal/acquisition_audit.py",

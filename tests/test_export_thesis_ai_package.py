@@ -79,3 +79,15 @@ def test_full_committed_inventory_if_requested():
         assert package.sha(package.load(entries,row["path"]))==row["sha256"]
     assert len({path.casefold() for path in files})==len(files)
     package.verify_links(files,generated)
+
+
+def test_prior_archive_requires_every_original_hash(tmp_path):
+    import json
+    manifest={"commit":"a"*40,"markdown_documents":1,
+              "files":[{"path":"README.md","sha256":package.sha(b"original\n")}]}
+    path=tmp_path/"prior.zip"
+    with ZipFile(path,"w") as archive:
+        archive.writestr("EXPORT_MANIFEST.json",json.dumps(manifest))
+        archive.writestr("README.md",b"different\n")
+    with pytest.raises(ValueError,match="Prior archive hash failure"):
+        package.read_previous(path)
