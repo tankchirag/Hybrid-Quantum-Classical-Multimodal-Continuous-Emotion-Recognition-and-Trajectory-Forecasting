@@ -162,7 +162,8 @@ def rotated_pool(pool, seed, width, epoch):
 
 def score_checkpoint(path, view, rows, parts, groups, method, seed):
     model, _, _ = matched.build(seed, "case", method, None, pilot.DEVICE, None)
-    model.load_state_dict(torch.load(path, map_location="cpu", weights_only=True)["model"])
+    checkpoint = torch.load(path, map_location="cpu", weights_only=True)
+    model.load_state_dict(checkpoint.get("model", checkpoint))
     results = {}
     for split in ("inner", "confirmation"):
         ids = parts[split]
@@ -254,13 +255,20 @@ def execute(args):
     pilot.fit("case",args.method,"direct",view,view,reference_fit,parts["inner"],
               groups[reference_fit],groups[parts["inner"]],args.epochs,arm,
               seed=args.seed,deadline=deadline,metric_fn=detailed_metrics,
-              model_optimizer_fn=partial(matched.build,args.seed),fit_rows_for_epoch=schedule)
+              model_optimizer_fn=partial(matched.build,args.seed),fit_rows_for_epoch=schedule,
+              archive_epoch_weights=args.fixed_checkpoints)
     selected = arm/"best.pt"
     result = json.loads((arm/"selection.json").read_text())
     if sha(selected)!=result["checkpoint_sha256"]:
         raise ValueError("New checkpoint hash mismatch")
     json_out(args.out/"broad_checkpoint.json",dict(path=str(selected),**result))
     json_out(args.out/"broad.json",score_checkpoint(selected,view,rows,parts,groups,args.method,args.seed))
+    for epoch in args.fixed_checkpoints:
+        weights = arm/f"model_{epoch:02d}.pt"
+        tag = f"fixed_{epoch:02d}"
+        json_out(args.out/f"{tag}_checkpoint.json",dict(path=str(weights),epoch=epoch,
+                 checkpoint_sha256=sha(weights),distinct_windows=len(set(map(int,fit_visits[:480*epoch])))))
+        json_out(args.out/f"{tag}.json",score_checkpoint(weights,view,rows,parts,groups,args.method,args.seed))
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -273,7 +281,10 @@ def main():
     parser.add_argument("--method",choices=("b1","b2","b3","qsal"),default="b2")
     parser.add_argument("--epochs",type=int,default=9)
     parser.add_argument("--minutes",type=float,default=25)
+    parser.add_argument("--fixed-checkpoints", type=int, nargs="+", default=[])
     args = parser.parse_args()
+    if any(epoch < 1 or epoch > args.epochs for epoch in args.fixed_checkpoints):
+        parser.error("--fixed-checkpoints must lie within the completed epoch range")
     args.out.mkdir()
     if args.stage=="prepare":
         prepare(args.raw.resolve(strict=True),args.historical,args.out)
