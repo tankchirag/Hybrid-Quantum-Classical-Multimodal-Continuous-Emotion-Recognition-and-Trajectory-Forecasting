@@ -124,37 +124,43 @@ def summarize(run, out, prepared, replay=None):
         for split in ("inner", "confirmation"):
             for task in TASKS:
                 for ch in CHANNELS:
-                    for comparator in ("h0", "eda_direct_ridge", "eda_persistence",
-                                       "waveform_teacher_persistence", "zero_change", "zero_history_control"):
-                        if ((comparator == "zero_change" and task in TASKS[:2])
-                                or (comparator.endswith("persistence") and task in TASKS[2:])):
-                            continue
-                        differences = []
-                        for a, b in paired:
-                            if task not in b[split]["metrics"]:
+                    common = ("eda_direct_ridge", "eda_persistence", "waveform_teacher_persistence",
+                              "train_mean", "own_current_persistence", "zero_change")
+                    for condition, comparisons in (("h0", common), ("h2", common + ("h0", "zero_history_control"))):
+                        for comparator in comparisons:
+                            if ((comparator == "zero_change" and task in TASKS[:2])
+                                    or (comparator == "own_current_persistence" and task != "forecast")
+                                    or (comparator.endswith("persistence") and task in TASKS[2:])):
                                 continue
-                            h2 = np.array(b[split]["metrics"][task][ch]["anonymous_group_mse"])
-                            if comparator == "h0":
-                                base = a[split]["metrics"][task][ch]["anonymous_group_mse"]
-                            elif comparator == "zero_change":
-                                base = b[split]["metrics"][task][ch]["anonymous_group_zero_mse"]
-                            elif comparator == "zero_history_control":
-                                base = b[split][comparator][task][ch]["anonymous_group_mse"]
-                            else:
-                                if task not in reference[split][comparator]:
+                            differences = []
+                            for h0, h2 in paired:
+                                student = h0 if condition == "h0" else h2
+                                if task not in student[split]["metrics"]:
                                     continue
-                                base = reference[split][comparator][task][ch]["anonymous_group_mse"]
-                            differences.append(h2 - base)
-                        if not differences:
-                            continue
-                        scores = np.mean(differences, axis=0)
-                        draws = np.random.default_rng(42).choice(scores, (10000, len(scores))).mean(1)
-                        pairs.append({"method": method, "split": split, "task": task, "channel": ch,
-                                      "comparison": f"h2_minus_{comparator}", "seed_pairs": len(differences),
-                                      "participants": len(scores), "group_mean": float(scores.mean()),
-                                      "ci95": np.quantile(draws, (.025, .975)).tolist(),
-                                      "seed_mean_differences": np.mean(differences, axis=1).tolist(),
-                                      "paired_group_differences": scores.tolist()})
+                                stats = student[split]["metrics"][task][ch]
+                                if comparator == "h0":
+                                    base = h0[split]["metrics"][task][ch]["anonymous_group_mse"]
+                                elif comparator == "zero_change":
+                                    base = stats["anonymous_group_zero_mse"]
+                                elif comparator == "own_current_persistence":
+                                    base = stats["anonymous_group_hold_mse"]
+                                elif comparator == "zero_history_control":
+                                    base = student[split][comparator][task][ch]["anonymous_group_mse"]
+                                else:
+                                    if task not in reference[split][comparator]:
+                                        continue
+                                    base = reference[split][comparator][task][ch]["anonymous_group_mse"]
+                                differences.append(np.asarray(stats["anonymous_group_mse"]) - base)
+                            if not differences:
+                                continue
+                            scores = np.mean(differences, axis=0)
+                            draws = np.random.default_rng(42).choice(scores, (10000, len(scores))).mean(1)
+                            pairs.append({"method": method, "split": split, "task": task, "channel": ch,
+                                          "comparison": f"{condition}_minus_{comparator}", "seed_pairs": len(differences),
+                                          "participants": len(scores), "group_mean": float(scores.mean()),
+                                          "ci95": np.quantile(draws, (.025, .975)).tolist(),
+                                          "seed_mean_differences": np.mean(differences, axis=1).tolist(),
+                                          "paired_group_differences": scores.tolist()})
     table(out / "experiment_matrix.csv", records)
     table(out / "training_curves.csv", curves)
     table(out / "recognition_metrics.csv", [r for r in metrics if r["task"] == "recognition"])
