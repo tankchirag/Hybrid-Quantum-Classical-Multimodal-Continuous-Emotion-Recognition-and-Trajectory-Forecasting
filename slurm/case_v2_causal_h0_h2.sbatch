@@ -6,6 +6,7 @@
 set -euo pipefail
 umask 077
 cd "${1:?worktree}"
+: "${CASE_WAVEFORM_GIT_SHA:?set from git rev-parse HEAD before submission}"
 export PYTHONPATH="$PWD" PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 export CUBLAS_WORKSPACE_CONFIG=:4096:8
 python_worker="${2:?Python environment}"

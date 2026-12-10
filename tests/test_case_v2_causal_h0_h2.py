@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 import torch
 
 from datasets.loaders.collate import collate
@@ -27,19 +28,24 @@ def test_out_of_subject_history_ignores_scoring_labels():
     config = {"fit": list(range(11, 26)), "inner": list(range(6, 11)),
               "confirmation": list(range(1, 6)), "ridge_alpha": 100}
     original, _, _, models = crossfit(features, labels, groups, config)
-    labels[:13] += 1000
+    held_labels = labels.copy()
+    held_labels[:10] += 1000
+    changed, _, _, _ = crossfit(features, held_labels, groups, config)
+    np.testing.assert_array_equal(original, changed)
+    labels[10:13] += 1000
     changed, _, _, _ = crossfit(features, labels, groups, config)
-    np.testing.assert_array_equal(original[:13], changed[:13])
+    np.testing.assert_array_equal(original[10:13], changed[10:13])
     for model in models:
         assert not set(model["fit_groups"]) & set(model["excluded_prediction_groups"])
 
 
-def test_b2_model_only_reads_waveform_and_predicted_history():
+@pytest.mark.parametrize("method", ("b1", "b2", "b3", "qsal"))
+def test_model_only_reads_waveform_and_predicted_history(method):
     rng = np.random.default_rng(42)
     wave = rng.normal(size=(1, 120, 500, 8)).astype(np.float32)
     data = {"predicted": np.ones((1, 120, 2), np.float32), "now": np.zeros((1, 2), np.float32),
             "future": np.zeros((1, 20, 2), np.float32)}
-    model, _, _ = build(42, "case", "b2", None, torch.device("cpu"), None)
+    model, _, _ = build(42, "case", method, None, torch.device("cpu"), None)
     model.eval()
     h0 = View(wave, data, [np.zeros(8), np.ones(8)], False)
     h2 = View(wave, data, [np.zeros(8), np.ones(8)], True)

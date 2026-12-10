@@ -2,6 +2,7 @@
 import argparse
 from functools import partial
 import json
+import os
 from pathlib import Path
 import subprocess
 import time
@@ -204,6 +205,11 @@ def build(seed, domain, method, batch, device, info):
 
 
 def revision():
+    pinned = os.environ.get("CASE_WAVEFORM_GIT_SHA")
+    if pinned:
+        if len(pinned) != 40 or any(c not in "0123456789abcdef" for c in pinned):
+            raise ValueError("Invalid pinned source revision")
+        return pinned
     return subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
 
 
@@ -247,6 +253,9 @@ def train(args, config):
                     clip = np.array([loaded["keys"][i][1] for i in ids])
                     outcome["clip_forecast_mse"] = {c: np.square(prediction[1][clip==c]-truth[1][clip==c]).mean((0,1)).tolist()
                                                     for c in sorted(set(clip))}
+                    if name == "confirmation":
+                        np.savez(output / "example_private.npz", recognition=prediction[0][0],
+                                 prediction=prediction[1][0], now=truth[0][0], future=truth[1][0])
                     results[name] = outcome
                 json_out(output / "held_results.json", results)
                 del model
