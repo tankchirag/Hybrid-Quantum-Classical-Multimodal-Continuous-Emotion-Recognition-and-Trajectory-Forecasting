@@ -1,0 +1,6 @@
+[
+  {"id":"case_full","manifest":"reports/final_multiseed_comparison_v1/case/checkpoint_manifest.json","root":"/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case","template":"{private_run_identity}/best.pt"},
+  {"id":"omg_full","manifest":"reports/final_multiseed_comparison_v1/omg/checkpoint_manifest.json","root":"/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute","template":"{private_run_identity}/best.pt"},
+  {"id":"case_waveform","manifest":"reports/forecasting_generalization_resolution_v1/checkpoints_and_selected_metrics.json","root":"/hpc/faststorage/chandrayan/experiments/guarded_case_waveform_v1_Ugz5TT/retry","template":"{arm}_{seed}/best.pt"},
+  {"id":"omg_depth","manifest":"reports/focused_generalization_forecasting_v1/trial_manifest.json","collection":"trials","digest_container":"selection","root":"/hpc/faststorage/chandrayan/experiments/focused_generalization_forecasting_v1_Gln4JB/matched_retry","template":"fold_{fold}/depth_{depth}/best.pt"}
+]

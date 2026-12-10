@@ -1,0 +1,170 @@
+{
+  "case_full": [
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b1_direct_42/best.pt",
+      "sha256": "cdd0a3ae25b02f5b84f6c29f76c08dcd41cb016388357cda598db8cffede9eb1",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b2_direct_42/best.pt",
+      "sha256": "f2666675ccc59c095a2361f7b755ee1aab8c2e2e395886cc99b97937a8ee2f41",
+      "epoch": 1
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b3_direct_42/best.pt",
+      "sha256": "99e0ffaaf5a0ff585b4bb96b953d4ebf23d0209ba7e937a5c6c2a22ed1974374",
+      "epoch": 1
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_qsal_direct_42/best.pt",
+      "sha256": "afcd176cd6dd315c17368f5ca82d6f78c94bf44e765eede1c5e53dbad6cf761d",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b1_direct_43/best.pt",
+      "sha256": "33ea5c22adf575d61bfee1802bf30612aaef5baaca2e8a93312eb7198778a724",
+      "epoch": 1
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b2_direct_43/best.pt",
+      "sha256": "42bb1bfe124dbed625b2a2580308378637f771040e4cf5cc4460b0e74135ff38",
+      "epoch": 1
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b3_direct_43/best.pt",
+      "sha256": "e2895ad14a4cb5271d25536de67e0e14aac8a1602e50f17a8edffef038f975a6",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_qsal_direct_43/best.pt",
+      "sha256": "d96fb1cafb6672dd7e4dd2a3289d40431f6991f6347e956ce972667e49d802ac",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b1_direct_44/best.pt",
+      "sha256": "9fb8eb2589a2824aee0c12003ea1e4b721b6fde3ed6643592ac2bdfbc16362b4",
+      "epoch": 1
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b2_direct_44/best.pt",
+      "sha256": "9da93b8acb6fb2e662927b7693ff2c62422e15b5fd0e9bb495e7621a95156ec5",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_b3_direct_44/best.pt",
+      "sha256": "de75d48534fccc3aca4b245479acac28c0ba9bf517dec80175a0f23462303a5f",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/case/case_qsal_direct_44/best.pt",
+      "sha256": "008ba44ab8d5a31b92a9a7ca5c504c5404ce1584e32e01b50af600fdc6428671",
+      "epoch": 1
+    }
+  ],
+  "omg_full": [
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b1_direct_42/best.pt",
+      "sha256": "68e9d1aa047a964412ca98d537b2123c64cad91c2a1ef6c965a57dc01213d132",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b2_direct_42/best.pt",
+      "sha256": "57ca5b66a300673c777db400569d0ef41bead12939b42002c1baa5502b9ba47d",
+      "epoch": 8
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b3_direct_42/best.pt",
+      "sha256": "80ea6715a4890bed5134a71dea47abd83eb046c3f01bc78b9ab4fd175f34e4da",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_qsal_direct_42/best.pt",
+      "sha256": "533219080f85cd5756a2b34a383c9ad4abdf7f45670bb1ec011e2a0464379fb4",
+      "epoch": 4
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b1_direct_43/best.pt",
+      "sha256": "ad9acfdbe99b0984615ca6871ea247b8d2a1843bf42e5be987f1f7468669db29",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b2_direct_43/best.pt",
+      "sha256": "d1e773363049793589a611cc1e3652141aa6d62f53b220a8544b03754b119ab9",
+      "epoch": 4
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b3_direct_43/best.pt",
+      "sha256": "0dc905563d48c6cfe7f0ef66792531cd177873e2e58de047e749b1f5bafa1937",
+      "epoch": 4
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_qsal_direct_43/best.pt",
+      "sha256": "1b499f8b6b6c8a28abb9af6b26f1de9e04db5c500209191607b683005cb0fc37",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b1_direct_44/best.pt",
+      "sha256": "fb09abcf7283681506505e651501cfd126399a23b6e5f7392c0b93838c6de28c",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b2_direct_44/best.pt",
+      "sha256": "68ab861bdb79581b039645a5f8e0d7a22925ace3f554e184ea883697d533e83d",
+      "epoch": 9
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_b3_direct_44/best.pt",
+      "sha256": "39cb54ecdc33bb5b13e48808c95c7e772904aac6e80326cf324f6780a4216a2a",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/final_multiseed_v1_7EJ6Bg/omg_compute/omg_qsal_direct_44/best.pt",
+      "sha256": "63d60d7d8af47e3cbbddb488d7bc46a9687c5720b0585f625755624d56dcb358",
+      "epoch": 3
+    }
+  ],
+  "case_waveform": [
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/guarded_case_waveform_v1_Ugz5TT/retry/endpoint_42/best.pt",
+      "sha256": "cc40b7e507fd44a03310957dc6ec393c0c372ebfdf14a01a3eb4dbbbadb9b87e",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/guarded_case_waveform_v1_Ugz5TT/retry/waveform_42/best.pt",
+      "sha256": "3a256dfb19b6e0961063a7a06e6423285b80b8e1128620a3ba378288ccc83f4c",
+      "epoch": 3
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/guarded_case_waveform_v1_Ugz5TT/retry/endpoint_43/best.pt",
+      "sha256": "18a0130978d9956116cbf21293648143f0589747f4afa9f95c7eaca3ec9be08a",
+      "epoch": 2
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/guarded_case_waveform_v1_Ugz5TT/retry/waveform_43/best.pt",
+      "sha256": "e0c7afb3cc70adec6cb77c405aa4e9f9e22b70269f3c7511940dc19b58cba622",
+      "epoch": 2
+    }
+  ],
+  "omg_depth": [
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/focused_generalization_forecasting_v1_Gln4JB/matched_retry/fold_1/depth_4/best.pt",
+      "sha256": "2af7d6ec3b607781b05441796faf416bfcd9805d32e83217a85b0bf398c893cb",
+      "epoch": 7
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/focused_generalization_forecasting_v1_Gln4JB/matched_retry/fold_1/depth_1/best.pt",
+      "sha256": "5792b3e1cd724cc53b1bc4c0fbd014bb180ceedc1f5e3044208c09dc8ce8cd45",
+      "epoch": 9
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/focused_generalization_forecasting_v1_Gln4JB/matched_retry/fold_2/depth_4/best.pt",
+      "sha256": "653514480c5cb419e59f62a8b340c530a78f0c055be1d88b7bcc81ac5be8009d",
+      "epoch": 9
+    },
+    {
+      "path": "/hpc/faststorage/chandrayan/experiments/focused_generalization_forecasting_v1_Gln4JB/matched_retry/fold_2/depth_1/best.pt",
+      "sha256": "090fe608979d1a30e9a0f6e3d6311713376bb3d6161cec587d928d94ca5e16e9",
+      "epoch": 6
+    }
+  ]
+}

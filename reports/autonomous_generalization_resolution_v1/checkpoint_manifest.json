@@ -1,0 +1,104 @@
+{
+  "reference_42": {
+    "selected": {
+      "epoch": 6,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_42/model_06.pt",
+      "sha256": "ef783d1988580bd308109166676317372f051f6a40bd9cec59009979b4b3fa75"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_42/model_09.pt",
+      "sha256": "5400f63b26534265eb47131784b17eee00f0b3052dc687634c3273be29360a96"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_42/model_03.pt",
+      "sha256": "79d812f8008b2cb42ddc3fcc49f584d068a932758cf0f3bebd9066dbc6e96a18"
+    }
+  },
+  "winsor_42": {
+    "selected": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_42/model_03.pt",
+      "sha256": "979ac5f222cf2b3bd0022e5dc505bc98094e7317f4328c2c593176464d60f1dc"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_42/model_09.pt",
+      "sha256": "70230c1068fe6f53dbdff7cbc363ac94bb81144a8fad6629fb3d3990633dcb9f"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_42/model_03.pt",
+      "sha256": "979ac5f222cf2b3bd0022e5dc505bc98094e7317f4328c2c593176464d60f1dc"
+    }
+  },
+  "eda_42": {
+    "selected": {
+      "epoch": 6,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_42/model_06.pt",
+      "sha256": "35c91b088a8f03dc642c82dd116574e4a29749b0e7c2a835d67dcf6534d3cf18"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_42/model_09.pt",
+      "sha256": "9b31e24296a879486bc56d4f06280554dc4336331f65281b2b7e0dcf4c35b701"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_42/model_03.pt",
+      "sha256": "6236296560fe4cae132e07591fd6ee81c11b376748a46a4a346d473dba00d749"
+    }
+  },
+  "reference_43": {
+    "selected": {
+      "epoch": 5,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_43/model_05.pt",
+      "sha256": "9bdba12fddb43297749b63abc6661db3c20ef59a9a9293f222e3d698e6dbf812"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_43/model_09.pt",
+      "sha256": "092039c8de336461abb5e16e4de7ed5e0ce2a373550376ab4c818466e3ba7cad"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/reference_43/model_03.pt",
+      "sha256": "265744eb47824fadcd6d2128427ec1a4187d9699bf508e69c89bbe0de5b55601"
+    }
+  },
+  "winsor_43": {
+    "selected": {
+      "epoch": 5,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_43/model_05.pt",
+      "sha256": "d79461bb19a9860f2e0f4beccce371ee3460aa8a2c2fbc1802bc0be668e2e039"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_43/model_09.pt",
+      "sha256": "a67cd2e576b67364bf455166f03455b39a9975ea348e6c3dae3fa6de141556d8"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/winsor_43/model_03.pt",
+      "sha256": "b59bff22b569c458574a28e27748287376d0172a3e3a1efd3aa341385e58cde6"
+    }
+  },
+  "eda_43": {
+    "selected": {
+      "epoch": 5,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_43/model_05.pt",
+      "sha256": "fdfc30e24bc52f62eb0eea38d59b3bdd3c4d86979d6a4947e6695235bb1473ff"
+    },
+    "final": {
+      "epoch": 9,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_43/model_09.pt",
+      "sha256": "67b9bdffc11612efdee82fbf8e7d32c76f42ecf9ada4dd90f6d6e95e1ad1b64e"
+    },
+    "short": {
+      "epoch": 3,
+      "path": "/hpc/faststorage/chandrayan/autonomous_case_resolution.s2ay0UmT/study/eda_43/model_03.pt",
+      "sha256": "62a2bd29ce1bdd69da607915a197b4c13587f5d38fa7eca4f877fc85acdba37d"
+    }
+  }
+}

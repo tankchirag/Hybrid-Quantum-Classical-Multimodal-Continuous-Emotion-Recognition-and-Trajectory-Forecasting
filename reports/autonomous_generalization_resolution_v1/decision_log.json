@@ -1,0 +1,12 @@
+{
+  "date":"2026-12-10",
+  "decisions":[
+    {"stage":"A","hypothesis":"Recent experiments lack reusable implementation or binary provenance","experiment":"Audit pinned tracked files and recover scheduler roots","observation":"Main recent programs have tracked study modules. Older public manifests lacked absolute paths; 32 private files matched existing digests.","next":"Maintain registry and explicit historical environment/command gaps"},
+    {"stage":"B","hypothesis":"Short exposure explains low joint B2 levels","experiment":"Same fixed guarded reference trained through epoch 9","observation":"Selected epochs 5/6 reduce inner error but confirmation direction varies and epoch-9 validation rebounds.","next":"Retain held-group checkpoint selection"},
+    {"stage":"C-E","hypothesis":"Out-of-range inputs or the modality set explain EDA baseline advantage","experiment":"Fixed fit-quantile clipping, EDA-only B2 and matched linear controls","observation":"Linear clipping stabilizes huge extrapolation. Neural winsor fails; EDA-only stabilizes curves and removes some confirmation error, but fails joint and baseline gates.","next":"Retain diagnostic only; avoid cross-wrapper expansion"},
+    {"stage":"F","hypothesis":"EDA movement persists beyond zero change across unseen clips","experiment":"Crossed clip and participant ridge shape, fixed alpha","observation":"Valence improved in three crossed cells but reversed in one, with arousal often worse.","next":"No reproducible multichannel motion claim"},
+    {"stage":"G-H","decision":"No production promotion or renewed quantum sweep; consolidate thesis evidence and protect future independent cohorts"}
+  ],
+  "sealed_data_used":false,
+  "tests_passed":73
+}

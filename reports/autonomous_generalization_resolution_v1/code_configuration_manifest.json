@@ -1,0 +1,19 @@
+{
+  "source_base": "88c8bc51938d1803f0be1ff625618c92b71efd4d",
+  "integration_reference": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "publication": "Commit adding this manifest",
+  "files_sha256": {
+    "configs/autonomous_case_resolution_v1.json": "e7dbde3e44b1af8d54e03d33a0d3869409b11d74eb1c4e13f3b8b3399a44ac9f",
+    "configs/case_eda_motion_transfer_v1.json": "c7df6ec9946c97c9623c3de40a59ae64945131963f1a429b25bff8e3c6f953a5",
+    "configs/research_checkpoint_recovery_v1.json": "ea0a382faf068c7d123e359d940aa49e4099a4cbc94c40eb0cff2319625161c5",
+    "configs/research_experiment_registry_v1.json": "b0484c8ff69bd57a5cf405b7e379bbe2c232ca99e00efb8c5ee9ffccb4ff0987",
+    "slurm/autonomous_case_resolution.sbatch": "5fc0941fbfe5efeadd8992fa67791f778d13ef3235f9585af245061aab573aa1",
+    "slurm/case_eda_motion_transfer.sbatch": "98f9186e3876a3b0cd95b332b55a0929ebb06528960676238040429b2cb61d1d",
+    "slurm/research_checkpoint_recovery.sbatch": "9b471db95ea21755be674a15c6663bd07a6f2cd96c5d8f427cfcaa6b3beff542",
+    "tests/test_autonomous_case_resolution.py": "eee83a1f5ef8c0ada60a5128e755474ab437c8cf8894d5b4d5bee90b2fe90eaf",
+    "tools/diagnostics/assemble_autonomous_case_resolution.py": "bc8f0ae518cd8051e486ddec60bd85f4805b5e429d403fee02479ad64083149d",
+    "tools/diagnostics/audit_research_registry.py": "36980e44165615ac6cedb6a737fa169fafc47a40983b5fa83584e70d73eb7f73",
+    "tools/diagnostics/case_eda_motion_transfer.py": "9a8266a280bbae9808edb132d65111a348344cdfcfe4612a1978115d9a5b3d09",
+    "training/autonomous_case_resolution.py": "a28bc3e50924dba550262c3d3594d5bc8bdcf2e115f7b923c7c1192fc623043b"
+  }
+}
