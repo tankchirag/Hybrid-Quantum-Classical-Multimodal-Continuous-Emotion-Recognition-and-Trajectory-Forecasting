@@ -1,0 +1,13 @@
+# Master index
+
+| Question | Read first |
+|---|---|
+| What were the original hypotheses and research plan? | [Exposé](<research_docs/docs/research/Original_Thesis_Expose_Text.md>) · [Roadmap](<research_docs/docs/roadmap/thesis_roadmap_plan.md>) |
+| How do the four models differ? | [Architecture](<PROJECT_ARCHITECTURE.md>) · [Framework implementation map](<PROJECT_DIRECTORY_TREE.md>) |
+| How do CASE physiology and annotations enter the system? | [Pipeline guide](<IMPLEMENTATION_PIPELINE_GUIDE.md>) · [CASE timing and history](<implementation_guides/CASE_CAUSAL_AND_HISTORY.md>) |
+| How are OMG inputs and targets constructed? | [OMG guide](<implementation_guides/OMG_NATIVE_AND_RECONSTRUCTION.md>) · [Native versus reconstructed target study](<research_docs/docs/research/OMG_Target_Reconstruction_PCHIP_and_Quantum_Controlled_Experiments_v1.md>) |
+| How are optimization, validation and evaluation implemented? | [Trainer](<source_code/training/convergence_pilot.py.md>) · [Scoring](<source_code/training/final_multiseed.py.md>) · [Full-traversal experiment](<research_docs/docs/research/CASE_V2_Causal_Training_Convergence_and_Checkpoint_Selection_v1.md>) |
+| What can we claim about generalization, genuine change and quantum fusion? | [Scientific status](<SCIENTIFIC_STATUS_AND_LIMITATIONS.md>) · [Quantum attribution](<research_docs/docs/research/Training_Generalization_Forecasting_and_Quantum_Attribution_v1.md>) |
+| Where do I find an exact file or configuration? | [Source and configuration index](<SOURCE_CODE_INDEX.md>) · [Research document index](<RESEARCH_DOCUMENT_INDEX.md>) · [Source hashes](<manifests/source_file_manifest.md>) |
+
+For methods, read the implementation alongside its configuration and dataset contract. For results, read the experiment report first and cite its split, group count, channel, metric and comparator. Preserve the differences between retrospective CASE, guarded CASE, and native or reconstructed OMG targets. Code demonstrates what an implementation does. A completed experiment and its held-group evaluation determine which conclusions are supported.

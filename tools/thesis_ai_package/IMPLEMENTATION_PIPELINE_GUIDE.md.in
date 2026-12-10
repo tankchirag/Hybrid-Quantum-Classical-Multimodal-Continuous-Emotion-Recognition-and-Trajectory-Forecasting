@@ -1,0 +1,17 @@
+# Implementation pipeline guide
+
+## CASE Phase 1
+
+1. Read the author recordings and metadata, calibrate physiological channels and reconstruct nominal stimulus boundaries. Keep historical scalar CASE-V1 and 1 kHz CASE-V2 waveforms separate from guarded past-only export. [Loader](<source_code/datasets/loaders/case_loader.py.md>) · [Author processing](<source_code/datasets/preprocessing/case_author_pipeline.py.md>) · [Legacy interpolation](<source_code/datasets/preprocessing/case_interpolator.py.md>) · [Historical waveform builder](<source_code/tools/case_v2/build.py.md>)
+2. Apply the guarded support rule, select complete 500 ms frames and build subject-disjoint windows. The guarded waveform protocol uses 120 history frames and 20 future targets, corresponding to 60 and 10 seconds at 2 Hz. [Guarded builder](<source_code/training/case_guarded_waveform.py.md>) · [Indexed coverage](<source_code/training/case_full_coverage.py.md>) · [Subject splitter](<source_code/datasets/splits/subject_splitter.py.md>) · [Timing and history](<implementation_guides/CASE_CAUSAL_AND_HISTORY.md>)
+3. Adapt the batch, encode each channel and fuse modalities using one of the four wrappers. The temporal core feeds separate VA recognition and forecast heads. [Adapter](<source_code/datasets/adapters/case_training_adapter.py.md>) · [Architecture guide](<PROJECT_ARCHITECTURE.md>) · [Recognition](<source_code/models/heads/recognition_head.py.md>) · [Forecast](<source_code/models/heads/forecasting_head.py.md>)
+
+## OMG Phase 2
+
+Canonical media and transcript records are joined to offline audiovisual/text features. Native VA is tied to supported utterance intervals. A PCHIP target protocol provides separate reconstruction evidence. The grouped development adapter carries modality and annotation masks into the shared framework. Window lengths are protocol-specific and should be obtained from the relevant configuration. [Feature cache](<source_code/tools/preprocessing/build_omg_feature_cache.py.md>) · [Native windows](<source_code/tools/preprocessing/build_omg_native_va_windows.py.md>) · [OMG batch adapter](<source_code/datasets/adapters/omg_training_batch.py.md>) · [OMG guide](<implementation_guides/OMG_NATIVE_AND_RECONSTRUCTION.md>)
+
+## Training and evaluation
+
+The shared runners build wrappers and optimizers, check trainable registration, apply recognition and forecasting regression losses, score held groups and save checkpoints. Historical CASE experiments and native OMG have distinct scopes and aggregation rules. Use the experiment’s run record for cohort and checkpoint policy. [Base trainer](<source_code/training/base_training_script.py.md>) · [Research trainer](<source_code/training/convergence_pilot.py.md>) · [Optimizer check](<source_code/training/omg_optimizer_safety.py.md>) · [Losses](<source_code/training/losses.py.md>) · [Metrics](<source_code/training/metrics.py.md>)
+
+Report current recognition, future absolute VA, and future changes separately. Compare against compatible training mean, ridge, predicted-current persistence and zero change. Interpret pooled scores and participant/source macro scores on their own terms. [Detailed scoring](<source_code/training/final_multiseed.py.md>) · [Trajectory metrics](<source_code/evaluation/case_trajectory_metrics.py.md>) · [Controlled multiseed study](<research_docs/docs/research/Controlled_Multiseed_B1_B2_B3_QSAL_Comparison_v1.md>)

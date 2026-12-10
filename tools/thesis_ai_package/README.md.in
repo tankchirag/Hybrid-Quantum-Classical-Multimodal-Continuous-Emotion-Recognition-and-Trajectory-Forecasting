@@ -1,0 +1,7 @@
+# Thesis AI research package
+
+Hybrid Quantum–Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting.
+
+Start with the [master index](<MASTER_INDEX.md>). Load only the documents relevant to the thesis section you are writing. Every code entry presents the full tracked file with its repository path, commit and original checksum. Cite original Git paths and experiments in the thesis. [Source index](<SOURCE_CODE_INDEX.md>) · [Archive verification](<manifests/verification.md>)
+
+The research section preserves original Markdown, including historical interpretations and references to external metrics or HPC artifacts. The scope of each claim remains the scope of its experiment. Use the generated index for links that resolve entirely inside this package. [Research index](<RESEARCH_DOCUMENT_INDEX.md>) · [Exclusions](<manifests/omitted_files_summary.md>)
