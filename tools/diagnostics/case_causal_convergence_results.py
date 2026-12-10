@@ -102,6 +102,17 @@ def summarize(run, previous, prepared, out):
                     historical_broad_selected=read(prior_dir/"broad.json"),
                     historical_broad_fixed_9=read(prior_fixed/"fixed_09.json"))
         predictions = {tag:read(run/"evaluation"/f"{seed}_{tag}.json") for tag in lock["snapshots"]}
+        diagnostics = {}
+        for tag, record in lock["snapshots"].items():
+            diagnostics[record["epoch"]] = {
+                split:float(participant_joint(predictions[tag][split]).mean())
+                for split in ("inner","confirmation")
+            }
+        audit[-1]["locked_snapshot_joint_mse"] = diagnostics
+        audit[-1]["confirmation_rank_of_inner_choice"] = (
+            sorted(diagnostics,key=lambda epoch:(diagnostics[epoch]["confirmation"],epoch))
+            .index(lock["selection"]["epoch"])+1
+        )
         for policy, splits in predictions.items():
             for split, tasks in splits.items():
                 for stimulus,scores in tasks["stimulus_forecast_mse"].items():
@@ -122,6 +133,9 @@ def summarize(run, previous, prepared, out):
                         err = np.asarray(stats["anonymous_group_mse"])
                         comparisons = {name:group[split][task][channel]["anonymous_group_mse"] for name,group in refs.items()
                                        if task in group[split]}
+                        for alternative, scores in predictions.items():
+                            if lock["snapshots"][alternative]["epoch"] != lock["snapshots"][policy]["epoch"]:
+                                comparisons[f"same_fit_{alternative}"] = scores[split][task][channel]["anonymous_group_mse"]
                         for tag,key in (("own_persistence","anonymous_group_hold_mse"),
                                         ("zero_change","anonymous_group_zero_mse")):
                             if key in stats:
