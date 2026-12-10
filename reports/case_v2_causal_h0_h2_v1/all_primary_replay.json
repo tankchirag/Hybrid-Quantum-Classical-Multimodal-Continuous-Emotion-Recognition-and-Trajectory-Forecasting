@@ -1,0 +1,314 @@
+[
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "b09eb2e3cea58480decb81421f2a570beed5547d5fd35b7ed397bb7c2c7c13e5",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "aa7a311f3bd9f1a489a0229e10e4b4fdc4d2a9b94545658c1590b76b7b3627f9",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 42,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "a6556c1ee72d2697f2d49af3e75207070cd96a6cc801d7fdb8d642899593c0ce",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 43,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "b91a85230acf6bdb6845ee02f121719138f09e7e333ea05b1e1ed9ca00274467",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 44,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "2c5922ca2ea92d93965e80ca77c4f747927e9aa7d913f2089f902256a5184475",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 42,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "670b98cfebbcff3c428588968830c3fe7810e95eaa19901de0a8f48a9180fcdd",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 43,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "7440b2f09420b24279be2a9e8f46b1058f8378dd6ccd113d3207970ace459671",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b1",
+    "seed": 44,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "43985affb988967beac409d271d3fd3f2766e0622e360c1b388755899272d224",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b2",
+    "seed": 43,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "033e1e19f8a72b66d66078f122af35a536f14495f7de06c2c2038728e7a622bb",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b2",
+    "seed": 44,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "68d84c6617999ae22a17d77edc6b3535651d045ece106c813a71d0d0b5ac9db6",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b2",
+    "seed": 43,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "90d2b539d0a600889a07c4af97d15137b5b5812e7cf1dc7a2076c592890ac521",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b2",
+    "seed": 44,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "a1ff1e399f51ec6ce7293ce76c8c8290489cd03d3877eb551133bd88f5accaba",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 42,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "ec1eb077fbfe82bf03e758f8a7541ef148805d6cc6310ad67db4e8c3bf8fdb09",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 43,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "fa4ec70e837c7794a802be79eaa1c95f8048d776b54e412a054c702cc7d4977f",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 44,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "e7ffd195bcb83124d2eed7aefe90371e561a9416fcee3041ae4ed60b979ceb79",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 42,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "93e5d2a082707f55091594e03a103fb517880debbd1c88711fa7f2c6d76ca40b",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 43,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "93f9d411ff9150ec94370e737cf122871a6c3a4735b58ad2acd96f054b435249",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "b3",
+    "seed": 44,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "79087d00145c406a40936ffec9222bd017b5a597eccd3e5b94e78ee6487e65b0",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 42,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "03370bf849b033b8a5e058ea06feeff91260029dd4ebba351db182d7eda39aee",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 43,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "d27d9d19fc68a93708784d6ea30635a9345c4deb1f6f383905b9ecb3c70f7053",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 44,
+    "condition": "h0",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "31a1abc93397bee94a93380292885d394764552f80a94c81998975fc7d20566b",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 42,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "bd8885ac806b28bd5eab5a4196081dd5f5f1384b7040a596d577a9e86a71b71a",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 43,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "998f8c989fbcfdcbfff2edf19a182fb0c6bb8067ac242adb28a7642641ae17ab",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  },
+  {
+    "method": "qsal",
+    "seed": 44,
+    "condition": "h2",
+    "teacher_variant": "raw_waveform_ridge",
+    "checkpoint_sha256": "c709e74f04d34cc09cf66ad76f54e3292f2cb1530096321501c4dce3645408b4",
+    "max_absolute_error": [
+      0.0,
+      0.0
+    ],
+    "test_window": "first confirmation row",
+    "replay_requires_annotations": false
+  }
+]

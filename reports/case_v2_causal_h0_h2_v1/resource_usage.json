@@ -1,0 +1,14 @@
+{
+  "gpu_ceiling_seconds": 10800,
+  "gpu_elapsed_seconds": 3745,
+  "submitted_gpu_limit_seconds": 8700,
+  "gpu_jobs": [
+    {"job": 13851, "elapsed_seconds": 154, "gpu_count": 1, "state": "COMPLETED"},
+    {"job": 13853, "elapsed_seconds": 3353, "gpu_count": 1, "state": "COMPLETED"},
+    {"job": 13857, "elapsed_seconds": 238, "gpu_count": 1, "state": "COMPLETED"}
+  ],
+  "primary_fits": 24, "secondary_fits": 3, "epochs_per_fit": 9, "updates_per_fit": 540,
+  "all_primary_replay_job": 13860,
+  "focused_cpu_tests_job": 13858,
+  "sealed_access": false
+}

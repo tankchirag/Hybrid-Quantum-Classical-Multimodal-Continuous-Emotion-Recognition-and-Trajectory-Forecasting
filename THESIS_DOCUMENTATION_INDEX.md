@@ -24,6 +24,10 @@ This thesis evaluates classical attention (B1), projected concatenation (B2), pa
 
 Keep the independent-group unit, channel, seed, timing and comparator with every number. CASE subjects 26–30 and official independent OMG evaluation are outside the evidence summarized here. The archived reports preserve the questions and results of their own experiments, including early interpretations and unsuccessful interventions.
 
+## CASE-V2 causal waveform addendum
+
+The complete guarded development matrix compares H0 and cross-fitted H2 for all four models and three seeds. Past-only waveforms and annotation-free replay passed. Neither condition beat EDA persistence on summed confirmation level error. Read this addendum alongside the December 10 historical status documents. [Causal CASE-V2 study](docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md)
+
 ## Complete Markdown path inventory
 
 ### Repository root
@@ -104,6 +108,8 @@ Keep the independent-group unit, channel, seed, timing and comparator with every
 
 ### docs/research
 
+- [CASE_V2_Causal_H0_H2_Decision_Record_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Decision_Record_v1.md>)
+- [CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md](<docs/research/CASE_V2_Causal_H0_H2_Four_Method_Recognition_Forecasting_v1.md>)
 - [Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md](<docs/research/Autonomous_Generalization_Validation_and_Forecasting_Resolution_v1.md>)
 - [Autonomous_Performance_Bottleneck_Investigation_v1.md](<docs/research/Autonomous_Performance_Bottleneck_Investigation_v1.md>)
 - [CASE_B2_Generalisation_Investigation_End_to_End_2026-12-06.md](<docs/research/CASE_B2_Generalisation_Investigation_End_to_End_2026-12-06.md>)
@@ -224,3 +230,7 @@ Keep the independent-group unit, channel, seed, timing and comparator with every
 - [qsal_mermaid.md](<trace_reports/qsal/qsal_mermaid.md>)
 - [qsal_runtime_mermaid.md](<trace_reports/qsal/qsal_runtime_mermaid.md>)
 - [qsal_theory.md](<trace_reports/qsal/qsal_theory.md>)
+
+### reports/case_v2_causal_h0_h2_v1
+
+- [Reproduction and resources](<reports/case_v2_causal_h0_h2_v1/reproduction_and_resources.md>)

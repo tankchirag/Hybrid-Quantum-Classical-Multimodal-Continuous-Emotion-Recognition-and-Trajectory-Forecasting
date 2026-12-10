@@ -1,0 +1,2194 @@
+[
+  {
+    "method": "b1",
+    "seed": 42,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6851290524092778,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "a6556c1ee72d2697f2d49af3e75207070cd96a6cc801d7fdb8d642899593c0ce",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1306317824,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b1",
+    "seed": 42,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6842293345108059,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "670b98cfebbcff3c428588968830c3fe7810e95eaa19901de0a8f48a9180fcdd",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1305437696,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h2_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b1",
+    "seed": 43,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.6756692689650242,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "b91a85230acf6bdb6845ee02f121719138f09e7e333ea05b1e1ed9ca00274467",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1305454080,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b1",
+    "seed": 43,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.6783137159735524,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "7440b2f09420b24279be2a9e8f46b1058f8378dd6ccd113d3207970ace459671",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1305454080,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h2_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b1",
+    "seed": 44,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6775400961232265,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "2c5922ca2ea92d93965e80ca77c4f747927e9aa7d913f2089f902256a5184475",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1305437696,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b1",
+    "seed": 44,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6782306770040039,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "43985affb988967beac409d271d3fd3f2766e0622e360c1b388755899272d224",
+    "parameter_count": 8025540,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 261,
+      "optimizer_parameter_tensors": 261,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1305437696,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h2_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6811853953768945,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "b09eb2e3cea58480decb81421f2a570beed5547d5fd35b7ed397bb7c2c7c13e5",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h0_42/best.pt",
+    "training_provenance": {
+      "git_sha": "cff4937114a76dbabb74d8a1d20362380219c65b",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b2"
+      ],
+      "seeds": [
+        42
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 42,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6812959445357785,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "aa7a311f3bd9f1a489a0229e10e4b4fdc4d2a9b94545658c1590b76b7b3627f9",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298932736,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h2_42/best.pt",
+    "training_provenance": {
+      "git_sha": "cff4937114a76dbabb74d8a1d20362380219c65b",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b2"
+      ],
+      "seeds": [
+        42
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 43,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.7661907666901427,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "033e1e19f8a72b66d66078f122af35a536f14495f7de06c2c2038728e7a622bb",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298080768,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 43,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.7578282271753385,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "90d2b539d0a600889a07c4af97d15137b5b5812e7cf1dc7a2076c592890ac521",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298080768,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h2_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 44,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6781876684808867,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "68d84c6617999ae22a17d77edc6b3535651d045ece106c813a71d0d0b5ac9db6",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298064384,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b2",
+    "seed": 44,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6789471545100745,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "a1ff1e399f51ec6ce7293ce76c8c8290489cd03d3877eb551133bd88f5accaba",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298064384,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h2_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 42,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 9,
+    "criterion": 0.6382157562471555,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "ec1eb077fbfe82bf03e758f8a7541ef148805d6cc6310ad67db4e8c3bf8fdb09",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277886976,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 42,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 9,
+    "criterion": 0.6439572945996908,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "93e5d2a082707f55091594e03a103fb517880debbd1c88711fa7f2c6d76ca40b",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277889024,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h2_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 43,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 3,
+    "criterion": 0.6765305891733655,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "fa4ec70e837c7794a802be79eaa1c95f8048d776b54e412a054c702cc7d4977f",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277903360,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 43,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 3,
+    "criterion": 0.6823259280724515,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "93f9d411ff9150ec94370e737cf122871a6c3a4735b58ad2acd96f054b435249",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277905408,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h2_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 44,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6871228486425234,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "e7ffd195bcb83124d2eed7aefe90371e561a9416fcee3041ae4ed60b979ceb79",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277886976,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "b3",
+    "seed": 44,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6870274787049815,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "79087d00145c406a40936ffec9222bd017b5a597eccd3e5b94e78ee6487e65b0",
+    "parameter_count": 7838176,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 258,
+      "optimizer_parameter_tensors": 258,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1277890048,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h2_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 42,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6753071051585006,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "03370bf849b033b8a5e058ea06feeff91260029dd4ebba351db182d7eda39aee",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284239872,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 42,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 1,
+    "criterion": 0.6758466507883434,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "bd8885ac806b28bd5eab5a4196081dd5f5f1384b7040a596d577a9e86a71b71a",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284246016,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h2_42/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 43,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.6752866046953832,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "d27d9d19fc68a93708784d6ea30635a9345c4deb1f6f383905b9ecb3c70f7053",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284256256,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 43,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.6782744177287603,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "998f8c989fbcfdcbfff2edf19a182fb0c6bb8067ac242adb28a7642641ae17ab",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284262400,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h2_43/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 44,
+    "condition": "h0",
+    "status": "completed",
+    "epoch": 6,
+    "criterion": 0.6610300249622544,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "31a1abc93397bee94a93380292885d394764552f80a94c81998975fc7d20566b",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284238848,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  },
+  {
+    "method": "qsal",
+    "seed": 44,
+    "condition": "h2",
+    "status": "completed",
+    "epoch": 2,
+    "criterion": 0.6803892215148083,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "c709e74f04d34cc09cf66ad76f54e3292f2cb1530096321501c4dce3645408b4",
+    "parameter_count": 7886673,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 247,
+      "optimizer_parameter_tensors": 247,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1284240896,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h2_44/best.pt",
+    "training_provenance": {
+      "git_sha": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b1",
+        "b2",
+        "b3",
+        "qsal"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "excluded_pairs": [
+        "b2:42"
+      ],
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    }
+  }
+]

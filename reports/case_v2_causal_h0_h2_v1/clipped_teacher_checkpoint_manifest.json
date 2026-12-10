@@ -1,0 +1,266 @@
+[
+  {
+    "seed": 42,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/robust_b2/b2_h2_42/best.pt",
+    "epoch": 1,
+    "criterion": 0.6811795493210525,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "c781eebd8c6eef9a9e8ff016be4e0f36d16ee4438f2eb2a6e8b224078acde714",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1299317760,
+    "training_provenance": {
+      "git_sha": "6d063f7f1870f3c966a1af4eea574284314ce27f",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b2"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "conditions": [
+        "h2"
+      ],
+      "excluded_pairs": [],
+      "teacher_variant": "fit_only_1_99_winsorized_waveform_ridge",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "01d57dca9fafd31af37732ee6152d401a36f77f067b1908b2212c09d024cb324"
+    }
+  },
+  {
+    "seed": 43,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/robust_b2/b2_h2_43/best.pt",
+    "epoch": 2,
+    "criterion": 0.7647377618927592,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "e06d4ceba329a484d32c1582789482f6784f684be29bc1e98fc9b278369554ba",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298932736,
+    "training_provenance": {
+      "git_sha": "6d063f7f1870f3c966a1af4eea574284314ce27f",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b2"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "conditions": [
+        "h2"
+      ],
+      "excluded_pairs": [],
+      "teacher_variant": "fit_only_1_99_winsorized_waveform_ridge",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "01d57dca9fafd31af37732ee6152d401a36f77f067b1908b2212c09d024cb324"
+    }
+  },
+  {
+    "seed": 44,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/robust_b2/b2_h2_44/best.pt",
+    "epoch": 1,
+    "criterion": 0.6784774094929928,
+    "criterion_field": "mse",
+    "checkpoint_sha256": "639eebf8d0142deaecb787e8f47513af8eac8fa70c53b841c6548917f1b44b18",
+    "parameter_count": 8123460,
+    "optimizer_registration": {
+      "trainable_parameter_tensors": 255,
+      "optimizer_parameter_tensors": 255,
+      "missing_parameters": [],
+      "extra_parameter_ids": [],
+      "duplicate_parameter_references": 0,
+      "complete": true
+    },
+    "gpu_peak_bytes": 1298932736,
+    "training_provenance": {
+      "git_sha": "6d063f7f1870f3c966a1af4eea574284314ce27f",
+      "config": {
+        "guard_ms": 5000,
+        "windows_per_video": 4,
+        "history_frames": 120,
+        "forecast_frames": 20,
+        "teacher_frames": 10,
+        "ridge_alpha": 100.0,
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "inner": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "confirmation": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "methods": [
+          "b1",
+          "b2",
+          "b3",
+          "qsal"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "epochs": 9
+      },
+      "methods": [
+        "b2"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "conditions": [
+        "h2"
+      ],
+      "excluded_pairs": [],
+      "teacher_variant": "fit_only_1_99_winsorized_waveform_ridge",
+      "torch": "2.15.0+cu132",
+      "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+      "prepared_provenance_sha256": "01d57dca9fafd31af37732ee6152d401a36f77f067b1908b2212c09d024cb324"
+    }
+  }
+]
