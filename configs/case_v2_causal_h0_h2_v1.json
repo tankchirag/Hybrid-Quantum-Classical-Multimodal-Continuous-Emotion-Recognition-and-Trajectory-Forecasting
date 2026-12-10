@@ -1,0 +1,14 @@
+{
+  "guard_ms": 5000,
+  "windows_per_video": 4,
+  "history_frames": 120,
+  "forecast_frames": 20,
+  "teacher_frames": 10,
+  "ridge_alpha": 100.0,
+  "fit": [11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+  "inner": [6,7,8,9,10],
+  "confirmation": [1,2,3,4,5],
+  "methods": ["b1", "b2", "b3", "qsal"],
+  "seeds": [42, 43, 44],
+  "epochs": 9
+}
