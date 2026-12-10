@@ -1,0 +1,12 @@
+{
+  "evidence_source_commit": "dc5836f2b982b5994152612d39e35a6ecb520a27",
+  "log_directory": "/hpc/faststorage/chandrayan/thesis_exports/consolidation_2026-12-10.o672j5mB",
+  "jobs": [
+    {"job_id": 13843, "exit": "2:0", "result": "Legacy ECG attribute and QSAL module collection errors"},
+    {"job_id": 13844, "exit": "4:0", "result": "Literal shell brace expression passed as pytest path"},
+    {"job_id": 13845, "exit": "1:0", "result": "97 passed; legacy encoder-shape test lacks name fixture"},
+    {"job_id": 13846, "exit": "0:0", "result": "Four wrapper imports passed; 97 pytest tests passed; one warning"}
+  ],
+  "runtime": {"cpus_final_job": 2, "gpus": 0, "data_access": "synthetic and temporary test fixtures", "training_jobs": 0},
+  "production_source_comparison": "No changes under models/ or quantum/ relative to 9dfc6569f1968ed1ccaaf987ee87d2d7b1048446"
+}

@@ -1,0 +1,40 @@
+{
+  "integration_baseline": "9dfc6569f1968ed1ccaaf987ee87d2d7b1048446",
+  "integrated_evidence_before_reporting": "dc5836f2b982b5994152612d39e35a6ecb520a27",
+  "counts": {
+    "worktrees": 12,
+    "local_heads": 17,
+    "live_remote_heads_before": 24,
+    "local_remote_tracking_refs_including_origin_head": 25,
+    "tags": 5
+  },
+  "branch_publications": {
+    "research/case-v2-hpc": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+    "research/case-v2-waveforms": "8b0e005f63a6227ffa52e4e22df685aa27f6e041",
+    "research/omg-expressive-information-v1": "536b85ff766579a1184388bc01a5d487cb67f68a",
+    "hpc/omg-phase2": "362bee6366d80098e7c1515ebec58ab5de6ffaa7"
+  },
+  "persistent_private_backup": "/hpc/faststorage/chandrayan/thesis_exports/consolidation_2026-12-10.o672j5mB/untracked_worktree_files.tar.gz",
+  "checkpoint_provenance": [
+    "reports/autonomous_generalization_resolution_v1/recovered_checkpoint_manifest.json",
+    "reports/case_recognition_forecasting_benchmark_v1/checkpoint_manifest.json",
+    "reports/autonomous_generalization_resolution_v1/checkpoint_manifest.json"
+  ],
+  "evidence_gaps": [
+    "CASE independent playback event timing",
+    "sealed CASE and official OMG final evaluation",
+    "guarded CASE full four-wrapper repeated training",
+    "controlled CASE-V2 full four-wrapper comparison",
+    "robust cross-group future movement",
+    "independent within-utterance OMG VA annotations",
+    "repeatable active quantum advantage",
+    "cross-domain transfer and calibrated uncertainty"
+  ],
+  "readiness": {
+    "architecture_and_development_comparison": "complete",
+    "protocol_timing_and_evaluation_scope_documented": "complete",
+    "thesis_chapters_and_reproduction_appendix": "pending authoring",
+    "claim_lock_and_supervisory_review": "pending",
+    "final_external_test": "conditional on approval and valid protocol"
+  }
+}
