@@ -1,0 +1,88 @@
+{
+  "audit": "omg_b2_aligned_loss_backward",
+  "timestamp_utc": "2026-12-04T20:37:17.592274+00:00",
+  "git_commit": "f3b74900ac0daf35e6cd199ff846d9161d7eff7d",
+  "full_training_approved": false,
+  "status": "B2_ALIGNED_BACKWARD_PREFLIGHT_PASS",
+  "scope": "One real development batch; explicit target alignment",
+  "config_sha256": "34f53987a0f67bf2fbf7664a73116658e6d0a80887bb4bbe84eddfcdbc32f65d",
+  "partition": "train",
+  "total_train_windows": 1517,
+  "selected_window_indices": [
+    20,
+    0,
+    1,
+    2
+  ],
+  "batch_size": 4,
+  "target_shapes": {
+    "valence": {
+      "raw_recognition": [
+        4,
+        10,
+        1
+      ],
+      "aligned_recognition": [
+        4
+      ],
+      "prediction_recognition": [
+        4
+      ],
+      "raw_forecast": [
+        4,
+        10,
+        1
+      ],
+      "aligned_forecast": [
+        4,
+        10
+      ],
+      "prediction_forecast": [
+        4,
+        10
+      ]
+    },
+    "arousal": {
+      "raw_recognition": [
+        4,
+        10,
+        1
+      ],
+      "aligned_recognition": [
+        4
+      ],
+      "prediction_recognition": [
+        4
+      ],
+      "raw_forecast": [
+        4,
+        10,
+        1
+      ],
+      "aligned_forecast": [
+        4,
+        10
+      ],
+      "prediction_forecast": [
+        4,
+        10
+      ]
+    }
+  },
+  "losses": {
+    "total_loss": 4.0478410720825195,
+    "recognition_loss": 1.9861700534820557,
+    "forecasting_loss": 2.0616707801818848
+  },
+  "optimizer_coverage": {
+    "trainable_parameter_tensors": 154,
+    "optimizer_parameter_tensors": 154,
+    "missing_parameters": [],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": true
+  },
+  "trainable_parameter_tensors_with_gradients": 154,
+  "b2_lazy_projection_updated": true,
+  "original_trainer_target_alignment_verified": false
+}
