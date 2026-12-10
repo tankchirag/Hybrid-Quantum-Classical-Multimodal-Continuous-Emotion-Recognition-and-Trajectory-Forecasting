@@ -1,5 +1,6 @@
 """Publish development-only coverage and matched CASE-V2 results."""
 import argparse
+from collections import defaultdict
 import csv
 import json
 from pathlib import Path
@@ -42,6 +43,22 @@ def finish(root, out):
         full="Every legal 500 ms cutoff with 120 valid history frames and 21 available label ticks",
         historical_parity=prov["historical_parity"]))
     write(out/"reproduction_manifest.json",dict(preparation=prov,private_run=str(root)))
+    index = read(prep/"index.json")
+    memmaps = {}
+    endpoints = []
+    for person, _, _, name, tick, old, _ in index:
+        if old and person in prov["splits"]["fit"]:
+            if name not in memmaps:
+                memmaps[name] = np.load(prep/name,mmap_mode="r")
+            endpoints.append(memmaps[name][tick-119:tick+1,-1].copy())
+    fit_endpoints = np.concatenate(endpoints).astype(np.float64)
+    expected = np.stack((fit_endpoints.mean(0),np.maximum(fit_endpoints.std(0),1e-6)))
+    error = float(np.max(np.abs(expected-np.array(prov["frozen_scale"]))))
+    if error > 1e-10:
+        raise ValueError(f"Stored historical scale does not match reconstructed fit-only scale: {error}")
+    write(out/"normalization_parity.json",dict(max_abs_error=error,fit_windows=len(endpoints),
+        input="indexed old fit endpoints",held_observations_used=0))
+
     metrics, group_records, summary, checkpoints, curve, comparisons, stimuli = [], [], [], [], [], [], []
     raw = {}
     runs = []
@@ -135,7 +152,19 @@ def finish(root, out):
                         comparisons.append(dict(run=label,split=split,task=task,channel=channel,
                             comparator=name,mean=float(delta.mean()),participant_differences=delta.tolist(),
                             ci95=np.quantile(draws,(.025,.975)).tolist()))
-    write(out/"paired_uncertainty.json",comparisons)
+    by_method = {run["run"]:run["method"] for run in summary}
+    merged = defaultdict(list)
+    for row in comparisons:
+        key = (by_method[row["run"]],row["split"],row["task"],row["channel"],row["comparator"])
+        merged[key].append(row["participant_differences"])
+    combined = []
+    for (method,split,task,channel,comparator), values in sorted(merged.items()):
+        avg = np.mean(values,axis=0)
+        draws = np.random.default_rng(42).choice(avg,(10000,len(avg))).mean(1)
+        combined.append(dict(method=method,split=split,task=task,channel=channel,comparator=comparator,
+            seed_count=len(values),mean=float(avg.mean()),ci95=np.quantile(draws,(.025,.975)).tolist(),
+            participant_differences=avg.tolist(),seed_means=np.mean(values,axis=1).tolist()))
+    write(out/"paired_uncertainty.json",dict(per_seed=comparisons,seed_average=combined))
     if curve:
         from matplotlib import pyplot as plt
         fig, ax = plt.subplots()
