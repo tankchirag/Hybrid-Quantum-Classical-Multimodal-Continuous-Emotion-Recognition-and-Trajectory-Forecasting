@@ -76,7 +76,10 @@
     "tools/diagnostics/case_raw_representation.py",
     "training/case_full_coverage.py",
     "training/case_guarded_waveform.py",
-    "tools/diagnostics/case_epic_causal_manifest.py"
+    "tools/diagnostics/case_epic_causal_manifest.py",
+    "tools/diagnostics/case_epic_four_results.py",
+    "tools/diagnostics/audit_case_epic_four_interfaces.py",
+    "tools/diagnostics/case_epic_organizer_replay.py"
   ],
   "OMG data and targets": [
     "datasets/adapters/omg_training_batch.py",
@@ -148,6 +151,7 @@
     "configs/training_quantum_attribution_v1.json",
     "pyproject.toml",
     "configs/case_epic_recognition_v1.json",
-    "configs/case_epic_official_v1.json"
+    "configs/case_epic_official_v1.json",
+    "configs/case_epic_four_method_v1.json"
   ]
 }
