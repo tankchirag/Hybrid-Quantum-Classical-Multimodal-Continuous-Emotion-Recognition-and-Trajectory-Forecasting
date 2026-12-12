@@ -1,0 +1,222 @@
+[
+  {
+    "method": "b1",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": false,
+    "estimate": 0.048970549976483604,
+    "ci95": [
+      -0.019180887115826748,
+      0.12438971845907439
+    ]
+  },
+  {
+    "method": "b2",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": false,
+    "estimate": 0.08054033020794284,
+    "ci95": [
+      -0.0022778647579854935,
+      0.18231340189581166
+    ]
+  },
+  {
+    "method": "b3",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": false,
+    "estimate": 0.07820545391265718,
+    "ci95": [
+      0.0021606063668464476,
+      0.16754270253077033
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": false,
+    "estimate": 0.014248404095101891,
+    "ci95": [
+      -0.004971335219817371,
+      0.03341935486216031
+    ]
+  },
+  {
+    "method": "b1",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": false,
+    "estimate": 0.0034298729914398474,
+    "ci95": [
+      -0.041465334478601255,
+      0.05121708814774315
+    ]
+  },
+  {
+    "method": "b2",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": false,
+    "estimate": 0.0059755635381184375,
+    "ci95": [
+      -0.030800589176032515,
+      0.049129153021404776
+    ]
+  },
+  {
+    "method": "b3",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": false,
+    "estimate": 0.01683291542614362,
+    "ci95": [
+      -0.01988845434819522,
+      0.05674211655239152
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": false,
+    "estimate": 0.02923971405564235,
+    "ci95": [
+      0.014752406139620259,
+      0.044428050180700625
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "b1",
+    "channel": "valence",
+    "excluded_fold0": false,
+    "estimate": -0.0347221458813817,
+    "ci95": [
+      -0.10445067538184152,
+      0.02900687624105049
+    ]
+  },
+  {
+    "method": "b1",
+    "reference": "b2",
+    "channel": "arousal",
+    "excluded_fold0": false,
+    "estimate": -0.0025456905466785897,
+    "ci95": [
+      -0.03742387217766911,
+      0.027413181893002247
+    ]
+  },
+  {
+    "method": "b1",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": true,
+    "estimate": 0.07805867557288414,
+    "ci95": [
+      -0.007637852671165717,
+      0.171916499282282
+    ]
+  },
+  {
+    "method": "b2",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": true,
+    "estimate": 0.11778127330454864,
+    "ci95": [
+      0.01588973607673238,
+      0.24465927381853533
+    ]
+  },
+  {
+    "method": "b3",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": true,
+    "estimate": 0.10262244865003557,
+    "ci95": [
+      0.008583915084939763,
+      0.21502353892537412
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "mean",
+    "channel": "valence",
+    "excluded_fold0": true,
+    "estimate": 0.02064921047103208,
+    "ci95": [
+      -0.003591385146759906,
+      0.04530794815061587
+    ]
+  },
+  {
+    "method": "b1",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": true,
+    "estimate": -0.005806788030555936,
+    "ci95": [
+      -0.06072704196051111,
+      0.05299504206849918
+    ]
+  },
+  {
+    "method": "b2",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": true,
+    "estimate": 0.002080157255691009,
+    "ci95": [
+      -0.04310614937977865,
+      0.05347975669543592
+    ]
+  },
+  {
+    "method": "b3",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": true,
+    "estimate": 0.0009283440798734064,
+    "ci95": [
+      -0.04439453517000762,
+      0.049749089249060546
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "eda_ridge",
+    "channel": "arousal",
+    "excluded_fold0": true,
+    "estimate": 0.03498230675904142,
+    "ci95": [
+      0.016848762692471816,
+      0.05375585995982047
+    ]
+  },
+  {
+    "method": "qsal",
+    "reference": "b1",
+    "channel": "valence",
+    "excluded_fold0": true,
+    "estimate": -0.057409465101852054,
+    "ci95": [
+      -0.1432078252284016,
+      0.02137582335467212
+    ]
+  },
+  {
+    "method": "b1",
+    "reference": "b2",
+    "channel": "arousal",
+    "excluded_fold0": true,
+    "estimate": -0.007886945286246947,
+    "ci95": [
+      -0.05167422521804927,
+      0.02961691854743578
+    ]
+  }
+]

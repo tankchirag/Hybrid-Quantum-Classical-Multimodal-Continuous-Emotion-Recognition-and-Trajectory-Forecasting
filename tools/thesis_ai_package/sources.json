@@ -81,7 +81,8 @@
     "tools/diagnostics/audit_case_epic_four_interfaces.py",
     "tools/diagnostics/case_epic_organizer_replay.py",
     "tools/diagnostics/case_epic_authenticity.py",
-    "tools/diagnostics/case_epic_inner_controls.py"
+    "tools/diagnostics/case_epic_inner_controls.py",
+    "tools/diagnostics/case_epic_synthesis.py"
   ],
   "OMG data and targets": [
     "datasets/adapters/omg_training_batch.py",
@@ -157,6 +158,7 @@
     "configs/case_epic_recognition_v1.json",
     "configs/case_epic_official_v1.json",
     "configs/case_epic_four_method_v1.json",
-    "configs/case_epic_adequacy_v1.json"
+    "configs/case_epic_adequacy_v1.json",
+    "reports/case_epic_thesis_synthesis_v1/paired_organizer_rmse.json"
   ]
 }
