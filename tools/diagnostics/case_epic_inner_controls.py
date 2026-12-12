@@ -53,7 +53,20 @@ def controls(run, out):
         with torch.inference_mode():
             aligned = np.concatenate([model_batch(model,w,center,scale,device).cpu().numpy()*4.5+5
                                       for w,*_ in batches(inner,24)])
-        output[method] = dict(aligned=score((aligned,valid_y,valid_people)),
+        historical_dir = run / f"train_f1_{method}"
+        historical = read(historical_dir / "lock.json")
+        historical_weight = historical_dir / f"epoch_{historical['epoch']}.pt"
+        if sha(historical_weight) != historical["selected_sha256"]:
+            raise ValueError("Historical selected weights changed")
+        model.load_state_dict(torch.load(historical_weight,map_location=device,weights_only=True))
+        old_center = torch.tensor(historical["center"],dtype=torch.float32,device=device)
+        old_scale = torch.tensor(historical["scale"],dtype=torch.float32,device=device)
+        with torch.inference_mode():
+            original = np.concatenate([model_batch(model,w,old_center,old_scale,device).cpu().numpy()*4.5+5
+                                       for w,*_ in batches(inner,24)])
+        output[method] = dict(historical_selected_epoch=historical["epoch"],
+                              historical_on_dense_inner=score((original,valid_y,valid_people)),
+                              aligned=score((aligned,valid_y,valid_people)),
                               shifted=score((aligned[shift],valid_y,valid_people)),
                               prediction_rms_shift=float(np.mean((aligned-aligned[shift])**2)**.5))
     save(out,output)
