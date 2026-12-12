@@ -12,3 +12,7 @@
 | How does the planned CASE benchmark relate to EPiC and VSL? | [Approved plan](<research_docs/docs/research/CASE_EPIC_Causal_Recognition_Benchmark_Research_Plan_v1.md>) · [Protocol audit](<research_docs/docs/research/CASE_EPIC_External_Protocol_and_VSL_Reproducibility_Audit_v1.md>) · [Four-method design](<research_docs/docs/research/CASE_EPIC_Four_Method_Recognition_Experiment_Design_v1.md>) |
 
 For methods, read the implementation alongside its configuration and dataset contract. For results, read the experiment report first and cite its split, group count, channel, metric and comparator. Preserve the differences between retrospective CASE, guarded CASE, and native or reconstructed OMG targets. Code demonstrates what an implementation does. A completed experiment and its held-group evaluation determine which conclusions are supported.
+
+## Official EPiC milestone
+
+[Scoped cohort release](<research_docs/docs/research/CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md>) · [Data verification](<research_docs/docs/research/CASE_EPIC_Recognition_Data_and_Manifest_Verification_v1.md>) · [Scoring audit](<research_docs/docs/research/CASE_EPIC_Official_Reproduction_and_Scorer_Verification_v1.md>) · [B2 pilot results](<research_docs/docs/research/CASE_EPIC_Official_Fold0_B2_Ridge_Pilot_v1.md>)

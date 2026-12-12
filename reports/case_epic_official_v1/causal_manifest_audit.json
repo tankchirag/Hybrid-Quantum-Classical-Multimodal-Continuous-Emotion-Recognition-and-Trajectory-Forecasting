@@ -1,0 +1,1636 @@
+{
+  "clips": [
+    {
+      "participant": 1,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 1,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 2,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 249,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 5
+    },
+    {
+      "participant": 3,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 3,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 3,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 228,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 3
+    },
+    {
+      "participant": 3,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 3,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 205,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 3,
+      "clip": "boring-2",
+      "guarded_ticks": 300,
+      "accepted": 181,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 3,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 146,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 3,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "scary-1",
+      "guarded_ticks": 372,
+      "accepted": 253,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 4,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 157,
+      "without_complete_past": 142,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 5,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 142,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 11
+    },
+    {
+      "participant": 6,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 6,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 6,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 178,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 7,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 7,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 8,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 230,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 8,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 8,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 9,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 9,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 10,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 140,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 8
+    },
+    {
+      "participant": 11,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 11,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 149,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 12,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "scary-1",
+      "guarded_ticks": 372,
+      "accepted": 253,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 12,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 13,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 179,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 14,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 14,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 230,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 15,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "boring-2",
+      "guarded_ticks": 300,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 15,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 124,
+      "without_complete_past": 142,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 15,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 16,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 17,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 250,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 4
+    },
+    {
+      "participant": 17,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 149,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 17,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 96,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 17,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 230,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 17,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 146,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 17,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 17,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 17,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 203,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 3
+    },
+    {
+      "participant": 18,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 18,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 19,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 19,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 19,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 253,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 19,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 19,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 19,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 204,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 19,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 152,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 19,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 20,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 170,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 10
+    },
+    {
+      "participant": 20,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 134,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 13
+    },
+    {
+      "participant": 20,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 20,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 20,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 20,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 230,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 20,
+      "clip": "relaxed-1",
+      "guarded_ticks": 270,
+      "accepted": 151,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 20,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 21,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 21,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 21,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 21,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 252,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 2
+    },
+    {
+      "participant": 21,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 21,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 179,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 21,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 205,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 21,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 22,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 22,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 146,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 22,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 179,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 22,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 22,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 22,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 22,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 96,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 22,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 230,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 23,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 148,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 153,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 180,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 23,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 24,
+      "clip": "relaxed-2",
+      "guarded_ticks": 272,
+      "accepted": 132,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 21
+    },
+    {
+      "participant": 24,
+      "clip": "scary-2",
+      "guarded_ticks": 267,
+      "accepted": 92,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 56
+    },
+    {
+      "participant": 24,
+      "clip": "boring-2",
+      "guarded_ticks": 299,
+      "accepted": 118,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 62
+    },
+    {
+      "participant": 24,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 206,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 24,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 24,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 96,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 24,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 24,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "amusing-1",
+      "guarded_ticks": 350,
+      "accepted": 231,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "scary-1",
+      "guarded_ticks": 373,
+      "accepted": 254,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "relaxed-1",
+      "guarded_ticks": 269,
+      "accepted": 150,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "boring-1",
+      "guarded_ticks": 216,
+      "accepted": 97,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "amusing-2",
+      "guarded_ticks": 325,
+      "accepted": 205,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 1
+    },
+    {
+      "participant": 25,
+      "clip": "relaxed-2",
+      "guarded_ticks": 273,
+      "accepted": 154,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "scary-2",
+      "guarded_ticks": 266,
+      "accepted": 147,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    },
+    {
+      "participant": 25,
+      "clip": "boring-2",
+      "guarded_ticks": 300,
+      "accepted": 181,
+      "without_complete_past": 119,
+      "rejected_label_after_history": 0
+    }
+  ],
+  "prefix_checks": 48,
+  "recognition_key_sha256": "7f7c638fd72f9394e42baf5c01a08c19aea0230ad4078490769e23915e2e3d8f",
+  "participants": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "emitted_tick_ms": 500,
+  "maximum_label_age_ms": 50,
+  "timing": "nominal guard; no playback certification"
+}

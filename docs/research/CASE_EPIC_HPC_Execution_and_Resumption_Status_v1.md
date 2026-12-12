@@ -31,3 +31,36 @@ The CPU preflight completed; no training jobs are queued by this milestone. The 
 ## 12 December 2026 official protocol amendment
 
 The user released participants 26–30 for official Scenario 2 recognition and reproducible preparation only. The text above records the earlier restriction and historical state. [Scope and implications](CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md)
+
+## 12 December 2026 official execution and troubleshooting ledger
+
+Official milestone worktree `/hpc/home/chandrayan/projects/Thesis-CASE-EPiC-Official-V1`. Persistent run directory `/hpc/faststorage/chandrayan/experiments/case_epic_official_v1.nFohrqh7`. Private recordings, predictions and weights stay in that directory. Prep/train/score implementation `2a73d62a8c782dfac4db3df9caf5eb75ea389ea1`; causal audit `b0e9eff`. The persistent execution receipt gives final remote heads and archive details. [Slurm accounting](../../reports/case_epic_official_v1/slurm_accounting.psv)
+
+| Worker or operation | Result and recovery |
+|---|---|
+| 14490 release download and 14491 schema inspection | Completed. Downloaded the authorized ZIP once and the released ID map. Confirmed nine physiology columns including time and three annotation columns. |
+| 14492 first preparation | Failed with `Missing official test support at (0, 'test', 5, 0): (50001, 601, 601, 0, 10000.0, 40000.0)`. The first assertion expected 50,000 physiology and 600 annotation rows. Released clocks include both endpoints. Corrected the assertion and reran to a new directory. |
+| 14493 CPU compatibility and regression | Completed, 16 passed, one pre-existing QSAL scalar-conversion warning. Synthetic short-context checks covered all four genuine fusions and the scorer fixtures. |
+| 14494 first gated GPU train | Cancelled before allocation because its preparation dependency failed. |
+| 14495 corrected preparation | Completed. Verified all five sets of released clocks and participant-disjoint folds. |
+| 14496 B2 fold 0 training | Completed, three epochs. Epoch 3 checkpoint hash was verified before scoring submission. |
+| 14497 causal eligibility audit | Completed, participants 1–25 only. |
+| 14498 B2/ridge test scoring | Completed once with 28,848 exact official keys. Independent metric recomputation passed. |
+| Initial Git staging | The shell glob expanded in the integration directory and staged four existing records without the standalone amendment. Added the standalone path explicitly and pushed it before model execution. |
+| Report generation | System `python3 closeout.py` raised `ModuleNotFoundError: No module named 'numpy'`. Reran with the thesis virtual environment. |
+| Organizer scorer / VSL executable reproduction | Exact scorer parity remains unresolved. No VSL setup, weights or third-party runner executed. Stage D stayed gated. |
+
+Run these commands from the worktree using the thesis environment on compute workers. Use a fresh output directory, and check the training lock, inner criterion and hash before submitting the separate evaluate job. Training and scoring each use one GPU. Benchmark parameters are fixed in the tracked JSON.
+
+```bash
+python -m training.case_epic_official prepare \
+  --archive "$RUN/scenario_2_with_test.zip" --mapping "$RUN/id_map.json" \
+  --metadata reports/case_epic_recognition_v1/official_fold_metadata.json --out "$NEW/prepared"
+python -m training.case_epic_official train --prepared "$NEW/prepared" \
+  --config configs/case_epic_official_v1.json --out "$NEW/b2_train"
+python -m training.case_epic_official evaluate --prepared "$NEW/prepared" \
+  --config configs/case_epic_official_v1.json --trained "$NEW/b2_train" --out "$NEW/b2_score"
+python -m tools.diagnostics.case_epic_causal_manifest --raw "$CASE_RAW" --out "$NEW/causal"
+```
+
+All training and score jobs for this milestone completed before closeout. No research process depends on an SSH session. No four-method jobs remain queued.
