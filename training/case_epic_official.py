@@ -89,7 +89,9 @@ def inspect_clip(package, files):
     return x,anno,idx,supported,int((~finite).sum())
 
 
-def prepare(archive, mapping, fold_metadata, out):
+def prepare(archive, mapping, fold_metadata, out, *, pilot_fold=0, inner_people=(1,7,16,24)):
+    if pilot_fold not in range(5) or len(set(inner_people))!=4:
+        raise ValueError("Expected one official fold and four inner participants")
     original={int(v):int(k) for k,v in read(mapping)["scenario_2"]["subjects"].items()}
     public=read(fold_metadata)["folds"]
     out.mkdir()
@@ -110,7 +112,7 @@ def prepare(archive, mapping, fold_metadata, out):
                 raise ValueError(f"Missing stream: {key}")
             groups.setdefault((fold,split),set()).add(person)
             identity=tuple((files[t].CRC,files[t].file_size) for t in ("physiology","annotations"))
-            materialize=fold==0
+            materialize=fold==pilot_fold
             if identity not in cached or materialize:
                 x,y,index,valid,missing=inspect_clip(package,files)
                 cached[identity]=(len(x),len(y),int(valid.sum()),missing,float(y[:,0].min()),float(y[:,0].max()))
@@ -121,7 +123,7 @@ def prepare(archive, mapping, fold_metadata, out):
                 targets=targets,valid=eligible,rejected=targets-eligible,missing_sensor_rows=missing,
                 start_ms=start,end_ms=end,stream_crc=[v[0] for v in identity]))
             if materialize:
-                role="test" if split=="test" else "inner" if person in (1,7,16,24) else "fit"
+                role="test" if split=="test" else "inner" if person in inner_people else "fit"
                 positions=np.flatnonzero(valid)
                 if role!="test":
                     positions=positions[::100]
@@ -137,7 +139,10 @@ def prepare(archive, mapping, fold_metadata, out):
                 assert sorted(people)==public[str(fold)][split]["participants"]
                 expected={(person,video) for person in people for video in read(mapping)["scenario_2"]["videos"].values()}
                 assert {(p,v) for f,s,p,v in members if f==fold and s==split}==expected
+    if not set(inner_people) <= groups[pilot_fold,"train"]:
+        raise ValueError("Inner participants must belong to official training")
     save(out/"manifest.json",dict(release_sha256=sha(archive),id_map_sha256=sha(mapping),
+        materialized_fold=pilot_fold,inner_people=list(inner_people),
         decoded_unique_stream_pairs=len(cached),folds=public,clips=clips,pilot=pilot,
         clock_ms={"physiology":1,"annotations":50},context_ms=CONTEXT))
 
@@ -193,7 +198,9 @@ def run_train(prep,out,config):
     assert set(x[1] for x in fit.items).isdisjoint(x[1] for x in inner.items)
     device=torch.device("cuda")
     torch.manual_seed(config["seed"])
-    model,opt,_=build(config["seed"],"case","b2",None,device,None)
+    if manifest.get("materialized_fold",0)!=config.get("fold",0):
+        raise ValueError("Prepared and training folds differ")
+    model,opt,_=build(config["seed"],"case",config.get("method","b2"),None,device,None)
     check_registration(model,opt)
     fit_values=np.concatenate([wave[:,:,-1] for wave,*_ in batches(fit,64)]).astype(np.float64)
     center=fit_values.mean((0,1))
@@ -243,7 +250,7 @@ def evaluate(prep,trained,out,config):
     if sha(weights)!=locked["selected_sha256"]:
         raise ValueError("Checkpoint SHA differs")
     device=torch.device("cuda")
-    model,_,_=build(config["seed"],"case","b2",None,device,None)
+    model,_,_=build(config["seed"],"case",config.get("method","b2"),None,device,None)
     model.load_state_dict(torch.load(weights,map_location=device,weights_only=True))
     model.eval()
     center=torch.tensor(locked["center"],dtype=torch.float32,device=device)
@@ -270,13 +277,13 @@ def evaluate(prep,trained,out,config):
     p=np.concatenate(people)
     x=np.concatenate(test_x)
     eda=np.arange(2,32,8)
-    estimates={"b2":np.concatenate(predicted),"mean":np.broadcast_to(train_y.mean(0),target.shape),
+    estimates={config.get("method","b2"):np.concatenate(predicted),"mean":np.broadcast_to(train_y.mean(0),target.shape),
                "eda_ridge":ridge(train_x[:,eda],train_y,x[:,eda],train_people,alpha=100),
                "all_ridge":ridge(train_x,train_y,x,train_people,alpha=100)}
     np.savez(out/"predictions_private.npz",truth=target,participants=p,keys=np.asarray(keys),**estimates)
     save(out/"metrics.json",{name:pool_errors(pred,target,p) for name,pred in estimates.items()})
     save(out/"receipt.json",dict(official_keys=len(keys),selected_sha256=locked["selected_sha256"],
-        key_hash=hashlib.sha256(json.dumps(keys).encode()).hexdigest(),fold=0,seed=config["seed"]))
+        key_hash=hashlib.sha256(json.dumps(keys).encode()).hexdigest(),fold=config.get("fold",0),seed=config["seed"]))
 
 
 def main():
@@ -287,10 +294,12 @@ def main():
     args=parser.parse_args()
     torch.set_num_threads(1)
     if args.stage=="prepare":
-        prepare(args.archive,args.mapping,args.metadata,args.out)
+        prepare(args.archive,args.mapping,args.metadata,args.out,pilot_fold=args.fold,inner_people=args.inner_people)
     else:
         args.out.mkdir()
         config=read(args.config)
+        if args.method:
+            config.update(method=args.method,fold=args.fold,inner_original_case_ids=args.inner_people)
         if args.stage=="train":
             run_train(args.prepared,args.out,config)
         else:
