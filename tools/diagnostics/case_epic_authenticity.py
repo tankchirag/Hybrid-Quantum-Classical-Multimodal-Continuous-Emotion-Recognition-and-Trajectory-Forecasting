@@ -143,6 +143,27 @@ def dynamics(historical, out):
     save(out, rows)
 
 
+def participants(historical, out):
+    """Report person-level error and centered temporal tracking across held folds."""
+    rows = []
+    for fold in range(5):
+        for method in (*METHODS, *BASELINES):
+            directory = historical / f"evaluate_f{fold}_{method if method in METHODS else 'b1'}"
+            with np.load(directory / "predictions_private.npz", allow_pickle=False) as data:
+                names = data["keys"][:,0]
+                for person in np.unique(data["participants"]):
+                    use = data["participants"] == person
+                    clip_indices = [np.flatnonzero(names==n) for n in np.unique(names[use])]
+                    for k, channel in enumerate(VA):
+                        x = np.stack([data[method][ix,k] for ix in clip_indices]).astype(np.float64)
+                        y = np.stack([data["truth"][ix,k] for ix in clip_indices]).astype(np.float64)
+                        xc = x-x.mean(axis=1,keepdims=True)
+                        yc = y-y.mean(axis=1,keepdims=True)
+                        rows.append(dict(method=method,person=int(person),fold=fold,channel=channel,
+                                         rmse=float(np.sqrt(np.mean((x-y)**2))),
+                                         within_correlation=correlation(xc,yc)))
+    save(out, rows)
+
 def replay(historical, repeated, out):
     rows = []
     for fold in range(5):
@@ -164,7 +185,7 @@ def replay(historical, repeated, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage",choices=("weights","dynamics","replay"))
+    parser.add_argument("stage",choices=("weights","dynamics","replay","participants"))
     parser.add_argument("--historical",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--repeated",type=Path)
@@ -172,7 +193,7 @@ def main():
     if args.stage=="replay":
         replay(args.historical,args.repeated,args.out)
     else:
-        (audit_checkpoints if args.stage=="weights" else dynamics)(args.historical,args.out)
+        {"weights": audit_checkpoints, "dynamics": dynamics, "participants": participants}[args.stage](args.historical,args.out)
 
 
 if __name__ == "__main__":
