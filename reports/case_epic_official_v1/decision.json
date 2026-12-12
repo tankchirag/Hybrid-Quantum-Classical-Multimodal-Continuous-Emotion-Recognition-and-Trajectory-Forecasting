@@ -1,0 +1,10 @@
+{
+  "stage_b": "passed for documented pilot; organizer scoring parity unresolved",
+  "stage_c": "completed one fold and seed",
+  "stage_d": "deferred: organizer scorer parity unverified",
+  "causal_training": "not executed",
+  "vsl": "literature only; not reproduced",
+  "historical_sealed_cohort_repurposed": true,
+  "checkpoint_path": "/hpc/faststorage/chandrayan/experiments/case_epic_official_v1.nFohrqh7/b2_train/epoch_3.pt",
+  "private_run": "/hpc/faststorage/chandrayan/experiments/case_epic_official_v1.nFohrqh7"
+}

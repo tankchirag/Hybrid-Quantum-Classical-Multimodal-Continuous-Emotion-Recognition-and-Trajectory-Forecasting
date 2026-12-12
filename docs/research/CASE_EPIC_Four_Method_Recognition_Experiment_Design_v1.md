@@ -17,3 +17,11 @@ Start with fit 11–25, inner 6–10 and confirmation 1–5. These are developme
 ## Stage B boundary and next step
 
 The new versioned configuration and helpers implement synthetic tests for recognition target selection, prefix support, eight channels, fit-only scaling, sealed/overlapping groups, raw-unit scoring, inner selection and four-wrapper forward/backward. This is partial infrastructure. The next step is a read-only audit of real development timestamp keys under recognition-only eligibility, followed by a paired B2/ridge pilot once the manifest, optimizer exposure and runtime policy are frozen. Exact official EPiC scorer parity, independently measured playback timing, real-data model scoring, full parameter accounting and a four-method launch plan remain open. No full matrix or B2 job was submitted. [External audit](CASE_EPIC_External_Protocol_and_VSL_Reproducibility_Audit_v1.md)
+
+## 12 December 2026 official protocol amendment
+
+The user released participants 26–30 for official Scenario 2 recognition and reproducible preparation only. The text above records the earlier restriction and historical state. [Scope and implications](CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md)
+
+## 12 December 2026 official pilot execution
+
+The official pilot uses the released Scenario 2 fold and timestamps, four contiguous 500 ms frames, eight original channels and recognition-only H0. Stage B validated all four genuine production fusions on synthetic short context. Only B2 trained on the official data. Exact organizer scoring and five-fold four-method evaluation remain open. The guarded secondary analysis uses 1–25 only and establishes a recognition-only eligibility audit. [Recognition data audit](CASE_EPIC_Recognition_Data_and_Manifest_Verification_v1.md) · [Official scoring](CASE_EPIC_Official_Reproduction_and_Scorer_Verification_v1.md)

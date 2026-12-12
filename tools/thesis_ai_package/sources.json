@@ -75,7 +75,8 @@
     "tools/case_v2/manifests.py",
     "tools/diagnostics/case_raw_representation.py",
     "training/case_full_coverage.py",
-    "training/case_guarded_waveform.py"
+    "training/case_guarded_waveform.py",
+    "tools/diagnostics/case_epic_causal_manifest.py"
   ],
   "OMG data and targets": [
     "datasets/adapters/omg_training_batch.py",
@@ -124,7 +125,9 @@
     "tests/test_case_v2_causal_h0_h2.py",
     "tests/test_qsal_gradients.py",
     "training/case_epic_recognition.py",
-    "tests/test_case_epic_recognition.py"
+    "tests/test_case_epic_recognition.py",
+    "training/case_epic_official.py",
+    "tests/test_case_epic_official.py"
   ],
   "Configurations": [
     "configs/base.yaml",
@@ -144,6 +147,7 @@
     "configs/training/default.yaml",
     "configs/training_quantum_attribution_v1.json",
     "pyproject.toml",
-    "configs/case_epic_recognition_v1.json"
+    "configs/case_epic_recognition_v1.json",
+    "configs/case_epic_official_v1.json"
   ]
 }
