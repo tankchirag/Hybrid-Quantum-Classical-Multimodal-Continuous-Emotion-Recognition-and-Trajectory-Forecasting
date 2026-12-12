@@ -1,0 +1,64 @@
+{
+  "archived_final_scenario_2": {
+    "EPiC23_AffectiveBulls_Attempt_1": {
+      "arousal": 1.314071344335193,
+      "valence": 1.3348080084942169
+    },
+    "EPiC23_CARElab_Attempt_1": {
+      "arousal": 0.9992585652354726,
+      "valence": 1.1824081478236754
+    },
+    "EPiC23_Cafeteros_Attempt_4": {
+      "arousal": 1.496613546605125,
+      "valence": 1.412323732375892
+    },
+    "EPiC23_LinyingJi_Attempt_3": {
+      "arousal": 0.8721006555592439,
+      "valence": 0.8734990127498771
+    },
+    "EPiC23_NYIT_Attempt_2": {
+      "arousal": 1.437126794855478,
+      "valence": 1.7299930030120934
+    },
+    "EPiC23_Northeastern_Attempt_1": {
+      "arousal": 1.028882353460692,
+      "valence": 1.1110957866735474
+    },
+    "EPiC23_VSL_Attempt_3": {
+      "arousal": 1.3359200097141535,
+      "valence": 1.3453904005527133
+    },
+    "EPiC23_VSL_Attempt_4": {
+      "arousal": 1.3359200097141535,
+      "valence": 1.3453904005527133
+    },
+    "EPiC23_ZHANG_Attempt_2": {
+      "arousal": 0.9461144720587129,
+      "valence": 1.0829185227095341
+    },
+    "EPiC23_dameliotomas_Attempt_1": {
+      "arousal": 1.5721722303340449,
+      "valence": 1.4264473643965103
+    },
+    "EPiC23_dameliotomas_Attempt_2": {
+      "arousal": 1.170929535131043,
+      "valence": 1.3599236979476585
+    },
+    "EPiC23_princeton_Attempt_1": {
+      "arousal": 1.8821328533660395,
+      "valence": 2.4018845862002536
+    },
+    "EPiC23_sail_Attempt_1": {
+      "arousal": 1.418615104155199,
+      "valence": 1.4382214043178903
+    },
+    "EPiC23_shubham_Attempt_1": {
+      "arousal": 1.2936127315504964,
+      "valence": 1.346467690443283
+    }
+  },
+  "replayed_vsl": {
+    "arousal": 1.3359200097141535,
+    "valence": 1.3453904005527133
+  }
+}
