@@ -1,0 +1,16 @@
+14500|FAILED|00:00:14|2:0|billing=2,cpu=2,mem=8G,node=1
+14501|FAILED|00:00:14|2:0|billing=2,cpu=2,mem=8G,node=1
+14502|FAILED|00:00:10|2:0|billing=2,cpu=2,mem=8G,node=1
+14503|FAILED|00:00:10|2:0|billing=2,cpu=2,mem=8G,node=1
+14504|COMPLETED|00:00:15|0:0|billing=2,cpu=2,mem=8G,node=1
+14505|CANCELLED by 63361|00:00:00|0:0|
+14506|CANCELLED by 63361|00:00:00|0:0|
+14507|COMPLETED|00:00:45|0:0|billing=2,cpu=2,mem=8G,node=1
+14508|COMPLETED|00:00:42|0:0|billing=2,cpu=2,mem=8G,node=1
+14509|COMPLETED|00:00:47|0:0|billing=2,cpu=2,mem=8G,node=1
+14510|COMPLETED|00:00:43|0:0|billing=2,cpu=2,mem=8G,node=1
+14511|COMPLETED|00:09:19|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=18G,node=1
+14512|COMPLETED|00:10:04|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=18G,node=1
+14513|COMPLETED|00:00:08|0:0|billing=2,cpu=2,mem=8G,node=1
+14514|COMPLETED|00:00:14|0:0|billing=2,cpu=2,mem=4G,node=1
+14515|COMPLETED|00:00:33|0:0|billing=2,cpu=2,mem=10G,node=1
