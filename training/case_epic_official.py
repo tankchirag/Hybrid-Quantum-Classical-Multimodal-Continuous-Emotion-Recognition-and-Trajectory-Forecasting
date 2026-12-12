@@ -291,6 +291,9 @@ def main():
     parser.add_argument("stage",choices=("prepare","train","evaluate"))
     for name in ("prepared","archive","mapping","metadata","out","config","trained"):
         parser.add_argument("--"+name,type=Path)
+    parser.add_argument("--fold",type=int,default=0)
+    parser.add_argument("--inner-people",type=int,nargs=4,default=(1,7,16,24))
+    parser.add_argument("--method",choices=("b1","b2","b3","qsal"))
     args=parser.parse_args()
     torch.set_num_threads(1)
     if args.stage=="prepare":

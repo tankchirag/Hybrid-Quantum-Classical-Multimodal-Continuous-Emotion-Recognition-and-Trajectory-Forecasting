@@ -36,3 +36,11 @@ def test_short_context_genuine_fusion_and_reload(method):
     assert all(p.grad is None for p in model.forecasting_head.parameters())
     model.load_state_dict(model.state_dict())
     torch.testing.assert_close(model_batch(model,wave,torch.zeros(8),torch.ones(8),device),prediction)
+
+
+def test_cli_exposes_fold_and_method_flags():
+    import subprocess
+    import sys
+
+    result = subprocess.check_output([sys.executable,"-m","training.case_epic_official","--help"],text=True)
+    assert all(flag in result for flag in ("--fold","--inner-people","--method"))
