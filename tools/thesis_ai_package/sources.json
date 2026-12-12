@@ -133,7 +133,8 @@
     "tests/test_case_epic_recognition.py",
     "training/case_epic_official.py",
     "tests/test_case_epic_official.py",
-    "training/case_epic_adequacy.py"
+    "training/case_epic_adequacy.py",
+    "tests/test_case_epic_adequacy.py"
   ],
   "Configurations": [
     "configs/base.yaml",
