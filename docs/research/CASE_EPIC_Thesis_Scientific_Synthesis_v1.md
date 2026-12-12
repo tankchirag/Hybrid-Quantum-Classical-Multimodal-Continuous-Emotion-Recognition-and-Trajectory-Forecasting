@@ -62,7 +62,7 @@ The best thesis neural scores were 0.0455 below VSL for valence and 0.0286 below
 | Contrast | Dimension | All folds Δ organizer RMSE [95% interval] | Folds 1–4 Δ [95% interval] |
 |---|---|---:|---:|
 | QSAL − fit mean | V | +0.014 [−0.005, +0.033] | +0.021 [−0.004, +0.045] |
-| B1 − EDA ridge | A | +0.003 [−0.042, +0.051] | −0.006 [−0.061, +0.053] |
+| B1 − EDA ridge | A | +0.003 [−0.041, +0.051] | −0.006 [−0.061, +0.053] |
 | QSAL − B1 | V | −0.035 [−0.104, +0.029] | −0.057 [−0.143, +0.021] |
 | B1 − B2 | A | −0.003 [−0.037, +0.027] | −0.008 [−0.052, +0.030] |
 
