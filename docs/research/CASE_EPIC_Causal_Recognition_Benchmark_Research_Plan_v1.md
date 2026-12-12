@@ -99,3 +99,7 @@ Codex must report:
 - Git research/integration SHAs and verified archive output.
 
 A valid negative or partially comparable result is still scientific evidence. No claimed quantum advantage, deployed forecasting skill, realistic real-time recognition or official benchmark superiority without direct support.
+
+## 12 December 2026 clarification
+
+Stage A established that all five official Scenario 2 training folds include sealed CASE participants and that three testing folds include them. Official replication is blocked under the unchanged sealed boundary. The primary condition may proceed as a separately named guarded development benchmark after its own preflight. The authentic VSL code and preprint were located. Their published scores remain an external offline literature reference. See the [external protocol audit](CASE_EPIC_External_Protocol_and_VSL_Reproducibility_Audit_v1.md) for the fold evidence, model-code caveats and reproducibility details.
