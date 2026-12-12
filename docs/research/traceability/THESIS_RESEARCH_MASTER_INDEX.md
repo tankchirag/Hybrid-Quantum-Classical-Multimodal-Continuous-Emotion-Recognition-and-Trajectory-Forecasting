@@ -1,6 +1,6 @@
 # Thesis Research Master Index
 
-**Hybrid Quantum–Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting**  
+**Hybrid Quantum–Classical Multimodal Continuous Emotion Recognition and Trajectory Forecasting**
 Evidence reviewed through the integrated baseline of 13 December 2026.
 
 - [Dataset and protocol registry](DATASET_AND_PROTOCOL_REGISTRY.md) gives input, target, grouping, timing and authorization contracts.
