@@ -1,0 +1,20 @@
+{
+  "status": "development-only synthetic preflight; pilot pending real alignment and frozen design",
+  "protocol": "EPiC-inspired guarded CASE-V2 H0 recognition",
+  "fit": [11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+  "inner": [6,7,8,9,10],
+  "confirmation": [1,2,3,4,5],
+  "methods": ["b1","b2","b3","qsal"],
+  "waveform_sample_rate_hz": 1000,
+  "native_annotation_rate_hz": 20,
+  "primary_prediction_rate_hz": 2,
+  "history_frames": 120,
+  "guard_ms": 5000,
+  "target_maximum_age_ms": 50,
+  "training_loss": "current VA MSE",
+  "forecast_loss_weight": 0,
+  "history_mode": "H0",
+  "selection": "first minimum participant-macro inner recognition error",
+  "official_epic_scoring": false,
+  "case_joystick_units_per_normalized_unit": 26225
+}

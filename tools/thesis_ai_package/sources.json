@@ -122,7 +122,9 @@
     "tests/test_case_causal_preprocessing.py",
     "tests/test_case_guarded_waveform.py",
     "tests/test_case_v2_causal_h0_h2.py",
-    "tests/test_qsal_gradients.py"
+    "tests/test_qsal_gradients.py",
+    "training/case_epic_recognition.py",
+    "tests/test_case_epic_recognition.py"
   ],
   "Configurations": [
     "configs/base.yaml",
@@ -141,6 +143,7 @@
     "configs/omg_qsal.yaml",
     "configs/training/default.yaml",
     "configs/training_quantum_attribution_v1.json",
-    "pyproject.toml"
+    "pyproject.toml",
+    "configs/case_epic_recognition_v1.json"
   ]
 }

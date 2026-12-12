@@ -262,7 +262,9 @@ def verify_archive(path, files, originals):
                     raise ValueError(f"Source fence mismatch: {path}")
 
 
-def export(revision, previous, destination):
+def export(revision, previous, destination, archive_name=FILENAME):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*\.zip", archive_name):
+        raise ValueError("Expected a safe .zip filename")
     commit = git("rev-parse","--verify",revision+"^{commit}").decode().strip()
     if commit!=git("rev-parse",f"refs/heads/{BRANCH}").decode().strip():
         raise ValueError(f"Expected frozen {BRANCH} tip")
@@ -272,7 +274,7 @@ def export(revision, previous, destination):
     size = sum(map(len,files.values()))
     if size>LIMIT:
         raise ValueError(f"Archive text exceeds {LIMIT} bytes ({size})")
-    target = destination/FILENAME
+    target = destination/archive_name
     receipt = target.with_suffix(".manifest.json")
     if target.exists() or receipt.exists():
         raise FileExistsError(target)
@@ -311,5 +313,6 @@ if __name__=="__main__":
     parser.add_argument("--commit",default="HEAD")
     parser.add_argument("--previous",type=Path,required=True)
     parser.add_argument("--destination",type=Path,required=True)
+    parser.add_argument("--archive-name", default=FILENAME)
     args = parser.parse_args()
-    export(args.commit,args.previous,args.destination.resolve(strict=True))
+    export(args.commit,args.previous,args.destination.resolve(strict=True),args.archive_name)
