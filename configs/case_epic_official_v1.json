@@ -1,0 +1,14 @@
+{
+  "protocol": "EPiC Scenario 2 official fold 0 and native test keys, documented RMSE implementation",
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 24,
+  "context_ms": 2000,
+  "training_and_inner_stride_ms": 5000,
+  "inner_original_case_ids": [1, 7, 16, 24],
+  "test_native_stride_ms": 50,
+  "test_points_per_clip": 600,
+  "optimizer": "AdamW 0.0001, weight decay 0.0001, clip 0.5",
+  "objective": "current VA MSE only; H0; normalized as (released VA - 5) / 4.5",
+  "selection": "first minimum sum of inner participant-macro recognition MSE"
+}
