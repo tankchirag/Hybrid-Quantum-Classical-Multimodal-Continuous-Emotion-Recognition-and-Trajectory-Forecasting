@@ -103,3 +103,7 @@ A valid negative or partially comparable result is still scientific evidence. No
 ## 12 December 2026 clarification
 
 Stage A established that all five official Scenario 2 training folds include sealed CASE participants and that three testing folds include them. Official replication is blocked under the unchanged sealed boundary. The primary condition may proceed as a separately named guarded development benchmark after its own preflight. The authentic VSL code and preprint were located. Their published scores remain an external offline literature reference. See the [external protocol audit](CASE_EPIC_External_Protocol_and_VSL_Reproducibility_Audit_v1.md) for the fold evidence, model-code caveats and reproducibility details.
+
+## 12 December 2026 official protocol amendment
+
+The user released participants 26–30 for official Scenario 2 recognition and reproducible preparation only. The text above records the earlier restriction and historical state. [Scope and implications](CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md)

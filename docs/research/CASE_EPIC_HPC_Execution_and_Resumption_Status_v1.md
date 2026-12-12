@@ -27,3 +27,7 @@ python -m pytest -q -p no:cacheprovider tests/test_case_epic_recognition.py \
 ## Resume after disconnection
 
 The CPU preflight completed; no training jobs are queued by this milestone. The durable Git branch, pinned clones and Slurm logs support resumption. After reconnecting, inspect the run receipt, recover the frozen sources, then implement the real recognition-only eligibility audit on participants 1–25. Only after a clean manifest and comparison design should a limited B2 pilot be submitted. No interactive Codex work is assumed to persist after disconnect. [External audit](CASE_EPIC_External_Protocol_and_VSL_Reproducibility_Audit_v1.md) · [Experiment design](CASE_EPIC_Four_Method_Recognition_Experiment_Design_v1.md)
+
+## 12 December 2026 official protocol amendment
+
+The user released participants 26–30 for official Scenario 2 recognition and reproducible preparation only. The text above records the earlier restriction and historical state. [Scope and implications](CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md)

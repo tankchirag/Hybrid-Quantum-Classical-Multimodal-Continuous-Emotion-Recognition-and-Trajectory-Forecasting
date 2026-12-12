@@ -50,3 +50,7 @@ The organizer synthesis used an absolute-error mixed-effects comparison rather t
 - Web access to the OSF page and API failed. An HPC request to the top-level OSF storage API returned HTTP 200 with an empty listing. This does not prove the project lacks nested components or an official scorer. A future scorer audit should locate the specific code or supplement, pin its revision and test it using synthetic or authorized metadata-only fixtures.
 - Springer returned a subscription preview. The author preprint and team code were available and examined independently.
 - No dependency installation, VSL inference, metric reproduction, scorer parity test, official participant payload access or external artifact authentication beyond the sources listed was performed.
+
+## 12 December 2026 official protocol amendment
+
+The user released participants 26–30 for official Scenario 2 recognition and reproducible preparation only. The text above records the earlier restriction and historical state. [Scope and implications](CASE_EPIC_Official_Cohort_Release_and_Protocol_Amendment_2026-12-12.md)
