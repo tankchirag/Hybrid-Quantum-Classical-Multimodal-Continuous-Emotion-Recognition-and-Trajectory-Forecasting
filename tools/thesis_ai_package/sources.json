@@ -79,7 +79,9 @@
     "tools/diagnostics/case_epic_causal_manifest.py",
     "tools/diagnostics/case_epic_four_results.py",
     "tools/diagnostics/audit_case_epic_four_interfaces.py",
-    "tools/diagnostics/case_epic_organizer_replay.py"
+    "tools/diagnostics/case_epic_organizer_replay.py",
+    "tools/diagnostics/case_epic_authenticity.py",
+    "tools/diagnostics/case_epic_inner_controls.py"
   ],
   "OMG data and targets": [
     "datasets/adapters/omg_training_batch.py",
@@ -130,7 +132,8 @@
     "training/case_epic_recognition.py",
     "tests/test_case_epic_recognition.py",
     "training/case_epic_official.py",
-    "tests/test_case_epic_official.py"
+    "tests/test_case_epic_official.py",
+    "training/case_epic_adequacy.py"
   ],
   "Configurations": [
     "configs/base.yaml",
@@ -152,6 +155,7 @@
     "pyproject.toml",
     "configs/case_epic_recognition_v1.json",
     "configs/case_epic_official_v1.json",
-    "configs/case_epic_four_method_v1.json"
+    "configs/case_epic_four_method_v1.json",
+    "configs/case_epic_adequacy_v1.json"
   ]
 }
