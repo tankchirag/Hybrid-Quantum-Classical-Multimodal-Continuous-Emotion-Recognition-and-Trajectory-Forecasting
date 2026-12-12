@@ -117,7 +117,9 @@ The historical selected weights were played on the same dense inner timeline. Fo
 | ALL_RIDGE | — | 2.144 / 1.766 | — | 0.122 / 0.134 |
 | EDA_RIDGE | — | 1.823 / 1.587 | — | 0.082 / 0.097 |
 
-The denser seed-42 recipe yielded a lower selected inner error for B3.
+Preserving the original timing lowered inner RMSE versus the 10-anchor shift in all eight method-by-dimension comparisons. This shows some sensitivity to physiology timing on this validation group. The result uses the same group that selected the checkpoints, and the wrapped shift can also break clip-phase associations.
+
+The denser seed-42 recipe yielded a lower selected inner error for B3. B3’s dense best rose from 5.533 at seed 42 to 6.740 at seed 43, above that seed’s initial 6.134. B2 recorded the lowest joint inner MSE at both dense seeds and in the sparse seed-42 comparison on this one split.
 
 B3 started at the same measured error in its paired arms. Training its circuit weights lowered selected joint inner MSE by 1.753 versus freezing. This comparison fixes model implementation and data within the method but uses one seed and one inner group.
 
