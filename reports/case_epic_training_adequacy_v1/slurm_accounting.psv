@@ -1,0 +1,14 @@
+14517|FAILED|00:00:07|2:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=18G,node=1
+14518|COMPLETED|00:10:07|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=18G,node=1
+14519|COMPLETED|00:00:19|0:0|billing=2,cpu=2,mem=8G,node=1
+14520|COMPLETED|00:04:56|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=18G,node=1
+14521|COMPLETED|00:04:53|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=18G,node=1
+14522|COMPLETED|00:10:31|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=18G,node=1
+14523|COMPLETED|00:25:12|0:0|billing=4,cpu=4,gres/gpu:nvidia_a100_80gb_pcie_2g.20gb=1,gres/gpu=1,mem=18G,node=1
+14524|COMPLETED|00:00:18|0:0|billing=2,cpu=2,mem=8G,node=1
+14525|COMPLETED|00:00:08|0:0|billing=2,cpu=2,mem=8G,node=1
+14526|COMPLETED|00:00:08|0:0|billing=2,cpu=2,mem=8G,node=1
+14527|COMPLETED|00:00:13|0:0|billing=2,cpu=2,mem=4G,node=1
+14528|COMPLETED|00:00:29|0:0|billing=2,cpu=2,gres/gpu:nvidia_a100_80gb_pcie=1,gres/gpu=1,mem=8G,node=1
+14529|COMPLETED|00:00:32|0:0|billing=2,cpu=2,mem=10G,node=1
+14530|COMPLETED|00:00:10|0:0|billing=2,cpu=2,mem=4G,node=1
