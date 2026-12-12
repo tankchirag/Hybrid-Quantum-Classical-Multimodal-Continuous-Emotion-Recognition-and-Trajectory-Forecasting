@@ -1,0 +1,16 @@
+{
+  "fold": 1,
+  "configurations": {
+    "b1": [["dense", 42], ["dense", 43], ["sparse", 42]],
+    "b2": [["dense", 42], ["dense", 43], ["sparse", 42]],
+    "b3": [["dense", 42], ["dense", 43], ["sparse", 42], ["frozen", 42]],
+    "qsal": [["dense", 42], ["dense", 43], ["sparse", 42], ["frozen", 42]]
+  },
+  "dense_spacing_ms": 1000,
+  "sparse_spacing_ms": 5000,
+  "minimum_epochs": 6,
+  "maximum_epochs": 10,
+  "patience": 3,
+  "selection": "first minimum sum of inner participant-macro VA MSE",
+  "batch_size": 24
+}

@@ -1,0 +1,2537 @@
+{
+  "fold1_training_batch_fusion_gradient_norms": {
+    "b1": {
+      "fusion.attn.in_proj_bias": 0.020356066524982452,
+      "fusion.attn.in_proj_weight": 0.04030757024884224,
+      "fusion.attn.out_proj.bias": 0.029261449351906776,
+      "fusion.attn.out_proj.weight": 0.046342212706804276,
+      "fusion.input_proj.bias": 0.03883986175060272,
+      "fusion.input_proj.weight": 0.17105743288993835,
+      "fusion.norm.bias": 0.02300996147096157,
+      "fusion.norm.weight": 0.00692296028137207,
+      "fusion.to_transformer.bias": 0.025862516835331917,
+      "fusion.to_transformer.weight": 0.07741396874189377
+    },
+    "b2": {
+      "fusion.to_transformer.bias": 0.01735423319041729,
+      "fusion.to_transformer.weight": 0.2578009068965912,
+      "fusion.token_projection.bias": 0.013604016043245792,
+      "fusion.token_projection.weight": 0.16920028626918793
+    },
+    "b3": {
+      "fusion.angle_encoder.bias": 0.0023129251785576344,
+      "fusion.angle_encoder.weight": 0.004481093492358923,
+      "fusion.post_projection.bias": 0.005975103937089443,
+      "fusion.post_projection.weight": 0.009515234269201756,
+      "fusion.pqc.phi": 2.609144212328829e-05,
+      "fusion.pqc.theta": 0.001269447966478765,
+      "fusion.source_aggregation.bias": 0.0012399061815813184,
+      "fusion.source_aggregation.weight": 0.001357163186185062,
+      "fusion.source_projection.bvp.bias": 0.00012201124627608806,
+      "fusion.source_projection.bvp.weight": 0.0013434604043141007,
+      "fusion.source_projection.ecg.bias": 0.00012201124627608806,
+      "fusion.source_projection.ecg.weight": 0.0013599260710179806,
+      "fusion.source_projection.emg_coru.bias": 0.00012201124627608806,
+      "fusion.source_projection.emg_coru.weight": 0.0014202316524460912,
+      "fusion.source_projection.emg_trap.bias": 0.00012201124627608806,
+      "fusion.source_projection.emg_trap.weight": 0.0013948166742920876,
+      "fusion.source_projection.emg_zygo.bias": 0.00012201124627608806,
+      "fusion.source_projection.emg_zygo.weight": 0.0014541605487465858,
+      "fusion.source_projection.gsr.bias": 0.00012201124627608806,
+      "fusion.source_projection.gsr.weight": 0.0013757635606452823,
+      "fusion.source_projection.rsp.bias": 0.00012201124627608806,
+      "fusion.source_projection.rsp.weight": 0.0013828956289216876,
+      "fusion.source_projection.skt.bias": 0.00012201124627608806,
+      "fusion.source_projection.skt.weight": 0.0013835289282724261
+    },
+    "qsal": {
+      "fusion.attention.log_sigma": 0.001151973265223205,
+      "fusion.fused_to_model.bias": 0.04041335731744766,
+      "fusion.fused_to_model.weight": 0.19072625041007996,
+      "fusion.k_pqc.phi": 0.0006939818267710507,
+      "fusion.k_pqc.theta": 0.0072012655436992645,
+      "fusion.pqc_to_fused.bias": 0.03808426856994629,
+      "fusion.pqc_to_fused.weight": 0.0074735223315656185,
+      "fusion.q_pqc.phi": 0.0009812416974455118,
+      "fusion.q_pqc.theta": 0.005316676571965218,
+      "fusion.to_pqc_input.bias": 0.07427142560482025,
+      "fusion.to_pqc_input.weight": 0.6769415140151978,
+      "fusion.v_pqc.phi": 0.004011055920273066,
+      "fusion.v_pqc.theta": 0.038306694477796555
+    }
+  },
+  "initialization_sha256": {
+    "b1": {
+      "encoders": "c26d547fb9f4b8143e1c84a6dce414068b5ace252763b3b460ace9a324200f42",
+      "head": "746f4e623d9d77cc2a10705a6f08371b867c30343f3ecdabb6bf2d872d1c18a0",
+      "temporal": "5d976262f19f58d05e7bddd30ea24f6bc41bfb607ab9aca67f0d7628732f53bb"
+    },
+    "b2": {
+      "encoders": "88d45236870c7ca8de7b2f3404b3c91a55d00b3f85e10552c7897d637af6ef4a",
+      "head": "e970982307cd91204085b544b1faab7ece7c916472867b2c999b3a52d00bd05d",
+      "temporal": "ca719911496fd17196d3c365604cb5c1424fca9d7bef35bc6bf8a0ca9f7ab475"
+    },
+    "b3": {
+      "encoders": "3b0540cb1d176ae7a92bbe3accddc0dc56b46f961f3cec1fcbd14508a177bb58",
+      "head": "44f479142f49307f4aa6c05baf820379195c6cde30013e22de8525155b20b20a",
+      "temporal": "c45dd7fd587994a8bd09c372a7d5a1cd010a95bc59a4fd5247741e790b798d02"
+    },
+    "qsal": {
+      "encoders": "bfe342595c869bcd5f1ae3f63e5ea1304c2b1a60e4fb36633c89782542997e20",
+      "head": "9cd273617c6c754f2b216bf09af4aa2c601297c4ed3d963209471dd680526bd3",
+      "temporal": "2484bd20b4320ad09e68c17e7ae947b855a03950f788dff2bd8fd469040b435e"
+    }
+  },
+  "records": [
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9278030437155773,
+            "relative_l2": 0.02253034517569874,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.20879064721254642,
+            "relative_l2": 0.012271507568041537,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19096213196492043,
+            "relative_l2": 0.020462387170333423,
+            "tensors": 8
+          },
+          "path": "train_f0_b1/epoch_1.pt",
+          "sha256": "c2dd873055249079464afe8bde126a76a0d185469c9d6073bbaf625eb41edd23",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5034909368224607,
+            "relative_l2": 0.0108279974298126,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9054446248793643,
+            "relative_l2": 0.02197534155796572,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.31771463568521197,
+            "relative_l2": 0.018667930701294445,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.16967454684367692,
+            "relative_l2": 0.01819260131369841,
+            "tensors": 8
+          },
+          "path": "train_f0_b1/epoch_2.pt",
+          "sha256": "04bd30f3f70003a6f8a05671c71e08314b7a3b8deec23cd6cd1734dc937b12a3",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5672701567057807,
+            "relative_l2": 0.011287188142831979,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6240534858978132,
+            "relative_l2": 0.015131442825444172,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.23327416936246,
+            "relative_l2": 0.013688707550057433,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14228734502697868,
+            "relative_l2": 0.015260536009933032,
+            "tensors": 8
+          },
+          "path": "train_f0_b1/epoch_3.pt",
+          "sha256": "47792976ea04825f3ebe512c549d51c2cad8bd212dce71e40ce013c67ca57b87",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5481667734599682,
+            "relative_l2": 0.011148998025616424,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 0,
+      "method": "b1",
+      "parameters": 8025284,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.734250840020883,
+            "relative_l2": 0.017830211900327162,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.18527633548270156,
+            "relative_l2": 0.010889472222098419,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1910075093958951,
+            "relative_l2": 0.020467249550910366,
+            "tensors": 8
+          },
+          "path": "train_f1_b1/epoch_1.pt",
+          "sha256": "efb9a3ed17eb9b1b2e53e5e313cf013fe8766d0fc278f510ec94bb876cc25361",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4798449368242357,
+            "relative_l2": 0.010657701207244573,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.946733749727875,
+            "relative_l2": 0.022981783510455288,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.291238368973311,
+            "relative_l2": 0.01711349717371603,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.15365310038949134,
+            "relative_l2": 0.016472554545735898,
+            "tensors": 8
+          },
+          "path": "train_f1_b1/epoch_2.pt",
+          "sha256": "b7e4ff87915e4faaaf666656cec2acc5683ae94dfa0fd08a4c7e33e3c112f015",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.3420371577306482,
+            "relative_l2": 0.00966507054808482,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7864534607276431,
+            "relative_l2": 0.01907063966863157,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.21795663421949632,
+            "relative_l2": 0.012793412949770308,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.13950687099989562,
+            "relative_l2": 0.014959993050478137,
+            "tensors": 8
+          },
+          "path": "train_f1_b1/epoch_3.pt",
+          "sha256": "eb54ab519cfe0f96093fadbdfad39bfd8b91d23f52609b09ce783de8e35c531e",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.6530822817208715,
+            "relative_l2": 0.011904789852815328,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 1,
+      "method": "b1",
+      "parameters": 8025284,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9403921900078249,
+            "relative_l2": 0.022836054251943867,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.24360126466970064,
+            "relative_l2": 0.014317474479283514,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.20168899522268116,
+            "relative_l2": 0.02161181521056836,
+            "tensors": 8
+          },
+          "path": "train_f2_b1/epoch_1.pt",
+          "sha256": "0232b33e7305e7bcedce392749d192a9b3aeab20976733ba140b2f62cb05e4e8",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5446699441583134,
+            "relative_l2": 0.011124564688500038,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.717692937931639,
+            "relative_l2": 0.01741790648207121,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.25321762668092185,
+            "relative_l2": 0.014873968909237175,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1643184655841511,
+            "relative_l2": 0.017617961188445726,
+            "tensors": 8
+          },
+          "path": "train_f2_b1/epoch_2.pt",
+          "sha256": "99d990b87353f718826320216737cfc05f24c56089a77adebc53c3e0d169eb92",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.484505259299376,
+            "relative_l2": 0.010691062281423433,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7728328552024106,
+            "relative_l2": 0.01874422911953406,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.2592043818188708,
+            "relative_l2": 0.015210699255937217,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.13937457638142636,
+            "relative_l2": 0.014948801894724256,
+            "tensors": 8
+          },
+          "path": "train_f2_b1/epoch_3.pt",
+          "sha256": "8d8146716b3787535afb4620e0339fca8dce7924c099cd595b1f12d1bd1ebc96",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.7788340735430277,
+            "relative_l2": 0.012810287975068608,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 2,
+      "method": "b1",
+      "parameters": 8025284,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7290022597965446,
+            "relative_l2": 0.017702757776375245,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.17009792762450487,
+            "relative_l2": 0.009997373129589409,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19129292425751213,
+            "relative_l2": 0.020497832941148427,
+            "tensors": 8
+          },
+          "path": "train_f3_b1/epoch_1.pt",
+          "sha256": "cc2cb5de5f7eedf80d5aafd747000315cf19a9c3b9a5b272570f8ec453142703",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.500517602966319,
+            "relative_l2": 0.010806583764745673,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.1705150766449577,
+            "relative_l2": 0.028414135265310895,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.28343793029475434,
+            "relative_l2": 0.016656380158218624,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14450923963958007,
+            "relative_l2": 0.015495154543734959,
+            "tensors": 8
+          },
+          "path": "train_f3_b1/epoch_2.pt",
+          "sha256": "260c5d3330ca045b447571613aa4c8ef8266699c6f67f33380da223007649feb",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.2685970805868068,
+            "relative_l2": 0.009136208743316254,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9613213931601938,
+            "relative_l2": 0.023304104798826435,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.35327460460792115,
+            "relative_l2": 0.020739500502098246,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.16195912598143325,
+            "relative_l2": 0.017370048917816863,
+            "tensors": 8
+          },
+          "path": "train_f3_b1/epoch_3.pt",
+          "sha256": "b7d9825e4f311334132b5c0a8819883234db137fb730bc53dce11878cb428055",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.832660962019869,
+            "relative_l2": 0.013198131740983299,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 3,
+      "method": "b1",
+      "parameters": 8025284,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6930822637025674,
+            "relative_l2": 0.016830493004030795,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.18991098521297728,
+            "relative_l2": 0.011161870147961462,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19795274876457936,
+            "relative_l2": 0.0212114608533835,
+            "tensors": 8
+          },
+          "path": "train_f4_b1/epoch_1.pt",
+          "sha256": "c2c67f9583b4eb93f8ef6d945689ebc823175a933969841b2df4beb6ebaf56aa",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4454971474317568,
+            "relative_l2": 0.010410331724560806,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.814035706108301,
+            "relative_l2": 0.01976248048187372,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.24227259809900353,
+            "relative_l2": 0.014236452254945811,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.16956377195698413,
+            "relative_l2": 0.018181306341933507,
+            "tensors": 8
+          },
+          "path": "train_f4_b1/epoch_2.pt",
+          "sha256": "747d4ef4f3f1993b2bef525c0bc05c4055d25bf3bd924de72b2a8a27b49f1a13",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4456288548538927,
+            "relative_l2": 0.010411165691148597,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32205687,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6187667174200615,
+            "relative_l2": 0.015012203972249092,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 10,
+            "l2": 0.206807226183934,
+            "relative_l2": 0.01214448494854196,
+            "tensors": 10
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1425708180823421,
+            "relative_l2": 0.01529144074843056,
+            "tensors": 8
+          },
+          "path": "train_f4_b1/epoch_3.pt",
+          "sha256": "ba6b7f4e7c21c1a1cff15edd9dbff45ba6462c6981d78bac280700af0be41515",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.3513866375178432,
+            "relative_l2": 0.009732049281108112,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 4,
+      "method": "b1",
+      "parameters": 8025284,
+      "selected_epoch": 1
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9094383898321625,
+            "relative_l2": 0.022097604951369563,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.35694540473962816,
+            "relative_l2": 0.034438664617097756,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1903892118744273,
+            "relative_l2": 0.020456582791734415,
+            "tensors": 8
+          },
+          "path": "train_f0_b2/epoch_1.pt",
+          "sha256": "94d1a324883888293922aa1ec9f279c426b7e247d43a609f968bb5ab35768676",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.6080702097034654,
+            "relative_l2": 0.011550774824485136,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8301732048326712,
+            "relative_l2": 0.020159757932122737,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3523703522304493,
+            "relative_l2": 0.03396977211781777,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.15531818014597135,
+            "relative_l2": 0.016699403651806263,
+            "tensors": 8
+          },
+          "path": "train_f0_b2/epoch_2.pt",
+          "sha256": "6791505c58d0e95af0389b88a1379a81d9c219ee39465d3626c4a8c0ad7c6ef1",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.6437733049010363,
+            "relative_l2": 0.011806846012389351,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6674467588755609,
+            "relative_l2": 0.01619328061870723,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3108504463985806,
+            "relative_l2": 0.029922976479398528,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1352529936694237,
+            "relative_l2": 0.014547419308557751,
+            "tensors": 8
+          },
+          "path": "train_f0_b2/epoch_3.pt",
+          "sha256": "1e5fd1dc6ea28ed1df845f019565bbe6a65157188c5e131243870c548d26ef89",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.884908724888854,
+            "relative_l2": 0.013538103428988868,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 0,
+      "method": "b2",
+      "parameters": 8123204,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.735974691523048,
+            "relative_l2": 0.017882770476055878,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.30101793303682933,
+            "relative_l2": 0.0290426925292658,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1978950205638626,
+            "relative_l2": 0.02126305283991983,
+            "tensors": 8
+          },
+          "path": "train_f1_b2/epoch_1.pt",
+          "sha256": "4989bbef3d43e536f0822ad45e3198dbf9378fba45c7540c9636bee7b1417b52",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4745940916793527,
+            "relative_l2": 0.010592015328513109,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.0587237629693882,
+            "relative_l2": 0.025713743542123333,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3856163160998309,
+            "relative_l2": 0.03718061912846769,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1516775147198643,
+            "relative_l2": 0.0163084558282748,
+            "tensors": 8
+          },
+          "path": "train_f1_b2/epoch_2.pt",
+          "sha256": "ae21629592a86255a5cd6622c06e14bbc97d42161bec8e504e48768cb0d7548a",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.6272914913108325,
+            "relative_l2": 0.011688578192813753,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7685377472051703,
+            "relative_l2": 0.01864382735495667,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3416944649621711,
+            "relative_l2": 0.03289226334686365,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14555474897309903,
+            "relative_l2": 0.01565592393698222,
+            "tensors": 8
+          },
+          "path": "train_f1_b2/epoch_3.pt",
+          "sha256": "cd09cf00676ab5a58cf26510a7ec1659dc9d0402e5016bb2380b7eab34e344de",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.7825366162464753,
+            "relative_l2": 0.012803068132029393,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 1,
+      "method": "b2",
+      "parameters": 8123204,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9125264114910487,
+            "relative_l2": 0.022172637942567498,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3552869435448229,
+            "relative_l2": 0.034278653623511686,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.20060952566604673,
+            "relative_l2": 0.02155471589065004,
+            "tensors": 8
+          },
+          "path": "train_f2_b2/epoch_1.pt",
+          "sha256": "25143112ec33d62fb17c92acf573394dbb586a3f3ea453daf30084f6030ccf72",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5319819381000623,
+            "relative_l2": 0.011004232461613278,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8777444518727078,
+            "relative_l2": 0.02131455400113736,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.40771837509045816,
+            "relative_l2": 0.039298453431417336,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1732871936163263,
+            "relative_l2": 0.018630966137560212,
+            "tensors": 8
+          },
+          "path": "train_f2_b2/epoch_2.pt",
+          "sha256": "73a46adfa2f88b2a24dc4ddfe8f3f4550e8896c98a97f81a2a09bb6c317a2ed5",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.8795405890464252,
+            "relative_l2": 0.013500397677538316,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6998225887902682,
+            "relative_l2": 0.01697892904851261,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3401472379758568,
+            "relative_l2": 0.03272334433488725,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14415194137008686,
+            "relative_l2": 0.015504105516707854,
+            "tensors": 8
+          },
+          "path": "train_f2_b2/epoch_3.pt",
+          "sha256": "3f59024cdedb5ac9eeb95f301b0800a15c46fd2c2f9f015e0c4697117a9ad3dd",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.8975154129057692,
+            "relative_l2": 0.013628454059154537,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 2,
+      "method": "b2",
+      "parameters": 8123204,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6603667152986841,
+            "relative_l2": 0.01604564197075177,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3046462991511763,
+            "relative_l2": 0.029392763106056628,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19426028637492582,
+            "relative_l2": 0.020872514740991336,
+            "tensors": 8
+          },
+          "path": "train_f3_b2/epoch_1.pt",
+          "sha256": "6a6d9ab5ac47e175dbb91fe60e7e44f8e9caef68ec58a2495d1aac98f34e26cc",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.495723729640575,
+            "relative_l2": 0.010743789603504483,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.0408288914026291,
+            "relative_l2": 0.025282098058736203,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.38689742641405767,
+            "relative_l2": 0.03730488210529056,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14722276768406126,
+            "relative_l2": 0.015829746309754315,
+            "tensors": 8
+          },
+          "path": "train_f3_b2/epoch_2.pt",
+          "sha256": "8fda0d4ea10a030914552293d512067b1f25b17aa3289415e516c9a2ed29776a",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4877160988586247,
+            "relative_l2": 0.010686001973969851,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7441319577791262,
+            "relative_l2": 0.018055315664367348,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.3175866560805139,
+            "relative_l2": 0.030571409427959047,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1363611818870827,
+            "relative_l2": 0.014667330548695678,
+            "tensors": 8
+          },
+          "path": "train_f3_b2/epoch_3.pt",
+          "sha256": "087bb094955b3b2389949fe43c18b829704108959380734243be791c04c9e624",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.829354088957701,
+            "relative_l2": 0.013139376347191459,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 3,
+      "method": "b2",
+      "parameters": 8123204,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [],
+      "epochs": [
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7331129220830436,
+            "relative_l2": 0.017813234978924744,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.32266850046861034,
+            "relative_l2": 0.031131573967862414,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.20052608304124778,
+            "relative_l2": 0.021545750304072128,
+            "tensors": 8
+          },
+          "path": "train_f4_b2/epoch_1.pt",
+          "sha256": "7b8a0961a6e4b763261e0e91445cd4a53c5ac73a032368f4001cf1bbff012082",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5275478233080724,
+            "relative_l2": 0.010972382197116656,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7402147554427189,
+            "relative_l2": 0.01797930000494629,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.342572461247138,
+            "relative_l2": 0.03303149025128633,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.15940453203884827,
+            "relative_l2": 0.017137535417284817,
+            "tensors": 8
+          },
+          "path": "train_f4_b2/epoch_2.pt",
+          "sha256": "2318efb05d9a2723ec4e627649211b52db51e8144aa23876e270b38eb284a487",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.7148181621490466,
+            "relative_l2": 0.012317186246397013,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 32595395,
+          "circuit_from_previous": {
+            "changed_tensors": 0,
+            "l2": 0.0,
+            "relative_l2": null,
+            "tensors": 0
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7156376240054092,
+            "relative_l2": 0.017371801107391602,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 4,
+            "l2": 0.28241834285206946,
+            "relative_l2": 0.02719669069646611,
+            "tensors": 4
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1369736439104484,
+            "relative_l2": 0.01473462206531584,
+            "tensors": 8
+          },
+          "path": "train_f4_b2/epoch_3.pt",
+          "sha256": "9da7105659839a83b58befa6af648365c6c4b344e3cb1191026354d9efc17b9e",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5623678461246013,
+            "relative_l2": 0.011221524637369985,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 4,
+      "method": "b2",
+      "parameters": 8123204,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.pqc.theta",
+        "fusion.pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.007783199159087965,
+            "relative_l2": 0.016703782249625355,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.320409913735718,
+            "relative_l2": 0.03208085161607561,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.2745186027247492,
+            "relative_l2": 0.020964697866673574,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.2029821231428303,
+            "relative_l2": 0.021834959322667102,
+            "tensors": 8
+          },
+          "path": "train_f0_b3/epoch_1.pt",
+          "sha256": "a78065887d718eccda2c2f2f9cc056ba580a97fff530b8cf2c1d5d9fa9f56912",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.54463274344546,
+            "relative_l2": 0.011129659985437959,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.007940559988398021,
+            "relative_l2": 0.01707430268051494,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.1483515497214924,
+            "relative_l2": 0.027876562732238194,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.23002235650443326,
+            "relative_l2": 0.017554722849695066,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1693355709191008,
+            "relative_l2": 0.018226477152995645,
+            "tensors": 8
+          },
+          "path": "train_f0_b3/epoch_2.pt",
+          "sha256": "7c44a904c89383fb12ce4d12cf87ba2ecc8d2f2bd3db2be878a04f84d405571a",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5950509564869755,
+            "relative_l2": 0.01149274647330471,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.00320335732160202,
+            "relative_l2": 0.006921469048692978,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7077631291228612,
+            "relative_l2": 0.01716696559325018,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.1423178733396788,
+            "relative_l2": 0.010852534555535217,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1452080279348374,
+            "relative_l2": 0.01563160606697036,
+            "tensors": 8
+          },
+          "path": "train_f0_b3/epoch_3.pt",
+          "sha256": "530e34bd861507cf1c302683946acd85dba3ebde046595990d387b298fa920b5",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5014747316455137,
+            "relative_l2": 0.010817926272421546,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 0,
+      "method": "b3",
+      "parameters": 7837920,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.pqc.theta",
+        "fusion.pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.006031586388087652,
+            "relative_l2": 0.012944587898509633,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8197307499519961,
+            "relative_l2": 0.01991628529957242,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.15803254691660848,
+            "relative_l2": 0.012068779916272393,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.2169941372471211,
+            "relative_l2": 0.023342243576367327,
+            "tensors": 8
+          },
+          "path": "train_f1_b3/epoch_1.pt",
+          "sha256": "970ad3e7f1db946964dd993a33c02b0fe65f096503286c64a821e94a527e0789",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4117319404697193,
+            "relative_l2": 0.010172059704602072,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.007572061690708757,
+            "relative_l2": 0.016162498588420993,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.7098086639536643,
+            "relative_l2": 0.04152970524131965,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.3224628985974466,
+            "relative_l2": 0.024624704623984434,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.16211395856269595,
+            "relative_l2": 0.017452323584128994,
+            "tensors": 8
+          },
+          "path": "train_f1_b3/epoch_2.pt",
+          "sha256": "dd7403e90d13ee095038329bf4c4cbf223b13b22a9d8bdf8810db81fae7895ef",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.3588724219219366,
+            "relative_l2": 0.009791123531849962,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.003946214328521465,
+            "relative_l2": 0.008445444536579595,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7447422597596238,
+            "relative_l2": 0.01805233728931651,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.15137711061934248,
+            "relative_l2": 0.011544689318498808,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14327734342943033,
+            "relative_l2": 0.01542731489604956,
+            "tensors": 8
+          },
+          "path": "train_f1_b3/epoch_3.pt",
+          "sha256": "7b2f7b1508b1ea14c62eacf5b8ef2a23b22364b3b0b8e68379c4f2de53140732",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.150430258360005,
+            "relative_l2": 0.008288948975974547,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 1,
+      "method": "b3",
+      "parameters": 7837920,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [
+        "fusion.pqc.theta",
+        "fusion.pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.004231809575470737,
+            "relative_l2": 0.009082027097816912,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9535986206600282,
+            "relative_l2": 0.02316875655995099,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.19914883522440327,
+            "relative_l2": 0.015208787745309213,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.2105517075769133,
+            "relative_l2": 0.022649225946981575,
+            "tensors": 8
+          },
+          "path": "train_f2_b3/epoch_1.pt",
+          "sha256": "6c0ac9a96c538c8a1e43cbfe8944b67b04f506f3830a58f9931615b779dd29d3",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4318667800801543,
+            "relative_l2": 0.010317138798436123,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.014426616665738008,
+            "relative_l2": 0.030958464689807688,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.410742824114657,
+            "relative_l2": 0.034259296693948775,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.31521581123244374,
+            "relative_l2": 0.02406397541649971,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19054342077361694,
+            "relative_l2": 0.02051211764561262,
+            "tensors": 8
+          },
+          "path": "train_f2_b3/epoch_2.pt",
+          "sha256": "ce289518a76700f6dc68b26cc955827ccbcdb6c1028a54d872a0a5363c03c41f",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.7049513355473715,
+            "relative_l2": 0.012284728535427834,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.010262118832439536,
+            "relative_l2": 0.022227412458278292,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.9682983242509275,
+            "relative_l2": 0.023481357059210842,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.21943743970134982,
+            "relative_l2": 0.01672432593544332,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1490440405909437,
+            "relative_l2": 0.01604675429107782,
+            "tensors": 8
+          },
+          "path": "train_f2_b3/epoch_3.pt",
+          "sha256": "c0904e68588bb8cab86b584d864052b1b59925ca77ebec9b8a236d1ed806d850",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.986672783903982,
+            "relative_l2": 0.014313697786988171,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 2,
+      "method": "b3",
+      "parameters": 7837920,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.pqc.theta",
+        "fusion.pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.004860686489042465,
+            "relative_l2": 0.010431680731419878,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8558749009189781,
+            "relative_l2": 0.020794448309330665,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.1846689486218441,
+            "relative_l2": 0.01410297398714025,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.21354061433034877,
+            "relative_l2": 0.022970745184094813,
+            "tensors": 8
+          },
+          "path": "train_f3_b3/epoch_1.pt",
+          "sha256": "d136f7a734a35166aefb929f6d0b01a109538d76b1c497f60d92357b7ed4be57",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4648029269857623,
+            "relative_l2": 0.010554456127001996,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.009337937794408379,
+            "relative_l2": 0.020040120364413473,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.294542899529177,
+            "relative_l2": 0.03144180145447169,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.27682677485484125,
+            "relative_l2": 0.021135785262251124,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.15510933186230544,
+            "relative_l2": 0.01669645317169858,
+            "tensors": 8
+          },
+          "path": "train_f3_b3/epoch_2.pt",
+          "sha256": "ae55b86a75df901aedb208311f5cbdaaf39c5f3c3af795a790b8bbf540bf643b",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4128097779011475,
+            "relative_l2": 0.010179656261904223,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.006008272327639773,
+            "relative_l2": 0.012968840371508156,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.010116184029254,
+            "relative_l2": 0.024512035945109093,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.22085831523890848,
+            "relative_l2": 0.01684614951043961,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.15551129184636087,
+            "relative_l2": 0.01674317374320323,
+            "tensors": 8
+          },
+          "path": "train_f3_b3/epoch_3.pt",
+          "sha256": "514f0db8421d5a35f286b17ebacbb18ae5d903570d10c722ab30cc9c41c3efde",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5798262465074255,
+            "relative_l2": 0.01138259086009367,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 3,
+      "method": "b3",
+      "parameters": 7837920,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.pqc.theta",
+        "fusion.pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.004062520365372901,
+            "relative_l2": 0.008718709900751036,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8240728090671637,
+            "relative_l2": 0.020021780534599715,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.1741800574384883,
+            "relative_l2": 0.01330194836471293,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.20620039673418294,
+            "relative_l2": 0.02218115174527248,
+            "tensors": 8
+          },
+          "path": "train_f4_b3/epoch_1.pt",
+          "sha256": "d5621c03a1be1acfda63e427e9eafcd0fa79fd16c99589f100efe9288d454936",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4723476352470275,
+            "relative_l2": 0.01060881858823657,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.01393256470131772,
+            "relative_l2": 0.029924919772843336,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 1.3317729146375388,
+            "relative_l2": 0.03234849931958664,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.28581502632850264,
+            "relative_l2": 0.021824175263640243,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1870994317828735,
+            "relative_l2": 0.02014219950652623,
+            "tensors": 8
+          },
+          "path": "train_f4_b3/epoch_2.pt",
+          "sha256": "a843d04d7a5bedaadb9668590ee72f4e7a6ac012de14202c5c73791d3bbe8b7b",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.7791340653121768,
+            "relative_l2": 0.012819153933115649,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31455037,
+          "circuit_from_previous": {
+            "changed_tensors": 2,
+            "l2": 0.004588111340046742,
+            "relative_l2": 0.009969945540710698,
+            "tensors": 2
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6420919013508508,
+            "relative_l2": 0.015581510273218585,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 24,
+            "l2": 0.14908110193062923,
+            "relative_l2": 0.011371581793444446,
+            "tensors": 24
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.154025045933352,
+            "relative_l2": 0.016585932467059722,
+            "tensors": 8
+          },
+          "path": "train_f4_b3/epoch_3.pt",
+          "sha256": "4513114ca4617c450d208a6339aa77bd70b1de928051995199c3ccdb33b62873",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.3026816482638257,
+            "relative_l2": 0.009385676204206165,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 4,
+      "method": "b3",
+      "parameters": 7837920,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [
+        "fusion.q_pqc.theta",
+        "fusion.q_pqc.phi",
+        "fusion.k_pqc.theta",
+        "fusion.k_pqc.phi",
+        "fusion.v_pqc.theta",
+        "fusion.v_pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.016545186606400884,
+            "relative_l2": 0.01911499704570632,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7553118781430646,
+            "relative_l2": 0.01834350679751398,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.29826992271286384,
+            "relative_l2": 0.021309597900464744,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.18662301747858076,
+            "relative_l2": 0.020118895788031648,
+            "tensors": 8
+          },
+          "path": "train_f0_qsal/epoch_1.pt",
+          "sha256": "ef87c19cf5961e9c9f65c131500658af0b580fd12104712ea066fa3d5bd3117a",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4819941891643107,
+            "relative_l2": 0.010677075241258308,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.018049691411946515,
+            "relative_l2": 0.02092780449504613,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.5607365066735082,
+            "relative_l2": 0.013614740402565858,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.33838687572291054,
+            "relative_l2": 0.024148500081085558,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1429269593256723,
+            "relative_l2": 0.015417396464789313,
+            "tensors": 8
+          },
+          "path": "train_f0_qsal/epoch_2.pt",
+          "sha256": "fe843d0db0bbb49121d4e6d1154d5ce4e2e951207528a204e4ed7a740baa1b89",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.427551621830557,
+            "relative_l2": 0.010284680465271787,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.013326989428121935,
+            "relative_l2": 0.015483689279935068,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.5685880877847026,
+            "relative_l2": 0.013805146781302268,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.17825775997645527,
+            "relative_l2": 0.01269264007064016,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.12288288289188594,
+            "relative_l2": 0.013258007695776041,
+            "tensors": 8
+          },
+          "path": "train_f0_qsal/epoch_3.pt",
+          "sha256": "bb4f5700e907b7ec16db556088d56f571978b1e0255550642aebd3a1d86253a1",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.1814166486994238,
+            "relative_l2": 0.00851100844271224,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 0,
+      "method": "qsal",
+      "parameters": 7886417,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.q_pqc.theta",
+        "fusion.q_pqc.phi",
+        "fusion.k_pqc.theta",
+        "fusion.k_pqc.phi",
+        "fusion.v_pqc.theta",
+        "fusion.v_pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.019406711588762855,
+            "relative_l2": 0.022420976173370112,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.666143330960092,
+            "relative_l2": 0.01617795916254684,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.2663763649550517,
+            "relative_l2": 0.01903099439511401,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19233144640225272,
+            "relative_l2": 0.02073429301062732,
+            "tensors": 8
+          },
+          "path": "train_f1_qsal/epoch_1.pt",
+          "sha256": "235fe27b0821d6616087ab81f7a0afdedf077dc758d28f388bfb4ec3cdab81a0",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.494643118808008,
+            "relative_l2": 0.010768204865459664,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.021913692250032365,
+            "relative_l2": 0.02541460974850074,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.665006526603661,
+            "relative_l2": 0.016149464526384757,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.34736789577159677,
+            "relative_l2": 0.024795598375813938,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14404058517031898,
+            "relative_l2": 0.015540689001513812,
+            "tensors": 8
+          },
+          "path": "train_f1_qsal/epoch_2.pt",
+          "sha256": "cf683ee524949e955e526421e5eabe81006ebe398118d1f260a5c1dc8796322b",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.1942556581178267,
+            "relative_l2": 0.008604011911515726,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.015831243545278224,
+            "relative_l2": 0.018471106411789402,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.8625787025297001,
+            "relative_l2": 0.020944134801824735,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.23969968720816,
+            "relative_l2": 0.017067356048468915,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.14068121754679427,
+            "relative_l2": 0.01518185923028224,
+            "tensors": 8
+          },
+          "path": "train_f1_qsal/epoch_3.pt",
+          "sha256": "a67f02dc5ad2b435f1ef9ee6db577805efef6f94af58eb859d8513401d159db7",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.5059854209940076,
+            "relative_l2": 0.010849633008225007,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 1,
+      "method": "qsal",
+      "parameters": 7886417,
+      "selected_epoch": 2
+    },
+    {
+      "circuit_names": [
+        "fusion.q_pqc.theta",
+        "fusion.q_pqc.phi",
+        "fusion.k_pqc.theta",
+        "fusion.k_pqc.phi",
+        "fusion.v_pqc.theta",
+        "fusion.v_pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.01534144813040781,
+            "relative_l2": 0.017724293032521668,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.760055268557909,
+            "relative_l2": 0.018458704792985565,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.2520270784309912,
+            "relative_l2": 0.018005823894497862,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19172803431144314,
+            "relative_l2": 0.020669242165687305,
+            "tensors": 8
+          },
+          "path": "train_f2_qsal/epoch_1.pt",
+          "sha256": "e57ade0c2a0347a0c12b6f53b1cd66bfb77d5e52c80eb35e5a9f9b102a60ff5f",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4716229780909913,
+            "relative_l2": 0.010602355514431817,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.020344230097043395,
+            "relative_l2": 0.023579705216362636,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6147439985673929,
+            "relative_l2": 0.014927064160214616,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.3163861021108274,
+            "relative_l2": 0.022587157382226723,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.13661255849123796,
+            "relative_l2": 0.014740551119620453,
+            "tensors": 8
+          },
+          "path": "train_f2_qsal/epoch_2.pt",
+          "sha256": "3804577ac256af7aac8326966651e801c5481572f282da3d5601de52d20113cc",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.181355522893333,
+            "relative_l2": 0.008511078403020365,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.019172713623353307,
+            "relative_l2": 0.022403711291002108,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.625566809364701,
+            "relative_l2": 0.01518784539087888,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.306448663848882,
+            "relative_l2": 0.02183544363350126,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.16198376483643107,
+            "relative_l2": 0.017482859484180192,
+            "tensors": 8
+          },
+          "path": "train_f2_qsal/epoch_3.pt",
+          "sha256": "441d2e7fde2fa434df9a45894f93bbef4880609086a15d4af8dccc8cc1943787",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4895519085667752,
+            "relative_l2": 0.010731208841012491,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 2,
+      "method": "qsal",
+      "parameters": 7886417,
+      "selected_epoch": 3
+    },
+    {
+      "circuit_names": [
+        "fusion.q_pqc.theta",
+        "fusion.q_pqc.phi",
+        "fusion.k_pqc.theta",
+        "fusion.k_pqc.phi",
+        "fusion.v_pqc.theta",
+        "fusion.v_pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.012590521899715634,
+            "relative_l2": 0.01454609093522446,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6799080612939452,
+            "relative_l2": 0.016512249449448905,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.2526268429902124,
+            "relative_l2": 0.018048673476767866,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.18587827376317026,
+            "relative_l2": 0.020038608686249817,
+            "tensors": 8
+          },
+          "path": "train_f3_qsal/epoch_1.pt",
+          "sha256": "c36c815d39440b661972e9195da73d81a9f083fe522d837636834ab47c0ada2f",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4545276302159194,
+            "relative_l2": 0.010479191525752109,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.022603727626912387,
+            "relative_l2": 0.026176145441756563,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6635522247021546,
+            "relative_l2": 0.01611177113311985,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.30004550753533843,
+            "relative_l2": 0.021421123203568832,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.1378864584274051,
+            "relative_l2": 0.014875829237061053,
+            "tensors": 8
+          },
+          "path": "train_f3_qsal/epoch_2.pt",
+          "sha256": "8141f95a943f9bf7804197abc79a1297b458501551b76f24bff14ddf218df8ff",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.037135808374259,
+            "relative_l2": 0.007472008382078128,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.02293336753065177,
+            "relative_l2": 0.02686250858379219,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7026712459354931,
+            "relative_l2": 0.017058015157941968,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.26332031770902736,
+            "relative_l2": 0.01875978770999227,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.13535163630922506,
+            "relative_l2": 0.014607163014336472,
+            "tensors": 8
+          },
+          "path": "train_f3_qsal/epoch_3.pt",
+          "sha256": "afa50632beb110d716610e99510f5dedd9f3851f0fa293bd6491b6e285bbebe9",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.1764673252079385,
+            "relative_l2": 0.008475694880698725,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 3,
+      "method": "qsal",
+      "parameters": 7886417,
+      "selected_epoch": 1
+    },
+    {
+      "circuit_names": [
+        "fusion.q_pqc.theta",
+        "fusion.q_pqc.phi",
+        "fusion.k_pqc.theta",
+        "fusion.k_pqc.phi",
+        "fusion.v_pqc.theta",
+        "fusion.v_pqc.phi"
+      ],
+      "epochs": [
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.017965913723712004,
+            "relative_l2": 0.020756392534086635,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6510503014214158,
+            "relative_l2": 0.015811409796716074,
+            "tensors": 96
+          },
+          "epoch": 1,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.26511299124876037,
+            "relative_l2": 0.018940733917509618,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.19953417647804397,
+            "relative_l2": 0.02151078338004703,
+            "tensors": 8
+          },
+          "path": "train_f4_qsal/epoch_1.pt",
+          "sha256": "23828c86a8d17e112e7d1f0fbeae85a854a7abecd2b6d900e01ba258b15469d9",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4692449161915424,
+            "relative_l2": 0.010585222690285521,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.02224464086353878,
+            "relative_l2": 0.02583597908319083,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.7417316253219484,
+            "relative_l2": 0.018012396637152688,
+            "tensors": 96
+          },
+          "epoch": 2,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.3740317431596133,
+            "relative_l2": 0.026697365691460327,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.149319388534162,
+            "relative_l2": 0.016107649614605323,
+            "tensors": 8
+          },
+          "path": "train_f4_qsal/epoch_2.pt",
+          "sha256": "5d96759dadc658967b466bfc7e8d2827a9e92c952ed5c48fffb42417906a7e78",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.4989742034544282,
+            "relative_l2": 0.010799253482807084,
+            "tensors": 121
+          }
+        },
+        {
+          "bytes": 31644819,
+          "circuit_from_previous": {
+            "changed_tensors": 6,
+            "l2": 0.014645608423298765,
+            "relative_l2": 0.017092226264051793,
+            "tensors": 6
+          },
+          "encoders_from_previous": {
+            "changed_tensors": 96,
+            "l2": 0.6304539853187977,
+            "relative_l2": 0.015309401195206936,
+            "tensors": 96
+          },
+          "epoch": 3,
+          "fit_steps": 120,
+          "fusion_from_previous": {
+            "changed_tensors": 13,
+            "l2": 0.21136540763642991,
+            "relative_l2": 0.015051567105075877,
+            "tensors": 13
+          },
+          "head_from_previous": {
+            "changed_tensors": 8,
+            "l2": 0.12119445536146262,
+            "relative_l2": 0.013077824652202658,
+            "tensors": 8
+          },
+          "path": "train_f4_qsal/epoch_3.pt",
+          "sha256": "ce616db60d0ce291d760b56f25ee6c5c44cac22df8a8f64a4e1e9d770889be8a",
+          "temporal_from_previous": {
+            "changed_tensors": 48,
+            "l2": 1.2981710523956944,
+            "relative_l2": 0.00935214169532244,
+            "tensors": 121
+          }
+        }
+      ],
+      "fold": 4,
+      "method": "qsal",
+      "parameters": 7886417,
+      "selected_epoch": 3
+    }
+  ]
+}

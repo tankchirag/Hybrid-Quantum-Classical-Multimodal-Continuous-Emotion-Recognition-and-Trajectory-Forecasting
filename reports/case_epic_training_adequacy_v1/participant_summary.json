@@ -1,0 +1,156 @@
+[
+  {
+    "channel": "valence",
+    "defined_r": 0,
+    "lower_rmse_than_fit_mean": 0,
+    "maximum_rmse": 2.779197690276322,
+    "median_within_r": null,
+    "method": "mean",
+    "minimum_rmse": 0.4628174832761447,
+    "n": 30,
+    "positive_r": 0
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 0,
+    "lower_rmse_than_fit_mean": 0,
+    "maximum_rmse": 2.8284983895958,
+    "median_within_r": null,
+    "method": "mean",
+    "minimum_rmse": 0.241077403184379,
+    "n": 30,
+    "positive_r": 0
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 14,
+    "maximum_rmse": 2.684619812144284,
+    "median_within_r": 0.03299081878644098,
+    "method": "eda_ridge",
+    "minimum_rmse": 0.6337779314003412,
+    "n": 30,
+    "positive_r": 17
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 23,
+    "maximum_rmse": 2.685362730084997,
+    "median_within_r": -0.02368172899148845,
+    "method": "eda_ridge",
+    "minimum_rmse": 0.6698700413032458,
+    "n": 30,
+    "positive_r": 14
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 12,
+    "maximum_rmse": 5.857371466056085,
+    "median_within_r": 0.06565418602624745,
+    "method": "all_ridge",
+    "minimum_rmse": 0.5850123228911615,
+    "n": 30,
+    "positive_r": 17
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 19,
+    "maximum_rmse": 2.5804423673365435,
+    "median_within_r": 0.034862803543592905,
+    "method": "all_ridge",
+    "minimum_rmse": 0.5533804816212547,
+    "n": 30,
+    "positive_r": 18
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 18,
+    "maximum_rmse": 2.93531794742006,
+    "median_within_r": 0.08429092880061981,
+    "method": "b1",
+    "minimum_rmse": 0.4092154857464338,
+    "n": 30,
+    "positive_r": 23
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 20,
+    "maximum_rmse": 2.707248645595699,
+    "median_within_r": 0.12405128702011335,
+    "method": "b1",
+    "minimum_rmse": 0.21572398793357228,
+    "n": 30,
+    "positive_r": 19
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 18,
+    "maximum_rmse": 2.8921342585016974,
+    "median_within_r": 0.08990228159219221,
+    "method": "b2",
+    "minimum_rmse": 0.4174898537045538,
+    "n": 30,
+    "positive_r": 20
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 20,
+    "maximum_rmse": 2.6755634134897854,
+    "median_within_r": 0.0893457659118637,
+    "method": "b2",
+    "minimum_rmse": 0.6637986527879368,
+    "n": 30,
+    "positive_r": 21
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 15,
+    "maximum_rmse": 3.272810336372517,
+    "median_within_r": 0.0614408665612491,
+    "method": "b3",
+    "minimum_rmse": 0.4107692398873004,
+    "n": 30,
+    "positive_r": 19
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 21,
+    "maximum_rmse": 2.8118580788421075,
+    "median_within_r": 0.08489826973279367,
+    "method": "b3",
+    "minimum_rmse": 0.27044423355024794,
+    "n": 30,
+    "positive_r": 19
+  },
+  {
+    "channel": "valence",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 12,
+    "maximum_rmse": 2.771739429114703,
+    "median_within_r": 0.007829170907943637,
+    "method": "qsal",
+    "minimum_rmse": 0.5114483985951613,
+    "n": 30,
+    "positive_r": 15
+  },
+  {
+    "channel": "arousal",
+    "defined_r": 30,
+    "lower_rmse_than_fit_mean": 14,
+    "maximum_rmse": 2.6584352521406065,
+    "median_within_r": -0.00484984376167354,
+    "method": "qsal",
+    "minimum_rmse": 0.7677294881328341,
+    "n": 30,
+    "positive_r": 15
+  }
+]
