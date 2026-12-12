@@ -115,7 +115,7 @@ def prepare(archive, mapping, fold_metadata, out):
                 x,y,index,valid,missing=inspect_clip(package,files)
                 cached[identity]=(len(x),len(y),int(valid.sum()),missing,float(y[:,0].min()),float(y[:,0].max()))
             samples,targets,eligible,missing,start,end=cached[identity]
-            if split=="test" and (targets!=600 or eligible!=600 or start!=10000 or end!=39950 or samples!=50000):
+            if split=="test" and (targets!=601 or eligible!=601 or start!=10000 or end!=40000 or samples!=50001):
                 raise ValueError(f"Missing official test support at {key}: {cached[identity]}")
             clips.append(dict(fold=fold,split=split,participant=person,clip=clip,samples=samples,
                 targets=targets,valid=eligible,rejected=targets-eligible,missing_sensor_rows=missing,
@@ -250,7 +250,7 @@ def evaluate(prep,trained,out,config):
     scale=torch.tensor(locked["scale"],dtype=torch.float32,device=device)
     fit=WaveDataset(prep,manifest,"fit")
     test=WaveDataset(prep,manifest,"test")
-    if len(test)!=28800 or not set(x[1] for x in fit.items).isdisjoint(x[1] for x in test.items):
+    if len(test)!=48*config["test_points_per_clip"] or not set(x[1] for x in fit.items).isdisjoint(x[1] for x in test.items):
         raise ValueError("Official fold coverage or participant isolation failed")
     fit_rows=[(features(w),y,p) for w,y,p,*_ in batches(fit,64)]
     train_x,train_y,train_people=map(np.concatenate,zip(*fit_rows,strict=True))
@@ -273,6 +273,7 @@ def evaluate(prep,trained,out,config):
     estimates={"b2":np.concatenate(predicted),"mean":np.broadcast_to(train_y.mean(0),target.shape),
                "eda_ridge":ridge(train_x[:,eda],train_y,x[:,eda],train_people,alpha=100),
                "all_ridge":ridge(train_x,train_y,x,train_people,alpha=100)}
+    np.savez(out/"predictions_private.npz",truth=target,participants=p,keys=np.asarray(keys),**estimates)
     save(out/"metrics.json",{name:pool_errors(pred,target,p) for name,pred in estimates.items()})
     save(out/"receipt.json",dict(official_keys=len(keys),selected_sha256=locked["selected_sha256"],
         key_hash=hashlib.sha256(json.dumps(keys).encode()).hexdigest(),fold=0,seed=config["seed"]))
