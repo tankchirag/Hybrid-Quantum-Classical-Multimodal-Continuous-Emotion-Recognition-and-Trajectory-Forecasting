@@ -82,7 +82,8 @@
     "tools/diagnostics/case_epic_organizer_replay.py",
     "tools/diagnostics/case_epic_authenticity.py",
     "tools/diagnostics/case_epic_inner_controls.py",
-    "tools/diagnostics/case_epic_synthesis.py"
+    "tools/diagnostics/case_epic_synthesis.py",
+    "tools/diagnostics/check_thesis_traceability.py"
   ],
   "OMG data and targets": [
     "datasets/adapters/omg_training_batch.py",

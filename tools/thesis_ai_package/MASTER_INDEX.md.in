@@ -13,6 +13,14 @@
 
 For methods, read the implementation alongside its configuration and dataset contract. For results, read the experiment report first and cite its split, group count, channel, metric and comparator. Preserve the differences between retrospective CASE, guarded CASE, and native or reconstructed OMG targets. Code demonstrates what an implementation does. A completed experiment and its held-group evaluation determine which conclusions are supported.
 
+## Thesis research traceability
+
+- [Research master index and comparison guide](<research_docs/docs/research/traceability/THESIS_RESEARCH_MASTER_INDEX.md>)
+- [Dataset and protocol registry](<research_docs/docs/research/traceability/DATASET_AND_PROTOCOL_REGISTRY.md>)
+- [Experiment and results registry](<research_docs/docs/research/traceability/EXPERIMENT_AND_RESULTS_REGISTRY.md>)
+- [Implementation and artifact provenance](<research_docs/docs/research/traceability/IMPLEMENTATION_AND_ARTIFACT_PROVENANCE.md>)
+- [Exposé and thesis gap matrix](<research_docs/docs/research/traceability/EXPOSE_RQ_AND_THESIS_GAP_MATRIX.md>)
+
 ## Official EPiC milestone
 
 [Thesis scientific synthesis and next causal milestone](<research_docs/docs/research/CASE_EPIC_Thesis_Scientific_Synthesis_v1.md>)
