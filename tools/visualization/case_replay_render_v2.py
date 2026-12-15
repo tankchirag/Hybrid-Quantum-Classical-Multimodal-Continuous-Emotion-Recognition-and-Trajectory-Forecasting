@@ -18,20 +18,20 @@ def render(output, category, key, data, modes, fps):
     observed, labels = observations(data['target_ms'], truth)
     anchor = int(np.flatnonzero(cutoffs == key[2])[0])
     offset = key[2]
-    all_values = np.concatenate([labels, *[data[n+'_future'].reshape(-1,2) for n in METHODS],
-                                 *[data[n+'_rec'] for n in METHODS]])
-    limits = list(zip(all_values.min(0)-.025, all_values.max(0)+.025, strict=True))
     fig, axes = plt.subplots(2, 1, figsize=(12.8, 7.2), dpi=100, layout='constrained')
     def draw(clock, row, retrospective):
         visible = np.ones(len(observed), bool) if retrospective else reveal(observed, clock)
         x = lambda t: (t-offset)/1000
         title = 'Retrospective evaluation' if retrospective else 'Causal replay · simulated time'
         fig.suptitle(f'{title}  |  {category.replace("_"," ")}  |  P{key[0]} · {key[1]}\n'
-                     f'Acquisition cutoff {cutoffs[row]/1000:.3f} s  ·  60 s physiology prefix  ·  plot-only')
+                     f'Acquisition cutoff {cutoffs[row]/1000:.3f} s  ·  60 s physiology prefix  ·  plot-only'
+                     + (f'  ·  clock {clock/1000:.3f} s' if not retrospective else ''))
         for j, (ax, name) in enumerate(zip(axes, ('Valence','Arousal'), strict=True)):
             ax.clear()
             ax.axvspan(x(cutoffs[row]), x(cutoffs[row]+10000), color='#eff3f7')
             ax.axvline(x(cutoffs[row]), color='#444444', label='Current cutoff')
+            if not retrospective and clock != cutoffs[row]:
+                ax.axvline(x(clock), color='#999999', ls='--', label='Replay clock')
             ax.scatter(x(observed[visible]),labels[visible,j],s=13,color='black',zorder=4,label='Observed VA')
             future_x = x(data['target_ms'][row,1:])
             for method in METHODS:
@@ -41,7 +41,10 @@ def render(output, category, key, data, modes, fps):
                 ax.plot(future_x,data[method+'_future'][row,:,j],color=color,label=method.upper())
                 ax.plot(future_x,np.full(20,rec),color=color,ls=':',alpha=.65,
                         label='Own-current hold (dotted)' if method=='b1' else None)
-            ax.set(xlim=(x(observed.min())-.25,x(observed.max())+.25),ylim=limits[j],
+            visible_values = np.concatenate([labels[visible,j], *[data[n+'_future'][row,:,j] for n in METHODS],
+                                             [data[n+'_rec'][row,j] for n in METHODS]])
+            limits = (min(-1.05, visible_values.min()-.04), max(1.05, visible_values.max()+.04))
+            ax.set(xlim=(x(observed.min())-.25,x(observed.max())+.25),ylim=limits,
                    ylabel=name+' (normalized)',xlabel='Seconds from example anchor')
             ax.grid(alpha=.22)
         axes[0].legend(loc='upper center', bbox_to_anchor=(.5,1.20),ncol=7,fontsize=8)

@@ -7,7 +7,7 @@ import time
 
 import numpy as np
 
-from tools.visualization.case_evaluation_videos import COLORS, METHODS, ccc, load_replay, select_examples, sha256
+from tools.visualization.case_evaluation_videos import METHODS, ccc, load_replay, select_examples, sha256
 
 LEADS = 500 * np.arange(1, 21)
 
@@ -114,13 +114,17 @@ def run(settings, output):
         model.load_state_dict(torch.load(checkpoint, weights_only=True, map_location='cpu')['model'], strict=True)
         models[method], locks[method] = model, lock
 
-    report = dict(checkpoints=locks, media='plot-only; independent playback offset unavailable', clips=[])
+    report = dict(checkpoints=locks, prepared_provenance_sha256=sha256(prepared/'provenance.json'),
+                  historical_replay_sha256={n:sha256(replay_dir/f'{n}.npz') for n in METHODS}, media='plot-only; independent playback offset unavailable', clips=[])
+    stride = settings['stride_frames']
+    if not isinstance(stride, int) or stride < 1 or settings['fps'] <= 0:
+        raise ValueError('Stride must be a positive number of frames and fps must be positive')
     examples = select_examples(reference, keys)[:4]
     for category, selection in examples:
         key = selection['key']
         if key[0] not in settings['participants'] or key[1] not in settings['stimuli']:
             continue
-        rows = aligned_trial(raw, meta, key, settings['stride_frames'])
+        rows = aligned_trial(raw, meta, key, stride)
         times, waveform, truth, ages = zip(*rows, strict=True)
         cutoffs, truth = np.asarray(times), np.stack(truth)
         anchor = int(np.flatnonzero(cutoffs == key[2])[0])

@@ -44,3 +44,39 @@ def test_selection_returns_distinct_expected_categories():
     selected = select_examples(replay, keys)
     names = {name for name, _ in selected}
     assert {"median_movement", "strong_valence", "strong_arousal", "poor_mean_forecast"} <= names
+
+
+def test_replay_reveal_obeys_inclusive_target_timestamp():
+    from tools.visualization.case_replay_v2 import LEADS, reveal
+
+    cutoff = 100000
+    ticks = cutoff + np.r_[0, LEADS]
+    assert reveal(ticks, cutoff).sum() == 1
+    assert reveal(ticks, cutoff+499).sum() == 1
+    assert reveal(ticks, cutoff+500).sum() == 2
+    assert ticks[[5,10,20]].tolist() == [102500,105000,110000]
+
+
+def test_own_current_persistence_and_lead_aggregation():
+    from tools.visualization.case_replay_v2 import score
+
+    rec = np.array([[.2, .4], [.4, .6]])
+    future = np.repeat(rec[:,None],20,axis=1)
+    target = np.concatenate((rec[:,None],future+.1),axis=1)
+    for result in score(rec,future,target).values():
+        assert abs(result['hold_mse_delta']) < 1e-12
+        assert abs(result['displacement_skill']) < 1e-12
+        assert result['recognition']['rmse'] == 0
+        assert abs(result['forecast_leads']['10.0']['rmse']-.1) < 1e-12
+
+
+def test_overlapping_target_alignment_is_verified():
+    import pytest
+    from tools.visualization.case_replay_render_v2 import observations
+
+    times = np.array([[0,500],[500,1000]])
+    truth = np.array([[[0,0],[1,1]],[[1,1],[2,2]]])
+    np.testing.assert_array_equal(observations(times,truth)[0], [0,500,1000])
+    truth[1,0] = 3
+    with pytest.raises(AssertionError):
+        observations(times,truth)
