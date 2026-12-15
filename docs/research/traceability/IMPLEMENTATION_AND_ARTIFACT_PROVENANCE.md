@@ -73,3 +73,7 @@ Historical contradictions remain visible. Legacy completion statements predate t
 ## This milestone
 
 Read-only local analysis plus a CPU regression job. No training, GPU or new official predictions were run. The PDF extractor initially produced text containing NUL characters; the inspection used binary-safe text search and extracted both versions with PyPDF2. The current Overleaf draft/source snapshot was unavailable in the accessible project files, checked Git trees and connected document sessions. No historical checkpoint optimizer state or live timing record was recovered. Exact older runs without an identifiable lock remain at report or implementation confidence. See the final execution receipt in `/hpc/faststorage/chandrayan/experiments/thesis_traceability_v1.67GqDaTT` for current Git, usage, validation and archive details.
+
+## GCA-10 width pilot
+
+Worker snapshot 74c1f1b, Slurm 15224. The 12 historical H0 selections were rehashed against their training receipts. The [checkpoint mapping](../../../reports/guarded_width_v1/reused_h0.json) records source revisions and HPC paths. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)

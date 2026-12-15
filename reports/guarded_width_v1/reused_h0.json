@@ -1,0 +1,110 @@
+[
+  {
+    "method": "b1",
+    "seed": 42,
+    "epoch": 1,
+    "checkpoint_sha256": "a6556c1ee72d2697f2d49af3e75207070cd96a6cc801d7fdb8d642899593c0ce",
+    "parameter_count": 8025540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_42/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b1",
+    "seed": 43,
+    "epoch": 2,
+    "checkpoint_sha256": "b91a85230acf6bdb6845ee02f121719138f09e7e333ea05b1e1ed9ca00274467",
+    "parameter_count": 8025540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_43/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b1",
+    "seed": 44,
+    "epoch": 1,
+    "checkpoint_sha256": "2c5922ca2ea92d93965e80ca77c4f747927e9aa7d913f2089f902256a5184475",
+    "parameter_count": 8025540,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b1_h0_44/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b2",
+    "seed": 42,
+    "epoch": 1,
+    "checkpoint_sha256": "b09eb2e3cea58480decb81421f2a570beed5547d5fd35b7ed397bb7c2c7c13e5",
+    "parameter_count": 8123460,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/b2_pilot/b2_h0_42/best.pt",
+    "source": "cff4937114a76dbabb74d8a1d20362380219c65b"
+  },
+  {
+    "method": "b2",
+    "seed": 43,
+    "epoch": 2,
+    "checkpoint_sha256": "033e1e19f8a72b66d66078f122af35a536f14495f7de06c2c2038728e7a622bb",
+    "parameter_count": 8123460,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_43/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b2",
+    "seed": 44,
+    "epoch": 1,
+    "checkpoint_sha256": "68d84c6617999ae22a17d77edc6b3535651d045ece106c813a71d0d0b5ac9db6",
+    "parameter_count": 8123460,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b2_h0_44/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b3",
+    "seed": 42,
+    "epoch": 9,
+    "checkpoint_sha256": "ec1eb077fbfe82bf03e758f8a7541ef148805d6cc6310ad67db4e8c3bf8fdb09",
+    "parameter_count": 7838176,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_42/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b3",
+    "seed": 43,
+    "epoch": 3,
+    "checkpoint_sha256": "fa4ec70e837c7794a802be79eaa1c95f8048d776b54e412a054c702cc7d4977f",
+    "parameter_count": 7838176,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_43/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "b3",
+    "seed": 44,
+    "epoch": 1,
+    "checkpoint_sha256": "e7ffd195bcb83124d2eed7aefe90371e561a9416fcee3041ae4ed60b979ceb79",
+    "parameter_count": 7838176,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/b3_h0_44/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "qsal",
+    "seed": 42,
+    "epoch": 1,
+    "checkpoint_sha256": "03370bf849b033b8a5e058ea06feeff91260029dd4ebba351db182d7eda39aee",
+    "parameter_count": 7886673,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_42/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "qsal",
+    "seed": 43,
+    "epoch": 2,
+    "checkpoint_sha256": "d27d9d19fc68a93708784d6ea30635a9345c4deb1f6f383905b9ecb3c70f7053",
+    "parameter_count": 7886673,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_43/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  },
+  {
+    "method": "qsal",
+    "seed": 44,
+    "epoch": 6,
+    "checkpoint_sha256": "31a1abc93397bee94a93380292885d394764552f80a94c81998975fc7d20566b",
+    "parameter_count": 7886673,
+    "path": "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/matrix/qsal_h0_44/best.pt",
+    "source": "c73f81c56f0dec764d4c1bc2a79319b7ba6a5b97"
+  }
+]

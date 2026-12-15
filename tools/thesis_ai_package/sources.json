@@ -161,5 +161,11 @@
     "configs/case_epic_four_method_v1.json",
     "configs/case_epic_adequacy_v1.json",
     "reports/case_epic_thesis_synthesis_v1/paired_organizer_rmse.json"
+  ],
+  "Guarded width experiment": [
+    "tools/diagnostics/guarded_width_pilot.py",
+    "tools/diagnostics/guarded_width_summary.py",
+    "tools/diagnostics/guarded_width_capacity.py",
+    "tools/diagnostics/guarded_lead_uncertainty.py"
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "gradient_norms": {
+    "fusion.q_pqc.theta": 0.0010313745588064194,
+    "fusion.q_pqc.phi": 7.376814755843952e-05,
+    "fusion.k_pqc.theta": 0.0018003112636506557,
+    "fusion.k_pqc.phi": 7.521987572545186e-05,
+    "fusion.v_pqc.theta": 0.01374074723571539,
+    "fusion.v_pqc.phi": 0.0011915862560272217
+  },
+  "parameters": {
+    "extractors": 308992,
+    "fusion": 68467,
+    "temporal_model": 7377920,
+    "recognition_head": 66050,
+    "forecasting_head": 66050
+  }
+}
