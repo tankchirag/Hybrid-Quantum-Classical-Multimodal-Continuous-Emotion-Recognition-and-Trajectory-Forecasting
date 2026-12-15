@@ -31,3 +31,7 @@ RQ1 gains a guarded one-traversal width contrast and measured circuit cost. RQ2 
 ## Guarded width and history replication
 
 RQ1 gains replicated width and measured simulation costs, RQ2 and RQ3 gain matched predicted-history and displacement contrasts. Independent subjects and compute-matched mechanism attribution remain open. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
+
+## RQ2 and RQ3 presentation artifact
+
+GCA-13 adds authenticated current and forecast trajectories for two exposed inner participants with causal target reveal and own-current persistence. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)

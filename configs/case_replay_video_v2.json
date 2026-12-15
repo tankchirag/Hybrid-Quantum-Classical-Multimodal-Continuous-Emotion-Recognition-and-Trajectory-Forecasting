@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "participants": [6, 7, 8, 9, 10],
+  "stimuli": ["scary-2", "scary-1", "boring-1"],
+  "stride_frames": 2,
+  "fps": 4,
+  "modes": ["causal", "retrospective"],
+  "manifest": "reports/guarded_width_v1/reused_h0.json",
+  "prepared": "${CASE_REPLAY_HPC_ROOT}/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2",
+  "raw": "${CASE_REPLAY_HPC_ROOT}/thesis_source_archive/case/original_complete",
+  "replay": "${CASE_REPLAY_HPC_ROOT}/experiments/guarded_width_v1.JQypRUe2/pilot"
+}

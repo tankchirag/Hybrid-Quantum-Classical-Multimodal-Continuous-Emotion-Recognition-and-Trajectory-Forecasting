@@ -81,3 +81,14 @@ Worker snapshot 74c1f1b, Slurm 15224. The 12 historical H0 selections were rehas
 ## Guarded width and history replication
 
 Worker 49fec3d, width array 15272, teacher 15273, students 15277. Look up per-arm selections, hashes, curves and teacher fold isolation in the report. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
+
+## CASE guarded evaluation visualization
+
+The dedicated `case-evaluation-videos-v1` branch adds a configuration-driven
+replay visualizer in `tools/visualization/case_evaluation_videos.py`. It consumes
+the verified GCA-10 NPZ replay arrays and emits static PNG, MP4 and NPZ artifacts
+under `/hpc/faststorage/chandrayan/research/case_evaluation_videos_v1`.
+Raw data, checkpoints and stimulus media remain outside the Git checkout.
+[Visualization report](../CASE_Guarded_Evaluation_Videos_v1.md)
+
+GCA-13 uses authenticated raw streams, the locked historical normalizer and reloaded H0 checkpoint hashes plus comparison to stored predictions. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)

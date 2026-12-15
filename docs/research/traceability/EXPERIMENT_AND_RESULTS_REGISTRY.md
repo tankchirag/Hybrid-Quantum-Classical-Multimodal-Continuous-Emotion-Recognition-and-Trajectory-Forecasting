@@ -6,7 +6,7 @@ Each entry is a significant experimental family or controlled comparison. The co
 - [Historical CASE](#historical-case) (10)
 - [OMG expressive emotion](#omg-expressive-emotion) (10)
 - [Cross-domain methodology](#cross-domain-methodology) (4)
-- [Guarded CASE-V2](#guarded-case-v2) (12)
+- [Guarded CASE-V2](#guarded-case-v2) (13)
 - [Official EPiC](#official-epic) (6)
 
 ## Discovery and foundations
@@ -401,6 +401,12 @@ Three seeds, fixed three-traversal budget, cloned compatible initialization, hel
 ### GCA-12 · Cross-fitted B2 and ridge teachers with recurrent history
 
 Two paired student seeds, two teacher sources at R4, three ridge latent widths and H0 controls. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
+
+<a id="gca-13"></a>
+
+### GCA-13 · Guarded H0 evaluation videos
+
+Four real model checkpoints, 30 same-key evaluation cutoffs and eight plot-only videos on exposed inner participants. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)
 
 ## Official EPiC
 
