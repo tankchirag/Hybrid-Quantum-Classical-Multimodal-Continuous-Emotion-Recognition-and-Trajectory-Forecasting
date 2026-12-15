@@ -15,9 +15,37 @@ from training.final_multiseed import detailed_metrics
 
 
 def accelerated(self, angles):
-    flat = angles.reshape(-1, self.num_qubits)
-    values = self.qnode(flat, self.theta, self.phi)
-    return torch.stack(values, -1).to(angles.dtype).reshape_as(angles)
+    # Wire zero is the most significant computational basis bit.
+    q = self.num_qubits
+    flat = angles.reshape(-1,q)
+    n = len(flat)
+    basis = torch.arange(2**q,device=flat.device)
+    state = (basis==0).to(torch.complex64).expand(n,-1)
+    def rotate(state,wire,angle,axis):
+        pair=state.reshape(n,-1,2,2**(q-wire-1))
+        a,b=pair.unbind(2)
+        half=angle.reshape(-1,1,1)*.5
+        if axis=='y':
+            c,s=half.cos(),half.sin()
+            out=torch.stack((c*a-s*b,s*a+c*b),2)
+        else:
+            phase=torch.polar(torch.ones_like(half),half)
+            out=torch.stack((phase.conj()*a,phase*b),2)
+        return out.reshape(n,-1)
+    perm=basis
+    for wire in reversed(range(q)):
+        target=(wire+1)%q
+        perm=perm^(((perm>>(q-wire-1))&1)<<(q-target-1))
+    for wire in range(q):
+        state=rotate(state,wire,flat[:,wire],'y')
+    for layer in range(self.depth):
+        for wire in range(q):
+            state=rotate(state,wire,flat[:,wire],'y')
+            state=rotate(state,wire,self.phi[layer,wire],'z')
+            state=rotate(state,wire,self.theta[layer,wire],'y')
+        state=state[:,perm]
+    signs=torch.stack([1-2*((basis>>(q-wire-1))&1) for wire in range(q)],1)
+    return (state.abs().square()@signs.to(flat.dtype)).reshape_as(angles)
 
 
 def width_model(q, seed, device):
