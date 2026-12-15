@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import os
 from pathlib import Path
 import time
 
@@ -98,7 +99,7 @@ def run(settings, output):
 
     torch.set_num_threads(1)
     output.mkdir(mode=0o700, exist_ok=False)
-    prepared, raw, replay_dir = (Path(settings[k]) for k in ('prepared', 'raw', 'replay'))
+    prepared, raw, replay_dir = (Path(os.path.expandvars(settings[k])) for k in ('prepared', 'raw', 'replay'))
     meta = json.loads((prepared/'provenance.json').read_text())
     reference = load_replay(replay_dir)
     keys = [tuple(meta['keys'][i]) for i in reference['b1']['indices']]

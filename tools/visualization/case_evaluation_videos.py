@@ -283,12 +283,8 @@ def make_mp4(replay, row, key, title, output_mp4, fps=8):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--replay-dir", type=Path,
-                        default=Path("/hpc/faststorage/chandrayan/experiments/guarded_width_v1.JQypRUe2/pilot"))
-    parser.add_argument("--prepared", type=Path,
-                        default=Path("/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2"))
-    parser.add_argument("--out", type=Path,
-                        default=Path("/hpc/faststorage/chandrayan/research/case_evaluation_videos_v1"))
+    for option in ("replay-dir", "prepared", "out"):
+        parser.add_argument("--" + option, type=Path, required=True)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
 

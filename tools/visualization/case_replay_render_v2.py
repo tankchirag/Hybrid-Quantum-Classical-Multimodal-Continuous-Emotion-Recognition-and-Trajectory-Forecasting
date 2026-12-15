@@ -3,7 +3,8 @@ import imageio.v2 as imageio
 import matplotlib.pyplot as plt
 import numpy as np
 
-from tools.visualization.case_replay_v2 import COLORS, METHODS, reveal
+from tools.visualization.case_evaluation_videos import COLORS, METHODS
+from tools.visualization.case_replay_v2 import reveal
 
 
 def observations(times, truth):
