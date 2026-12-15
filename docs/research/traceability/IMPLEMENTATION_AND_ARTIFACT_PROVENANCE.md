@@ -86,3 +86,5 @@ the verified GCA-10 NPZ replay arrays and emits static PNG, MP4 and NPZ artifact
 under `/hpc/faststorage/chandrayan/research/case_evaluation_videos_v1`.
 Raw data, checkpoints and stimulus media remain outside the Git checkout.
 [Visualization report](../CASE_Guarded_Evaluation_Videos_v1.md)
+
+GCA-13 uses authenticated raw streams, the locked historical normalizer and reloaded H0 checkpoint hashes plus comparison to stored predictions. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)

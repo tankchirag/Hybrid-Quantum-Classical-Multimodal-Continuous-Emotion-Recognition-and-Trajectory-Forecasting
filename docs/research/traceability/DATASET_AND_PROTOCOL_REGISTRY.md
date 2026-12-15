@@ -32,3 +32,7 @@ Keep the target's scale, aggregation, independent group, chronology, information
 ## CASE-V2-GUARD-WIDTH
 
 GCA-10 reuses the prepared H0 keys and fit-endpoint scale of CASE-V2-GUARD. The pilot uses 480 fit windows from participants 11–25 and 160 inner windows from 6–10. All were previously exposed. No new confirmation or EPiC evaluation. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## Guarded visual evaluation
+
+GCA-13 uses only eligible inner waveform keys around four prespecified examples at a one-second stride, with exact 500 ms forecast targets and simulated target availability. Stimulus playback synchronization is unverified. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)

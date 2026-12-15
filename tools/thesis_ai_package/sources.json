@@ -167,5 +167,13 @@
     "tools/diagnostics/guarded_width_summary.py",
     "tools/diagnostics/guarded_width_capacity.py",
     "tools/diagnostics/guarded_lead_uncertainty.py"
+  ],
+  "Guarded CASE evaluation replay": [
+    "tools/visualization/case_evaluation_videos.py",
+    "tools/visualization/case_replay_v2.py",
+    "tools/visualization/case_replay_render_v2.py",
+    "tests/test_case_evaluation_videos.py",
+    "configs/case_replay_video_v2.json",
+    "reports/guarded_case_video_v2/release_receipt.json"
   ]
 }

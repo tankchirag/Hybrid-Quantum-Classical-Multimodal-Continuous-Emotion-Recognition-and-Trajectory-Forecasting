@@ -27,3 +27,7 @@ The early historical PDF is the 23-page file at Git revision [8a4eac3](https://g
 ## GCA-10 evidence
 
 RQ1 gains a guarded one-traversal width contrast and measured circuit cost. RQ2 and RQ3 gain paired inner-cohort recognition and lead-specific trajectories. The H0 encoder disables the proposed history-width intervention. Deployment, independent replication and hardware quantum advantage remain open. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## RQ2 and RQ3 presentation artifact
+
+GCA-13 adds authenticated current and forecast trajectories for two exposed inner participants with causal target reveal and own-current persistence. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)

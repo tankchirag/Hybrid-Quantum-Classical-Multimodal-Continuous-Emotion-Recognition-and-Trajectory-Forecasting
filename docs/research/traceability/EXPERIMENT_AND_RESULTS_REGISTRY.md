@@ -6,7 +6,7 @@ Each entry is a significant experimental family or controlled comparison. The co
 - [Historical CASE](#historical-case) (10)
 - [OMG expressive emotion](#omg-expressive-emotion) (10)
 - [Cross-domain methodology](#cross-domain-methodology) (4)
-- [Guarded CASE-V2](#guarded-case-v2) (10)
+- [Guarded CASE-V2](#guarded-case-v2) (11)
 - [Official EPiC](#official-epic) (6)
 
 ## Discovery and foundations
@@ -389,6 +389,12 @@ Largest cited crossed conditional physiology error 11.85102 was reduced by bound
 ### GCA-10 · Guarded H0 quantum width and lead-time sensitivity
 
 Single-seed fixed-exposure width pilot, three-seed historical baseline summaries and same-key evaluation. Archived BENCHMARK_MATRIX row labels require separate scientific verification. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+<a id="gca-13"></a>
+
+### GCA-13 · Guarded H0 evaluation videos
+
+Four real model checkpoints, 30 same-key evaluation cutoffs and eight plot-only videos on exposed inner participants. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)
 
 ## Official EPiC
 

@@ -4,7 +4,7 @@
 Evidence reviewed through the integrated baseline of 13 December 2026.
 
 - [Dataset and protocol registry](DATASET_AND_PROTOCOL_REGISTRY.md) gives input, target, grouping, timing and authorization contracts.
-- [Experiment and results registry](EXPERIMENT_AND_RESULTS_REGISTRY.md) indexes 43 significant families or controlled comparisons by stable ID. A family can contain multiple arms and runs.
+- [Experiment and results registry](EXPERIMENT_AND_RESULTS_REGISTRY.md) indexes 44 significant families or controlled comparisons by stable ID. A family can contain multiple arms and runs.
 - [Implementation and artifact provenance](IMPLEMENTATION_AND_ARTIFACT_PROVENANCE.md) maps architecture, Git lineage, execution sources, HPC evidence and verification status.
 - [Exposé and thesis gap matrix](EXPOSE_RQ_AND_THESIS_GAP_MATRIX.md) maps original commitments to achieved evidence, negative results, scope changes and submission decisions.
 
@@ -49,3 +49,5 @@ GCA-10 adds an early-training width comparison and reuses the four-family F20 ch
 The GCA-10 replay artifacts are visualized as a plot-only retrospective
 evaluation, using verified seed-42 H0 predictions and no stimulus-media
 synchronization claim. [CASE guarded evaluation videos](../CASE_Guarded_Evaluation_Videos_v1.md)
+
+GCA-13 verifies four H0 checkpoints on successive causal cutoffs for plot-only demonstrations. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)
