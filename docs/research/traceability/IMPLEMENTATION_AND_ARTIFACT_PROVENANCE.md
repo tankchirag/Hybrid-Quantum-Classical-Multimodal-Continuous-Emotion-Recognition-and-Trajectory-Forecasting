@@ -77,3 +77,12 @@ Read-only local analysis plus a CPU regression job. No training, GPU or new offi
 ## GCA-10 width pilot
 
 Worker snapshot 74c1f1b, Slurm 15224. The 12 historical H0 selections were rehashed against their training receipts. The [checkpoint mapping](../../../reports/guarded_width_v1/reused_h0.json) records source revisions and HPC paths. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## CASE guarded evaluation visualization
+
+The dedicated `case-evaluation-videos-v1` branch adds a configuration-driven
+replay visualizer in `tools/visualization/case_evaluation_videos.py`. It consumes
+the verified GCA-10 NPZ replay arrays and emits static PNG, MP4 and NPZ artifacts
+under `/hpc/faststorage/chandrayan/research/case_evaluation_videos_v1`.
+Raw data, checkpoints and stimulus media remain outside the Git checkout.
+[Visualization report](../CASE_Guarded_Evaluation_Videos_v1.md)

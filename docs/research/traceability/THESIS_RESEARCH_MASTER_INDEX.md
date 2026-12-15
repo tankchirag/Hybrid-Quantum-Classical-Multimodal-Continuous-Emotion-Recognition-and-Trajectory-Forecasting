@@ -43,3 +43,9 @@ Start here before writing code or submitting jobs. Search stable IDs, read the c
 ## Guarded width and lead sensitivity
 
 GCA-10 adds an early-training width comparison and reuses the four-family F20 checkpoints. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## Guarded CASE evaluation visualization
+
+The GCA-10 replay artifacts are visualized as a plot-only retrospective
+evaluation, using verified seed-42 H0 predictions and no stimulus-media
+synchronization claim. [CASE guarded evaluation videos](../CASE_Guarded_Evaluation_Videos_v1.md)
