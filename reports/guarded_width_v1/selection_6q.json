@@ -1,0 +1,16 @@
+{
+  "epoch": 1,
+  "criterion": 0.6767057643483232,
+  "criterion_field": "mse",
+  "checkpoint_sha256": "f8818f618098614993a5c2271aceae435abe15d3571bc0fc6260d9462eab991f",
+  "parameter_count": 7887479,
+  "optimizer_registration": {
+    "trainable_parameter_tensors": 247,
+    "optimizer_parameter_tensors": 247,
+    "missing_parameters": [],
+    "extra_parameter_ids": [],
+    "duplicate_parameter_references": 0,
+    "complete": true
+  },
+  "gpu_peak_bytes": 1305167360
+}

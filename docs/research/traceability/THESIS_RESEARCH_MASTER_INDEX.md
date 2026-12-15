@@ -4,7 +4,7 @@
 Evidence reviewed through the integrated baseline of 13 December 2026.
 
 - [Dataset and protocol registry](DATASET_AND_PROTOCOL_REGISTRY.md) gives input, target, grouping, timing and authorization contracts.
-- [Experiment and results registry](EXPERIMENT_AND_RESULTS_REGISTRY.md) indexes 42 significant families or controlled comparisons by stable ID. A family can contain multiple arms and runs.
+- [Experiment and results registry](EXPERIMENT_AND_RESULTS_REGISTRY.md) indexes 43 significant families or controlled comparisons by stable ID. A family can contain multiple arms and runs.
 - [Implementation and artifact provenance](IMPLEMENTATION_AND_ARTIFACT_PROVENANCE.md) maps architecture, Git lineage, execution sources, HPC evidence and verification status.
 - [Exposé and thesis gap matrix](EXPOSE_RQ_AND_THESIS_GAP_MATRIX.md) maps original commitments to achieved evidence, negative results, scope changes and submission decisions.
 
@@ -39,3 +39,7 @@ Evidence reviewed through the integrated baseline of 13 December 2026.
 ## Maintenance
 
 Start here before writing code or submitting jobs. Search stable IDs, read the controlling protocol and check the recorded execution receipt. For a new family, assign the next unused phase ID and add one record with the motivation, data and architecture contract, actual execution state, results with estimand and the links to locked sources and artifacts. Add a child record only when it answers a distinct question. Preserve earlier rows and link explicit supersession. Update the comparison guide, count and RQ matrix when interpretation changes. Record missing and failed artifacts with the attempted recovery. Run the linked checker from the Git checkout and verify the exported archive after integration. [Checker](../../../tools/diagnostics/check_thesis_traceability.py) · [Historical Markdown inventory](../../../THESIS_DOCUMENTATION_INDEX.md)
+
+## Guarded width and lead sensitivity
+
+GCA-10 adds an early-training width comparison and reuses the four-family F20 checkpoints. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)

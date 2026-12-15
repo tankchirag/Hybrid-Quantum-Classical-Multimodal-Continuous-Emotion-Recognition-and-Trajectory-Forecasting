@@ -1,0 +1,88 @@
+{
+  "b1": {
+    "parameters": {
+      "extractors": 308992,
+      "tokenizer": 164864,
+      "fusion": 41664,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 346162432
+    },
+    "single_cpu_forward_seconds": 0.20720344397705048
+  },
+  "b2": {
+    "parameters": {
+      "extractors": 308992,
+      "tokenizer": 164864,
+      "fusion": 139584,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 359924992
+    },
+    "single_cpu_forward_seconds": 0.11013718805043027
+  },
+  "b3": {
+    "parameters": {
+      "extractors": 308992,
+      "fusion": 19164,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 322845952
+    },
+    "single_cpu_forward_seconds": 0.13359914004104212
+  },
+  "4": {
+    "parameters": {
+      "extractors": 308992,
+      "fusion": 67661,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 329082112
+    },
+    "single_cpu_forward_seconds": 0.157354402996134
+  },
+  "6": {
+    "parameters": {
+      "extractors": 308992,
+      "fusion": 68467,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 329389312
+    },
+    "single_cpu_forward_seconds": 0.19923162600025535
+  },
+  "8": {
+    "parameters": {
+      "extractors": 308992,
+      "fusion": 69273,
+      "temporal_model": 7377920,
+      "recognition_head": 66050,
+      "forecasting_head": 66050
+    },
+    "partial_macs": {
+      "Conv1d": 743116800,
+      "Linear": 329696512
+    },
+    "single_cpu_forward_seconds": 0.39835562399821356
+  }
+}

@@ -1,0 +1,7 @@
+# Guarded CASE ablation decisions, 15 December 2026
+
+Freeze before running the width intervention. The primary exploratory width pilot compares seed 42 after exactly one complete 480-key traversal, against the preserved epoch-one 4Q checkpoint. Fit only participants 11–25, evaluate 6–10 only. Reuse prepared_v2 after checking both array digests, key uniqueness and split membership. Keep the historical optimizer, loss, batch order, H0 encoder and F20 objective. Verify quantum gradients, width and temporal depth before fitting. Stop expansion if either channel's all-lead future MSE worsens or the participant-paired joint error interval spans zero. If retained, replicate across seeds before widening to 8. This pilot tests early trainability only.
+
+Score existing selected H0 baselines separately at all 20 leads. Freeze examples before viewing predictions: median and maximum true RMS future change from current across inner keys, stable ties by prepared order. These describe typical and large target movement. Do not select by which method wins. Exclude all new confirmation evaluation and participants 26–30. History-ratio runs require a live label-history encoder; H0 rules it out. Dedicated shorter heads answer a different question from scoring the same F20 checkpoint.
+
+Both exposés and the earlier registers motivate fusion, recognition, motion, cost and uncertainty. CASE physiology differs from the original synchronized RECOLA/SEWA objective. A GPU pilot uses one batch opportunity per eight keys; no budget or performance claim for deployed hardware.

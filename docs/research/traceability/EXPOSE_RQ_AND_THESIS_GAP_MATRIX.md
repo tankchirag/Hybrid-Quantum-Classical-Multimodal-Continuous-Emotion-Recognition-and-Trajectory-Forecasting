@@ -23,3 +23,7 @@ The early historical PDF is the 23-page file at Git revision [8a4eac3](https://g
 1. Obtain or verify the actual Overleaf export and scope approval, then map chapter/table locations to stable experiment IDs. Avoid describing unpublished, proposed or superseded results as final results.
 2. Use the [EPiC synthesis](../CASE_EPIC_Thesis_Scientific_Synthesis_v1.md) and the guarded CASE/OMG reports as separate results sections. State the negative or qualified RQ1 and RQ3 outcomes and include the limits on metric comparability.
 3. If new evidence is required, prioritize one prospectively locked guarded future-change versus **own predicted-current persistence** study on an independently authorized, unexposed evaluation cohort with synchronized timing. Compare a strong training-only EDA persistence baseline on the same keys, specify participant-level precision and freeze the comparison before outcomes. If that cohort or timing evidence cannot be obtained, the open gap is independent confirmation. The existing forecasting experiments remain completed.
+
+## GCA-10 evidence
+
+RQ1 gains a guarded one-traversal width contrast and measured circuit cost. RQ2 and RQ3 gain paired inner-cohort recognition and lead-specific trajectories. The H0 encoder disables the proposed history-width intervention. Deployment, independent replication and hardware quantum advantage remain open. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
