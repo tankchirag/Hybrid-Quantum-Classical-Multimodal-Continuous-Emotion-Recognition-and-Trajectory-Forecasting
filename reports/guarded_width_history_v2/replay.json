@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "h_neural_4_42",
+    "keys": 5,
+    "max_prediction_error": 1.1920928955078125e-07
+  },
+  {
+    "arm": "h_neural_4_43",
+    "keys": 5,
+    "max_prediction_error": 1.7136335372924805e-07
+  },
+  {
+    "arm": "h_ridge_2_42",
+    "keys": 5,
+    "max_prediction_error": 2.428889274597168e-06
+  },
+  {
+    "arm": "h_ridge_2_43",
+    "keys": 5,
+    "max_prediction_error": 3.814697265625e-06
+  },
+  {
+    "arm": "h_ridge_4_42",
+    "keys": 5,
+    "max_prediction_error": 1.1175870895385742e-07
+  },
+  {
+    "arm": "h_ridge_4_43",
+    "keys": 5,
+    "max_prediction_error": 1.7881393432617188e-07
+  },
+  {
+    "arm": "h_ridge_8_42",
+    "keys": 5,
+    "max_prediction_error": 4.023313522338867e-07
+  },
+  {
+    "arm": "h_ridge_8_43",
+    "keys": 5,
+    "max_prediction_error": 1.0728836059570312e-06
+  }
+]

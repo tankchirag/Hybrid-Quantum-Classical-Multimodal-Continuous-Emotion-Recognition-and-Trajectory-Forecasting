@@ -6,7 +6,7 @@ Each entry is a significant experimental family or controlled comparison. The co
 - [Historical CASE](#historical-case) (10)
 - [OMG expressive emotion](#omg-expressive-emotion) (10)
 - [Cross-domain methodology](#cross-domain-methodology) (4)
-- [Guarded CASE-V2](#guarded-case-v2) (10)
+- [Guarded CASE-V2](#guarded-case-v2) (12)
 - [Official EPiC](#official-epic) (6)
 
 ## Discovery and foundations
@@ -17,7 +17,7 @@ Each entry is a significant experimental family or controlled comparison. The co
 
 **Evidence status** · Implemented entry points, empirical run unverified.
 
-Original synchronized RECOLA training and SEWA recognition transfer plan; archived scripts support implementation lineage; no located selected checkpoints or outcomes authorize claiming execution. Access history or supervisor acceptance of substitution requires source records.
+Original synchronized RECOLA training and SEWA recognition transfer plan; archived scripts support implementation lineage; no located selected checkpoints or outcomes authorize claiming execution. The requester reports supervisor approval of substituting CASE and OMG for inaccessible RECOLA and SEWA. Approval date and documentary corroboration are unavailable.
 
 [Original Thesis Expose Text](../Original_Thesis_Expose_Text.md) · [train_recola_qsal.sh @ 0149e96816e8](https://github.com/tankchirag/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting/blob/0149e96816e86a44dafb303afd8e704bc3c73918/scripts/train_recola_qsal.sh) · [train_sewa_qsal.sh @ 0149e96816e8](https://github.com/tankchirag/Hybrid-Quantum-Classical-Multimodal-Continuous-Emotion-Recognition-and-Trajectory-Forecasting/blob/0149e96816e86a44dafb303afd8e704bc3c73918/scripts/train_sewa_qsal.sh)
 
@@ -389,6 +389,18 @@ Largest cited crossed conditional physiology error 11.85102 was reduced by bound
 ### GCA-10 · Guarded H0 quantum width and lead-time sensitivity
 
 Single-seed fixed-exposure width pilot, three-seed historical baseline summaries and same-key evaluation. Archived BENCHMARK_MATRIX row labels require separate scientific verification. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+<a id="gca-11"></a>
+
+### GCA-11 · Paired extended 4Q, 6Q and 8Q training
+
+Three seeds, fixed three-traversal budget, cloned compatible initialization, held-development checkpoint selection. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
+
+<a id="gca-12"></a>
+
+### GCA-12 · Cross-fitted B2 and ridge teachers with recurrent history
+
+Two paired student seeds, two teacher sources at R4, three ridge latent widths and H0 controls. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
 
 ## Official EPiC
 

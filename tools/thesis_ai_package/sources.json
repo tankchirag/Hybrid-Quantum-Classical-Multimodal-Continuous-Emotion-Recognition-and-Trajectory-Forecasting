@@ -167,5 +167,13 @@
     "tools/diagnostics/guarded_width_summary.py",
     "tools/diagnostics/guarded_width_capacity.py",
     "tools/diagnostics/guarded_lead_uncertainty.py"
+  ],
+  "Guarded width and history replication": [
+    "training/guarded_width_history_v2.py",
+    "training/guarded_b2_teacher_v2.py",
+    "tests/test_guarded_width_history_v2.py",
+    "tools/diagnostics/guarded_history_replay_v2.py",
+    "tools/diagnostics/guarded_width_history_results_v2.py",
+    "tools/diagnostics/guarded_width_history_plot_v2.py"
   ]
 }
