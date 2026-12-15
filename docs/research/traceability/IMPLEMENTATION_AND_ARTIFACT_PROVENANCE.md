@@ -77,3 +77,7 @@ Read-only local analysis plus a CPU regression job. No training, GPU or new offi
 ## GCA-10 width pilot
 
 Worker snapshot 74c1f1b, Slurm 15224. The 12 historical H0 selections were rehashed against their training receipts. The [checkpoint mapping](../../../reports/guarded_width_v1/reused_h0.json) records source revisions and HPC paths. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## Guarded width and history replication
+
+Worker 49fec3d, width array 15272, teacher 15273, students 15277. Look up per-arm selections, hashes, curves and teacher fold isolation in the report. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)

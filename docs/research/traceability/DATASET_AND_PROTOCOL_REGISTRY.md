@@ -32,3 +32,7 @@ Keep the target's scale, aggregation, independent group, chronology, information
 ## CASE-V2-GUARD-WIDTH
 
 GCA-10 reuses the prepared H0 keys and fit-endpoint scale of CASE-V2-GUARD. The pilot uses 480 fit windows from participants 11–25 and 160 inner windows from 6–10. All were previously exposed. No new confirmation or EPiC evaluation. [Guarded width and horizon results](../CASE_Guarded_Ablation_Results_v1.md)
+
+## Guarded width and history replication
+
+480 fit keys (participants 11–25), 160 inner keys (6–10). Fixed five-second teacher issue cadence with 500 ms delivery delay. Former EPiC authorization is confined to official recognition. The requester reports supervisor approval of substituting CASE and OMG for inaccessible RECOLA and SEWA. Approval date and documentary corroboration are unavailable. [Width and causal history replication](../CASE_Guarded_Width_History_Results_v2.md)
