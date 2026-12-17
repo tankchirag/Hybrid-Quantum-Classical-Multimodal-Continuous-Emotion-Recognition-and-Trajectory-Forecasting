@@ -40,3 +40,7 @@ GCA-10 reuses the prepared H0 keys and fit-endpoint scale of CASE-V2-GUARD. The 
 ## Guarded visual evaluation
 
 GCA-13 uses only eligible inner waveform keys around four prespecified examples at a one-second stride, with exact 500 ms forecast targets and simulated target availability. Stimulus playback synchronization is unverified. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)
+
+## V3.9 dataset visualizations
+
+CASE summaries condition on 800 guarded keys. OMG uses native annotations, cache coverage and separately labeled reconstructed targets. EPiC remains organizer recognition. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)

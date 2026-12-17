@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="511.2pt" height="234pt" viewBox="0 0 511.2 234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 234
+L 511.2 234
+L 511.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 3.00024 52.009289
+L 144.456106 52.009289
+L 144.456106 28.249492
+L 3.00024 28.249492
+z
+" style="fill: #ccdfef; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="42.33773" transform="rotate(-0 17.145827 42.33773)">Publication or protocol</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 144.456106 52.009289
+L 508.19976 52.009289
+L 508.19976 28.249492
+L 144.456106 28.249492
+z
+" style="fill: #ccdfef; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="42.33773" transform="rotate(-0 180.830471 42.33773)">Comparison scope</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 3.00024 75.769086
+L 144.456106 75.769086
+L 144.456106 52.009289
+L 3.00024 52.009289
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="66.097527" transform="rotate(-0 17.145827 66.097527)">Sharma et al. 2019</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 144.456106 75.769086
+L 508.19976 75.769086
+L 508.19976 52.009289
+L 144.456106 52.009289
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="66.097527" transform="rotate(-0 180.830471 66.097527)">Data descriptor, not a held-subject learner benchmark</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 3.00024 99.528883
+L 144.456106 99.528883
+L 144.456106 75.769086
+L 3.00024 75.769086
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="89.857324" transform="rotate(-0 17.145827 89.857324)">Mercado-Diaz et al. 2026</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 144.456106 99.528883
+L 508.19976 99.528883
+L 508.19976 75.769086
+L 144.456106 75.769086
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="89.857324" transform="rotate(-0 180.830471 89.857324)">Traditional EDA ridge method family approximated</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 3.00024 123.28868
+L 144.456106 123.28868
+L 144.456106 99.528883
+L 3.00024 99.528883
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="113.617121" transform="rotate(-0 17.145827 113.617121)">Coles et al. 2025 EPiC</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 144.456106 123.28868
+L 508.19976 123.28868
+L 508.19976 99.528883
+L 144.456106 99.528883
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="113.617121" transform="rotate(-0 180.830471 113.617121)">Context; positive-offset physiology allowed under official protocol</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 3.00024 147.048477
+L 144.456106 147.048477
+L 144.456106 123.28868
+L 3.00024 123.28868
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="137.376918" transform="rotate(-0 17.145827 137.376918)">D'Amelio et al. 2023</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 144.456106 147.048477
+L 508.19976 147.048477
+L 508.19976 123.28868
+L 144.456106 123.28868
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="137.376918" transform="rotate(-0 180.830471 137.376918)">Context; past/future feature contrast</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 3.00024 170.808274
+L 144.456106 170.808274
+L 144.456106 147.048477
+L 3.00024 147.048477
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="161.136715" transform="rotate(-0 17.145827 161.136715)">Vu et al. 2025</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 144.456106 170.808274
+L 508.19976 170.808274
+L 508.19976 147.048477
+L 144.456106 147.048477
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="161.136715" transform="rotate(-0 180.830471 161.136715)">Context; exact information/split match unverified</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 3.00024 194.568071
+L 144.456106 194.568071
+L 144.456106 170.808274
+L 3.00024 170.808274
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="184.89618" transform="rotate(-0 17.145827 184.89618)">CorrNet</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 144.456106 194.568071
+L 508.19976 194.568071
+L 508.19976 170.808274
+L 144.456106 170.808274
+z
+" style="fill: #ffffff; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="184.896512" transform="rotate(-0 180.830471 184.896512)">Classification context; accuracy cannot be compared to RMSE</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 3.00024 218.327868
+L 144.456106 218.327868
+L 144.456106 194.568071
+L 3.00024 194.568071
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.145827" y="208.65631" transform="rotate(-0 17.145827 208.65631)">Guarded thesis</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 144.456106 218.327868
+L 508.19976 218.327868
+L 508.19976 194.568071
+L 144.456106 194.568071
+z
+" style="fill: #f2f6fa; stroke: #c8d3df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.830471" y="208.65631" transform="rotate(-0 180.830471 208.65631)">Eight physiology streams · current VA and +0.5 to +10 s</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="255.6" y="11.206552" transform="rotate(-0 255.6 11.206552)">Closest CASE literature and evaluation scope</text>
+  </g>
+ </g>
+</svg>

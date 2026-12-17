@@ -27,3 +27,25 @@ Recognition and forecasting use the original score and prediction files. Observe
 The figure inventory distinguishes existing repository figures from new visualizations. The completed plot-only GCA-13 videos remain the synchronized-clock replay evidence. Their reveal timestamps correspond to the earlier simulated acquisition clock. Separate analysis of stimulus playback synchronization remains unresolved. [Evaluation video report](../../docs/research/CASE_Guarded_Evaluation_Videos_v2.md)
 
 Use the placement and captions file to select a concise manuscript set. The architecture, CASE/OMG evidence, CASE horizon curves, illustrative trajectories, paired persistence contrasts and width/history contrasts cover the main narrative. The EPiC synthesis chart remains the primary visual for official/external organizer comparison. The companion fold spread and paired displays belong in the appendix. The related-work figure compares protocols rather than ranking incompatible metrics.
+
+## Execution and recovery
+
+The exploratory renderer revealed a schema error when a list-valued target delta was treated as a dynamics record. The revised plot reads explicitly named native and PCHIP entries. A submission was attempted before the worker script finished staging. The submitted CPU worker 15602 then failed because the compute image lacked Git. Job 15603 pinned the full plotting revision from the staged checkout and successfully validated the portable intermediate and private raw-waveform editions. Job 15604 rendered the final portable layout and additional width and computation comparisons. Each invocation used a fresh output directory.
+
+Run receipts and original output files are under `/hpc/faststorage/chandrayan/thesis_exports/visualization_v39.sotwami3`. The two private waveform figures live under `authorized/research`, accompanied by checksums in `authorized/FIGURE_PROVENANCE.json`. Final portable figures omit both raw waveform items. No Slurm GPU allocation, training or checkpoint modification was required.
+
+## Release verification
+
+The checked release has 30 portable figures and 89 individual figure files. There are eight main recommendations and 22 appendix figures. The official EPiC comparison was reused byte-for-byte, and 29 portable figures were newly generated. Two additional raw CASE figures were rendered and verified in authorized storage. Contact sheets and the reproducible LaTeX gallery accompany the figure files. Thirty targeted Python tests passed. CPU jobs 15603 and 15604 completed in 60 and 31 seconds respectively. All portable figures were checked against the provenance manifest and inspected through contact sheets.
+
+The local OMG input contains 3,059 labeled positive-duration train/validation records from 148 source IDs before media filtering. In the 800 eligible CASE windows, median observed absolute change at +10 s was 0.0146 valence and 0.0231 arousal on the normalized target scale. This is a label statistic conditioned on the archived windows and helps contextualize persistence as a comparator.
+
+| Thesis section | Main recommendation | Companion appendix |
+|---|---|---|
+| Data and scope | CASE label coverage; OMG annotation and cache coverage | Candidate matrix, movement, stimulus strata, feature support, reconstruction |
+| Methods | Executed recognition and forecasting architecture | Four fusion diagrams and circuit widths |
+| Recognition | Official EPiC comparison | CASE and OMG recognition, EPiC fold spread and paired contrast |
+| Forecasting | Lead curves, four replay examples and paired persistence contrast | Participant variation, displacement, native and reconstructed OMG target errors |
+| Ablations and computation | Paired width and history contrasts | Convergence, H2 movement, module sizes, MAC subtotal, peak memory and width scores |
+
+The first staged diff flagged Matplotlib SVG trailing spaces and a terminal blank caption line. The publication step normalized that whitespace, recalculated the SVG hashes and revalidated every exported file.

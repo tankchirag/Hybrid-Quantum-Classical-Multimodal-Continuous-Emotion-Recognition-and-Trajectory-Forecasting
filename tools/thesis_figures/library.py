@@ -46,6 +46,8 @@ class Library:
             path = folder / f"{key}.{ext}"
             figure.savefig(path, dpi=240, metadata={"Date":None} if ext=="svg"
                            else {"CreationDate":None,"ModDate":None} if ext=="pdf" else None)
+            if ext == "svg":
+                normalize_svg(path)
             files[str(path.relative_to(self.out))] = digest(path)
         self.records.append(dict(id=key, title=title, protocol=protocol, experiment=experiment,
             research_question=rq, placement=placement, kind=kind, source_revision=self.source,
@@ -100,7 +102,7 @@ class Library:
                             r"\includegraphics[width=\linewidth]{main/"+key+".pdf}",
                             r"\caption{"+tex(r["caption"])+"}",r"\end{figure}"]
         (self.out/"FIGURE_INDEX.md").write_text("\n".join(index)+"\n")
-        (self.out/"FIGURE_PLACEMENT_AND_CAPTIONS.md").write_text("\n".join(captions)+"\n")
+        (self.out/"FIGURE_PLACEMENT_AND_CAPTIONS.md").write_text("\n".join(captions).rstrip()+"\n")
         (self.out/"gallery.tex").write_text("\n".join(gallery+[r"\end{document}"])+"\n")
         for offset in range(0,len(rows),9):
             page = Image.new("RGB",(1500,1050),"#eef1f4")
@@ -113,6 +115,10 @@ class Library:
                     page.paste(image,(x+(500-image.width)//2,y+7))
                     draw.text((x+12,y+322),r["id"]+"  "+r["placement"],fill="black")
             page.save(self.out/f"contact_{offset//9+1}.png")
+
+
+def normalize_svg(path):
+    path.write_text("\n".join(line.rstrip() for line in path.read_text().splitlines())+"\n")
 
 
 def tex(text):

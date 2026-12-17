@@ -35,3 +35,7 @@ RQ1 gains replicated width and measured simulation costs, RQ2 and RQ3 gain match
 ## RQ2 and RQ3 presentation artifact
 
 GCA-13 adds authenticated current and forecast trajectories for two exposed inner participants with causal target reveal and own-current persistence. [Advancing replay and retrospective videos](../CASE_Guarded_Evaluation_Videos_v2.md)
+
+## V3.9 presentation evidence
+
+The verified figures support conditional RQ1–3 evidence and a provisional placement map. Final V3.8 figure identifiers and THI insertion sizes remain unverified. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
