@@ -99,6 +99,13 @@ def training(lib):
         "Solid lines show fit joint MSE. Dashed lines show inner joint MSE. Open markers identify the selected checkpoint for each seed. The same 160 inner windows contribute to all seeds.")
 
 
+def tag_records(lib):
+    for record in lib.records:
+        record["evidence_baseline"] = "7f9c0897f8897fdb2b50b936b8c8a6d771a06714"
+        record["reproduction"] = ("python -m tools.thesis_figures.audit_v391 --hpc HPC_ROOT "
+                                  "--prior V39_ZIP --out NEW --private AUTHORIZED_NEW")
+
+
 def case(lib,private,hpc):
     from tools.diagnostics.case_raw_representation import allowed_raw, OFFSET, SCALE
     from training.case_guarded_waveform import support
@@ -141,6 +148,7 @@ def case(lib,private,hpc):
     private.save(fig,"case-raw-units","Measured CASE physiology and joystick affect",
         "Guarded CASE","GCA-06 / GCA-13","RQ2/RQ3","research",[source,wave_path,*paths],
         "DAQ readings are sensor volts. Gray traces are raw joystick annotations in normalized units. Blue marks are the archived current and future targets. The dashed line marks the decision cutoff. Recording-clock alignment is distinct from independently verified stimulus playback.",kind="Restricted example from raw data")
+    tag_records(private)
     private.catalog()
 
     names=("ECG","BVP","EDA","Resp.","Skin temp.","EMG zyg.","EMG corr.","EMG trap.")
@@ -194,7 +202,7 @@ def replay(hpc):
                     ref=clip["methods"][model]["metrics"][name]["forecast"]["rmse"]
                     np.testing.assert_allclose(measured,ref,rtol=0,atol=2e-7)
                 evidence.append({"case":clip["key"],"rule":clip["category"],"method":model,
-                                 "cutoff_ms":int(clock[i]),"rows":len(clock),"forecast_rmse":clip["methods"][model]["metrics"]})
+                                 "cutoff_ms":int(clock[i]),"rows":len(clock),"metrics":clip["methods"][model]["metrics"]})
     return evidence
 
 
@@ -204,7 +212,7 @@ def size_gallery(out, previous, additions):
     for offset in range(0,len(records),6):
         page=Image.new("RGB",(1500,1560),"#eef1f4")
         draw=ImageDraw.Draw(page)
-        draw.text((22,14),"PROVISIONAL INSERTION PROOF   /   160 mm text width   /   100 dpi",fill="black")
+        draw.text((22,14),"PROVISIONAL INSERTION PROOF   /   UP TO 160 mm width   /   100 dpi",fill="black")
         for i,(folder,r) in enumerate(records[offset:offset+6]):
             src=next(n for n in r["outputs"] if n.endswith(".png"))
             with Image.open(folder/src) as im:
@@ -237,6 +245,7 @@ def main():
     audit=case(lib,private,args.hpc)
     audit["replay"]=replay(args.hpc)
     (args.out/"NUMERIC_AUDIT.json").write_text(json.dumps(audit,indent=2)+"\n")
+    tag_records(lib)
     lib.catalog()
     size_gallery(args.out,prior,lib.records)
 

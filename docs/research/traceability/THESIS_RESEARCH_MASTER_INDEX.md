@@ -59,3 +59,5 @@ GCA-13 verifies four H0 checkpoints on successive causal cutoffs for plot-only d
 ## V3.9 figure library
 
 VIZ-01 adds source-locked architecture, empirical figures and the portable visualization evidence package. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
+
+The V3.9.1 audit preserves the 30 existing figures and adds guarded CASE training selection and aggregate physiology. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)

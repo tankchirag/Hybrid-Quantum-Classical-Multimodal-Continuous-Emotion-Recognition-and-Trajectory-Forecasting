@@ -39,3 +39,5 @@ GCA-13 adds authenticated current and forecast trajectories for two exposed inne
 ## V3.9 presentation evidence
 
 The verified figures support conditional RQ1–3 evidence and a provisional placement map. Final V3.8 figure identifiers and THI insertion sizes remain unverified. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
+
+The V3.10 writing handoff records chapter placement, forecast interpretation and unresolved THI insertion. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)
