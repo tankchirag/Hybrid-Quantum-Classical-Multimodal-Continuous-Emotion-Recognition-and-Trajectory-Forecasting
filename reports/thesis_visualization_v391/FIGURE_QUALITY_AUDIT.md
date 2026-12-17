@@ -56,3 +56,5 @@ python -m tools.thesis_figures.audit_v391 --hpc HPC_ROOT --prior V39_ZIP \
   --out NEW_PORTABLE_DIRECTORY --private NEW_AUTHORIZED_DIRECTORY
 python -m tools.thesis_figures.validate reports/thesis_visualization_v391
 ```
+
+The initial export exposed the repository-wide ignore rule for CSVs. The three explicitly approved derived tables were staged and the export repeated. The archive excludes participant-level raw data.
