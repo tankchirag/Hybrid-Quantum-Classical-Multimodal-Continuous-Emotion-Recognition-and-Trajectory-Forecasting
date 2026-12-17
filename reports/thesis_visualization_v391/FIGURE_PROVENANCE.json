@@ -1,0 +1,54 @@
+[
+  {
+    "id": "case-four-training",
+    "title": "Guarded CASE training and checkpoint selection",
+    "protocol": "Guarded CASE H0",
+    "experiment": "GCA-06",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "5ceab6d1cc4ef8f246290a3300acbde89ba0c333",
+    "evidence_baseline": "7f9c0897f8897fdb2b50b936b8c8a6d771a06714",
+    "inputs": {
+      "reports/case_v2_causal_h0_h2_v1/training_curves.csv": "ea020a8ec88c155b968a9f926d0b64df9edbfea843c3324619f2744c76ddcdbc",
+      "reports/case_v2_causal_h0_h2_v1/checkpoint_manifest.json": "ecf6ea70cb7498d5a1b4cbcb7634c3c083d62a4a9fa3aae8f678fb0ad4819e66"
+    },
+    "outputs": {
+      "appendix/case-four-training.pdf": "0f082239d105b85e9f63b181d7ba5ed58411af24c35ad98b77b3d19dd6eb4b19",
+      "appendix/case-four-training.svg": "fca0d4e3439c0b1716cd94b2cb1518948b4ef4f94a471dd24817b1d92f89c360",
+      "appendix/case-four-training.png": "6dc58c4a963ea488f2a56fe6b149424b69e1750d75b4a6921dd79e1fb780f7b7"
+    },
+    "inches": [
+      7.1,
+      5.6
+    ],
+    "caption": "Solid lines show fit joint MSE. Dashed lines show inner joint MSE. Open markers identify the selected checkpoint for each seed. The same 160 inner windows contribute to all seeds.",
+    "reproduction": "python -m tools.thesis_figures.audit_v391 --hpc HPC_ROOT --prior V39_ZIP --out NEW --private AUTHORIZED_NEW"
+  },
+  {
+    "id": "case-waveform-summary",
+    "title": "CASE waveform support and temporal sampling",
+    "protocol": "Guarded CASE",
+    "experiment": "GCA-06",
+    "research_question": "RQ2/RQ3",
+    "placement": "main",
+    "kind": "Aggregated real measurements and schematic",
+    "source_revision": "5ceab6d1cc4ef8f246290a3300acbde89ba0c333",
+    "evidence_baseline": "7f9c0897f8897fdb2b50b936b8c8a6d771a06714",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/waveforms.npy": "e7041dca64f0f726bfea7762155b59e2614009286b3b17ee449b59b3bfe98a6f",
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/provenance.json": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8"
+    },
+    "outputs": {
+      "main/case-waveform-summary.pdf": "ddce8740516c52eb6f6f90b954929d5e5937afffdebee45e971476015927cc7a",
+      "main/case-waveform-summary.svg": "ea9a1448d46166720f60649d6b9b3de0db2cb3a9b4a0b53ba6d068c1f32324af",
+      "main/case-waveform-summary.png": "ce640b03aec65f61e8d75491b0aa705300d311bfb0a88d10329a495edee010e3"
+    },
+    "inches": [
+      7.1,
+      3.8
+    ],
+    "caption": "Dots show median within-frame channel variability and whiskers show the interquartile range across 800 stored final frames. Variability is divided by the locked fit-only channel scale. The right panel is a schematic.",
+    "reproduction": "python -m tools.thesis_figures.audit_v391 --hpc HPC_ROOT --prior V39_ZIP --out NEW --private AUTHORIZED_NEW"
+  }
+]

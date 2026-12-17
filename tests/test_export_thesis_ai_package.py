@@ -107,3 +107,12 @@ def test_v39_rejects_unscoped_asset_paths(monkeypatch):
     monkeypatch.setattr(package, "load", lambda entries, path: json.dumps(record).encode())
     with pytest.raises(ValueError, match="Invalid V3.9 figure path"):
         package.v39_assets({})
+
+
+def test_v391_rejects_restricted_figures(monkeypatch):
+    import json
+    catalog = f"{package.V391_ROOT}/FIGURE_PROVENANCE.json"
+    rows = [{"kind": "Restricted example from raw data", "id": "test"}]
+    monkeypatch.setattr(package, "load", lambda entries, path: json.dumps(rows).encode())
+    with pytest.raises(ValueError, match="Restricted V3.9.1 figure"):
+        package.v391_assets({catalog: None})

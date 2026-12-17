@@ -193,6 +193,7 @@
     "tools/thesis_figures/datasets.py",
     "tools/thesis_figures/design.py",
     "tools/thesis_figures/results.py",
-    "tools/thesis_figures/validate.py"
+    "tools/thesis_figures/validate.py",
+    "tools/thesis_figures/audit_v391.py"
   ]
 }

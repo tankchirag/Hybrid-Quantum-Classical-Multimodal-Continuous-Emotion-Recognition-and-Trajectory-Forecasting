@@ -477,3 +477,5 @@ Original scorer Git bundle identified. VSL replay 1.345390/1.335920; archived Li
 ### VIZ-01 · V3.9 scientific figure library
 
 CPU-only visualization and derived-data audit of existing RQ1–3 evidence. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
+
+VIZ-01 now includes a figure QA audit and manuscript handoff. This update adds no experimental family. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)
