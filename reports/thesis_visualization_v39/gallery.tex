@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage{graphicx}
+\begin{document}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/case-distribution.pdf}
+\caption{The 800 eligible keys represent 25 exposed participants and eight repeated stimuli. Density and movement weight eligible windows. VA uses raw joystick units divided by 26,225.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/omg-distribution.pdf}
+\caption{Native distributions use finite train and validation utterance records before missing-media filtering. Cache counts summarize manifest entries with a declared feature dimension, irrespective of individual frame masks.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/architecture.pdf}
+\caption{Source-derived conceptual view. Shapes use batch B, observed steps T, modality count M, embedding dimension D and forecast length F. Branches are evaluated independently. CASE H0 consumes no VA history. The optional GCA-12 adapter uses delayed out-of-participant teacher predictions. The diagram shows the guarded CASE joint MSE objective. The native OMG runs use the configured task weights and input masks.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/case-leads.pdf}
+\caption{Each lead uses the same 160 inner keys. Neural curves average metrics over three selected seeds. EDA hold repeats fit-only EDA ridge current predictions. CCC describes concordance and can remain near zero while RMSE changes.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/case-persistence.pdf}
+\caption{Paired 95\% participant-bootstrap intervals from the archived selected-checkpoint comparison. Positive values indicate higher error than the comparator. Five previously inspected confirmation participants condition the result.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/case-trajectories.pdf}
+\caption{All four forecasts share the stored cutoff and target timestamps. The gray line is B2 predicted-current persistence. Columns were selected by movement or error from exposed inner keys. Normalized VA axes are shared within channel.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/controlled-contrasts.pdf}
+\caption{Paired 95\% participant-bootstrap intervals condition on the five inner participants and the observed paired seeds. Width compares H0 QSAL. History compares B2 with cadence-matched teachers at 1:4 and a ridge-only ratio sweep. Negative favors the first arm.}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{main/epic-official.pdf}
+\caption{Previously verified official file-macro RMSE. The original EPiC synthesis establishes organizer score parity and source restrictions.}
+\end{figure}
+\end{document}

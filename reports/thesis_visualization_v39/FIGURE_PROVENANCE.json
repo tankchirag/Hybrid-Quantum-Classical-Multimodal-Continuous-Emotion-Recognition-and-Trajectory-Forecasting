@@ -1,0 +1,809 @@
+[
+  {
+    "id": "case-distribution",
+    "title": "Guarded CASE label coverage and movement",
+    "protocol": "CASE-V2-GUARD",
+    "experiment": "GCA-06",
+    "research_question": "RQ2/RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/provenance.json": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8",
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/supervision.npz": "3258553524c8957e41be93469e7ed6e91d4b3ac494d0a24f76d216b78185ff75"
+    },
+    "outputs": {
+      "main/case-distribution.pdf": "45e8bc8dc70fe9b670ebf6e3326cd50609e49e540d2a68d1d5bda6399702c05f",
+      "main/case-distribution.svg": "a4be0bfc4f2b25a4447ef0156c87a5939b2f435af3897976b4db9e48da177985",
+      "main/case-distribution.png": "6740e5e708205f76652157da6e3557693bdac29769377b8fab24f4316d91bc08"
+    },
+    "inches": [
+      7.1,
+      5.1
+    ],
+    "caption": "The 800 eligible keys represent 25 exposed participants and eight repeated stimuli. Density and movement weight eligible windows. VA uses raw joystick units divided by 26,225.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-strata",
+    "title": "Label variability across stimuli and participants",
+    "protocol": "CASE-V2-GUARD",
+    "experiment": "GCA-06",
+    "research_question": "RQ2",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/provenance.json": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8",
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/supervision.npz": "3258553524c8957e41be93469e7ed6e91d4b3ac494d0a24f76d216b78185ff75"
+    },
+    "outputs": {
+      "appendix/case-strata.pdf": "50db6b6bc2f55938561b556bd08efa19fdb1c1dc3cab2c3aba0e4bc310d87cfc",
+      "appendix/case-strata.svg": "7c3ba70261f697b06ef934709da48f5b0f02ce342a18a5ae9d66bae668a0e757",
+      "appendix/case-strata.png": "2ebba028bb77c2866db7cb26baacb6a6e9d9dd74f4a399b050228573a11b6838"
+    },
+    "inches": [
+      7.1,
+      3.2
+    ],
+    "caption": "Boxplots pool eligible valence keys within familiar stimulus identities. Each point in the right panel summarizes 32 keys from one participant.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-dynamics",
+    "title": "How persistent are CASE emotion labels?",
+    "protocol": "Guarded CASE",
+    "experiment": "GCA-06",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/provenance.json": "4cdd5b55f46f74486b7318d351de42260aef5aae12e3c5094d4be4709d4f00e8",
+      "/hpc/faststorage/chandrayan/experiments/case_v2_causal_h0_h2_v1.AABz5zXs/prepared_v2/supervision.npz": "3258553524c8957e41be93469e7ed6e91d4b3ac494d0a24f76d216b78185ff75"
+    },
+    "outputs": {
+      "appendix/case-dynamics.pdf": "708e2a2798bbac5a2cf6a811fe06eff8221446f9b5c18920eb24dbd0712581c4",
+      "appendix/case-dynamics.svg": "34ae290d0fc24ecf6129b32055471386086499fa7c094e5cf7cc3f180b3cdcc4",
+      "appendix/case-dynamics.png": "41da03e5483ee34c6f102c3ba87bc039a8f362b2b31988b1370c74e7d163502b"
+    },
+    "inches": [
+      7.1,
+      3.35
+    ],
+    "caption": "Correlation is computed across eligible windows at each lead. Stable between-participant differences contribute to this pooled statistic. The right panel reports the fraction of windows exceeding two declared analytic thresholds in normalized VA units.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-distribution",
+    "title": "OMG annotation and cached-source coverage",
+    "protocol": "OMG native",
+    "experiment": "OM-01 / OM-02",
+    "research_question": "RQ2",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/metadata/omg_canonical_metadata_with_transcripts.csv": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_feature_cache_full_dev_v1/pilot_cache_manifest.csv": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b"
+    },
+    "outputs": {
+      "main/omg-distribution.pdf": "5d006b3dff12b0452031523e20fb67602c1832782e18fe9f85affbf00598950c",
+      "main/omg-distribution.svg": "5a5024c0ad287103fec1b9a02b808ad6274f87fb4964713669e8bdc056fa1aa7",
+      "main/omg-distribution.png": "2797714fe0828e4b4be24c6844e9769badf6472800c50b74776a453c737ef648"
+    },
+    "inches": [
+      7.1,
+      5.2
+    ],
+    "caption": "Native distributions use finite train and validation utterance records before missing-media filtering. Cache counts summarize manifest entries with a declared feature dimension, irrespective of individual frame masks.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-reconstruction",
+    "title": "One utterance sequence under three target representations",
+    "protocol": "OMG native and reconstructed",
+    "experiment": "OM-10",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/metadata/omg_canonical_metadata_with_transcripts.csv": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "docs/research/OMG_Target_Reconstruction_PCHIP_and_Quantum_Controlled_Experiments_v1.md": "2700393f82c0249697621350cb32b8244240b5ae75abd6822a3e04a85bb065b3"
+    },
+    "outputs": {
+      "appendix/omg-reconstruction.pdf": "383550d50bf59985473a93a585de1394042de2fd5cd2bf529f51580dccac7ec2",
+      "appendix/omg-reconstruction.svg": "3fba96b0a3effbf589724dff34e14cb4d742bcfe6b3cc27b02e5c718e1d54322",
+      "appendix/omg-reconstruction.png": "a02a365625fd8da0d192077a896941231e558764d29f6afa35622e6487857cd1"
+    },
+    "inches": [
+      7.1,
+      4.0
+    ],
+    "caption": "Longest contiguous same-sequence run with 50 ms tolerance, ties by sorted source and sequence. The native labels are utterance ratings. End-release hold exposes each annotation at its endpoint. Midpoint PCHIP is a retrospective reconstruction and uses adjacent anchors.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-support",
+    "title": "OMG coverage, target movement and feature support",
+    "protocol": "Native OMG and matched reconstruction",
+    "experiment": "OM-10",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/omg_target_protocol_and_quantum_controls_v1/target_comparison.json": "8fb2e3fb0801fccb6633452b4b9999a45c122935c75a4279847c424aaaf6d427"
+    },
+    "outputs": {
+      "appendix/omg-support.pdf": "72209c6addc4b7eec74c22416bbf40a64c5ac8050e876c0d1b1903a1c8cf3d60",
+      "appendix/omg-support.svg": "4c8ea577cb0b4770f57d1e64ba51a8b9e96309a56baf0162444095e2e6151e8c",
+      "appendix/omg-support.png": "6b22e1fac96e6585db81e0b2b00df882afc9ab6bf4686715c6d7f78d3f5df8ca"
+    },
+    "inches": [
+      7.1,
+      3.2
+    ],
+    "caption": "Left and middle use native held windows before intersection. Feature mask fractions count valid history slots. Right uses the archived matched validation target diagnostics for native and reconstructed labels.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "candidate-screen",
+    "title": "Dataset fit for the thesis tasks",
+    "protocol": "Retrospective literature screening",
+    "experiment": "FND-01 / FND-02 / EPC-04",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Documentary assessment",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/thesis_visualization_v39/CANDIDATE_DATASETS.md": "6c63aebe83d3b1570dac4a708e59834b58e7986726f815af79b0ae7c8ab348d8"
+    },
+    "outputs": {
+      "appendix/candidate-screen.pdf": "6e62f02ca15577d77fa0ac19dd2064388605781a2da94ed3ed94d525345efd29",
+      "appendix/candidate-screen.svg": "c54d1b1d7dbaf9b60698b31ec279175b4df354d3af493d7ac348e05e96a59e24",
+      "appendix/candidate-screen.png": "1db10b0fc050cb05612330e59d05e9746e594581026299286efd72673dbb21b8"
+    },
+    "inches": [
+      7.1,
+      6.8
+    ],
+    "caption": "Categorical literature review for the thesis task. Access describes the documented thesis situation. Physiology reflects a modality criterion. The display has no historical screening weights or implied ranking.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "architecture",
+    "title": "Executed recognition and forecasting pathways",
+    "protocol": "CASE-V2-GUARD / native OMG",
+    "experiment": "GCA-06 / OM-03",
+    "research_question": "RQ1/RQ2/RQ3",
+    "placement": "main",
+    "kind": "Executed-code schematic",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "models/wrappers/case_waveform_interface.py": "8b60e3b1e645629327eb4923b3242b2e04695eefd1854bae52d01a5b2584a3ec",
+      "models/wrappers/qsal.py": "596eae9e9e81029f266f1e4a6ceab32e0c88dd01412ac6ed6d14a5fe78c324a4",
+      "configs/case_qsal.yaml": "6c96186e67f2bbc3dd02be1ae5301f7d0d70f59e8c3fa627ebb76935268c4ee5",
+      "models/temporal/transformer_ed.py": "5ebe74e6f1862de6d967200b89531cbc189a34c3125b4126d4acd214261fa12c",
+      "configs/experiments/omg_native_va_full_dev_candidate_v2.yaml": "1e3e8da312fad0a7719f5cc3f4cef6f922d17aa5b2a8367d31b593ab13ca40c2",
+      "docs/research/traceability/DATASET_AND_PROTOCOL_REGISTRY.md": "0637302089ca30568f4d12ed971d39b207d98c44f497b38a24b557f051cbdd3e"
+    },
+    "outputs": {
+      "main/architecture.pdf": "1a7c3eb6f010bb6c9bbe88553c1314ff14a9432b6a7e4c9a2b74eb4d5541934b",
+      "main/architecture.svg": "17131e8004cfc1c04d05d22f8b5eafdf07b5a78e4c92c0f21e1ffe94d5a8a74d",
+      "main/architecture.png": "a3d0a814091c7a283a029a97bda1dc31415fd3182cb1463f2d1dd3f075020b22"
+    },
+    "inches": [
+      7.1,
+      5.9
+    ],
+    "caption": "Source-derived conceptual view. Shapes use batch B, observed steps T, modality count M, embedding dimension D and forecast length F. Branches are evaluated independently. CASE H0 consumes no VA history. The optional GCA-12 adapter uses delayed out-of-participant teacher predictions. The diagram shows the guarded CASE joint MSE objective. The native OMG runs use the configured task weights and input masks.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "fusion",
+    "title": "Four executed modality-fusion mechanisms",
+    "protocol": "CASE and OMG families",
+    "experiment": "GCA-06 / OM-03",
+    "research_question": "RQ1",
+    "placement": "appendix",
+    "kind": "Executed-code schematic",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "models/wrappers/baseline_b1.py": "a420d8470a95e6ab76cc4bc24a443225f198b923747076a31f130455c487311f",
+      "models/wrappers/baseline_b2.py": "f87e01cb59f05160273ca892f58e99d1d682ce095bfa885abc4dcec57fa45b09",
+      "models/wrappers/baseline_b3.py": "7a37fc8698ed84d86a43a3a60b6d7382589c8337961bd43abb683941e74d896d",
+      "models/fusion/qsal_fusion.py": "67add5c5302a95e6e97171435c5e019011ca863c58c96d579617e5ce90efcc0a"
+    },
+    "outputs": {
+      "appendix/fusion.pdf": "74ff631aba02a227ad0ccf87378253b383673cef3362598f2ea30595af9c5c77",
+      "appendix/fusion.svg": "0b1cdbc4ef7940e7414457117f06dfb683f3618e90a70cca2b45cda4849a4c23",
+      "appendix/fusion.png": "7fb025c0886da97e0b133d4ee3f290145ee36fcc159145a7aa9da3c0ee219327"
+    },
+    "inches": [
+      7.1,
+      5.2
+    ],
+    "caption": "Source-derived data flow. B3 uses a pooled PQC path. QSAL retains separate Q, K and V circuit paths before classical Gaussian attention and source pooling.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "circuit-width",
+    "title": "Analytic re-uploading and ring entanglement",
+    "protocol": "Production UnifiedPQC and guarded width worker",
+    "experiment": "GCA-10 / GCA-11",
+    "research_question": "RQ1",
+    "placement": "appendix",
+    "kind": "Executed-code schematic",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "quantum/unified_pqc.py": "55acaab1c5967e3461c741cce58385002ad52a2efa544b8ee2180e001ed412ba",
+      "training/guarded_width_history_v2.py": "f75b275c4d0a08f02b3ad0347e18010a07c97cf1fea173cdb673bdc139fdaaa7",
+      "configs/case_qsal.yaml": "6c96186e67f2bbc3dd02be1ae5301f7d0d70f59e8c3fa627ebb76935268c4ee5"
+    },
+    "outputs": {
+      "appendix/circuit-width.pdf": "40c1ea54d51aa30ecdab68792c8ca64462aeb5a015ba97c3953e36c50af69a6b",
+      "appendix/circuit-width.svg": "d6b64fa82093d94da1382a9867feb35ab94dbe8ad3c0d65c5f8557af5d065c00",
+      "appendix/circuit-width.png": "c2da8a6d1c2c2cbb427ea869c9e83f357e4f893ccf425450b6bc5e91afbac8c9"
+    },
+    "inches": [
+      7.4,
+      6.5
+    ],
+    "caption": "Input RY is followed by three blocks containing input RY, trainable RZ and RY, and q sequential ring CNOT gates. Z expectations are measured at the end. QSAL uses independent Q, K and V circuits. The illustration shows logical operations without hardware transpilation.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "epic-folds",
+    "title": "Official EPiC Scenario 2 recognition across folds",
+    "protocol": "EPiC Scenario 2",
+    "experiment": "EPC-03 / EPC-06",
+    "research_question": "RQ2",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_epic_four_method_v1/organizer_metrics.csv": "ba4958b4943618fc6727ce3bdc49687c3f982d450ac20a983af5645f45079c15"
+    },
+    "outputs": {
+      "appendix/epic-folds.pdf": "aa4574359f73580721cd94ec6c6306da70bbc5576d3e23263f789991101a8a89",
+      "appendix/epic-folds.svg": "846ee0868ac5c581cda05e6fe1d940c1d801fe39427315dc88aa84f862364a74",
+      "appendix/epic-folds.png": "c52f3bc75d4c02163215ac889403a53c26f5120855ab6948f7a29aa6ae0aa144"
+    },
+    "inches": [
+      7.1,
+      3.8
+    ],
+    "caption": "Colored dots show official held-fold file-macro scores. Black diamonds average the folds. Scope is organizer recognition. Published external submissions are shown in the separate archived synthesis chart.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "epic-paired",
+    "title": "EPiC recognition compared with the fit mean",
+    "protocol": "EPiC Scenario 2",
+    "experiment": "EPC-06",
+    "research_question": "RQ2",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_epic_thesis_synthesis_v1/paired_organizer_rmse.json": "0aee3a74e659053ddc6baaa394617128072527dd8a916bc04bfff81aa179a3e8"
+    },
+    "outputs": {
+      "appendix/epic-paired.pdf": "20ddf8973a143c5c8dac09df49859035c80992c06bae534e0bc69fbb84d6de17",
+      "appendix/epic-paired.svg": "0f8bbf9328e1573c92db5571eb887d3fb321bd443c68aa13e602b5edeb552e19",
+      "appendix/epic-paired.png": "d509f675b683c30f0106650d42e926dfee896fa2b98f65273179c37534ff0933"
+    },
+    "inches": [
+      6.6,
+      4.0
+    ],
+    "caption": "Archived paired participant-level 95% bootstrap intervals preserve the official folds. Positive differences indicate larger file-macro RMSE than the fit-mean reference.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "related-protocols",
+    "title": "Closest CASE literature and evaluation scope",
+    "protocol": "Published CASE related work",
+    "experiment": "CAS-05 / EPC-04",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Documentary assessment",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_recognition_forecasting_benchmark_v1/literature_matrix.json": "08ba343ce8b8203e0942832063e4d6599aafea24b07581ba7e5bae8d62a8bccc",
+      "docs/research/CASE_Recognition_Forecasting_and_Literature_Benchmark_v1.md": "f228f0320b44a18381381c35ec709e9983a59793f796851c277716d147fb6068"
+    },
+    "outputs": {
+      "appendix/related-protocols.pdf": "660126f243e72f16d5c35d5ea552bd9f658f30f5c5af7c7fef8befc35892b705",
+      "appendix/related-protocols.svg": "b9ec88348cd833d45487b7a32a8316b7e9bc91b1eb798544debd56cdb081d1d5",
+      "appendix/related-protocols.png": "31b6189fe55cdb04de0494e8e881c2e3e12d8cf4adbd1686842e15e2cdf00cbc"
+    },
+    "inches": [
+      7.1,
+      3.25
+    ],
+    "caption": "Protocol comparison from the curated literature matrix. Recognition scores, classification accuracy and prospective forecast metrics use distinct endpoints and are presented in their original studies.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-leads",
+    "title": "Forecast quality across all 20 lead times",
+    "protocol": "Guarded CASE H0 inner",
+    "experiment": "GCA-06 / GCA-10",
+    "research_question": "RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_v1/historical_seed_summary.csv": "5cd529d860ae654bbc6f860a76b5de7d565a61c28715b112836ee207e8218b87",
+      "reports/case_v2_causal_h0_h2_v1/baselines.json": "9da0d02885c515a3a641a3f17d07894a42a03a045558f33301ca61e65f0e907f"
+    },
+    "outputs": {
+      "main/case-leads.pdf": "2069563978b14e3c7cf70280af67ff7241d7b205f33f092c82cd260ff84dd233",
+      "main/case-leads.svg": "4aa427e69f34ef8a29655d4185b6b631346db964041356ca2e017d2d3dd84e0a",
+      "main/case-leads.png": "c32522970c01ad34d3a9a66989d245c27bee42b10164c3c5311a3a506bcea456"
+    },
+    "inches": [
+      7.1,
+      5.1
+    ],
+    "caption": "Each lead uses the same 160 inner keys. Neural curves average metrics over three selected seeds. EDA hold repeats fit-only EDA ridge current predictions. CCC describes concordance and can remain near zero while RMSE changes.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-recognition",
+    "title": "CASE recognition across seeds",
+    "protocol": "Guarded CASE H0 inner",
+    "experiment": "GCA-10",
+    "research_question": "RQ2",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_v1/historical_seed_summary.csv": "5cd529d860ae654bbc6f860a76b5de7d565a61c28715b112836ee207e8218b87"
+    },
+    "outputs": {
+      "appendix/case-recognition.pdf": "08c9640aeeb90227a6d7e187e0762bf4a8e0f51da8c08adb06c659d96c9007bf",
+      "appendix/case-recognition.svg": "89d37fb00729cb2bef524468a24b8fdfca27f5ce6bbddaee69e4a5e1d3006f7e",
+      "appendix/case-recognition.png": "79f6a23ae6b32696a0531524926ab5b54367b0b4d0a1fbc77f9faa76abdbcade"
+    },
+    "inches": [
+      7.1,
+      3.2
+    ],
+    "caption": "Point is the mean of selected-seed scores. Whiskers show the observed minimum and maximum across seeds. The cohort is shared across those seeds. VA metrics stay in the source protocol's normalized units.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-recognition",
+    "title": "OMG recognition across seeds",
+    "protocol": "Native OMG held source",
+    "experiment": "OM-03",
+    "research_question": "RQ2",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/final_multiseed_comparison_v1/omg/selected_metrics.csv": "cbafd6ed5b184075eddf1f8571fa398590f0b073dadb0a9792141a8d27a06015"
+    },
+    "outputs": {
+      "appendix/omg-recognition.pdf": "c515c0c54b7fc2ae1fa41f51f9c37ceca633826145ed589aadb1ecf3a9c5b28f",
+      "appendix/omg-recognition.svg": "a99c2526e9cdcc213650e8a37f487dae231a74169ed2950c8f158a52a2942718",
+      "appendix/omg-recognition.png": "66777bd42830a0ddb595be070584484925306c596da4444892b1713fdb0dbf52"
+    },
+    "inches": [
+      7.1,
+      3.2
+    ],
+    "caption": "Point is the mean of selected-seed scores. Whiskers show the observed minimum and maximum across seeds. The cohort is shared across those seeds. VA metrics stay in the source protocol's normalized units.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-training",
+    "title": "Guarded B2 full traversal training trajectories",
+    "protocol": "Guarded B2 full traversal",
+    "experiment": "GCA-08",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_v2_causal_convergence_v1/train_validation_curves.csv": "d9dadb2bc0995595b785bba2237933eea42c633ce8698e5a82fba838744ef606"
+    },
+    "outputs": {
+      "appendix/case-training.pdf": "d1dfac93debb34cf6e0f9b3b9ad89195d15b2b05d279f8ea1ee2a2817a7bf280",
+      "appendix/case-training.svg": "98f3a8f060bd434600e7d60f19e215e3dfa606c3a863b379d8705d3c045f7379",
+      "appendix/case-training.png": "e0cc5d89255babbe4c5183894ce609712770f83e9852c095785f85255fadf68f"
+    },
+    "inches": [
+      7.1,
+      3.3
+    ],
+    "caption": "Connected markers are successive recorded scores from the declared visualization cohort. Fit and held scores use the reported task-specific objective. The four-method OMG view and the width/history view display seed 42. The CASE traversal view displays all available seeds.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-training",
+    "title": "Native OMG multiseed training trajectories",
+    "protocol": "Native OMG multiseed",
+    "experiment": "OM-03",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/final_multiseed_comparison_v1/omg/learning_curves.csv": "e7dd86858a5dd07b185b4ee17dd02502bb900e0777147527baa30ca0d42d3f0c"
+    },
+    "outputs": {
+      "appendix/omg-training.pdf": "bc820fec5cddb233ac591756cdcdeff76bd02e6c780264700b85da057eebdb21",
+      "appendix/omg-training.svg": "bc921703be7ab2d5bdfca2a403dc515369235ed7f5f7b67a37f37ed2c4406c8b",
+      "appendix/omg-training.png": "47c880fc577d73bd35855d7ae1537fcb1000d966b369d84ea9b37a4a8cde304b"
+    },
+    "inches": [
+      7.1,
+      3.3
+    ],
+    "caption": "Connected markers are successive recorded scores from the declared visualization cohort. Fit and held scores use the reported task-specific objective. The four-method OMG view and the width/history view display seed 42. The CASE traversal view displays all available seeds.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "width-training",
+    "title": "Guarded width and H2 training trajectories",
+    "protocol": "Guarded width and H2",
+    "experiment": "GCA-11 / GCA-12",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_history_v2/curves.csv": "5d7b6133e4b20a152123569133e551db79ad24109a428a1a794c1841f9f8f13a"
+    },
+    "outputs": {
+      "appendix/width-training.pdf": "581c2ca4527d83e46bd29d213558f7a1db3f6b073c652b88136279c277eca494",
+      "appendix/width-training.svg": "7bfb7bcc76d65cf4142bf2863a322ecf16596ad9cafddb4e2ac28452533677d2",
+      "appendix/width-training.png": "bfbaeee1c1cb118b0f870049cc623d1b891b030116d261c691ed264eb96213ac"
+    },
+    "inches": [
+      7.1,
+      3.3
+    ],
+    "caption": "Connected markers are successive recorded scores from the declared visualization cohort. Fit and held scores use the reported task-specific objective. The four-method OMG view and the width/history view display seed 42. The CASE traversal view displays all available seeds.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-persistence",
+    "title": "Does B2 improve on causal references?",
+    "protocol": "Guarded CASE previously inspected confirmation",
+    "experiment": "GCA-08",
+    "research_question": "RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_v2_causal_convergence_v1/paired_comparisons.json": "5b27721d655c8d7366ff46edca114663b36ed4ee57108a38a5988353467239e9"
+    },
+    "outputs": {
+      "main/case-persistence.pdf": "f4155ce0456f519cc3b6ed1b372908d72fb489fd845fd0be5e237f0e751193f0",
+      "main/case-persistence.svg": "f7559aa6f3fd15868b9d50801ef6e3017b8f501a4133e72e4a791c4e76e5103c",
+      "main/case-persistence.png": "7de0a494ac2ecd382d907d82a1f58a17d1797b72448916b8b166b026abbea0dd"
+    },
+    "inches": [
+      7.1,
+      3.45
+    ],
+    "caption": "Paired 95% participant-bootstrap intervals from the archived selected-checkpoint comparison. Positive values indicate higher error than the comparator. Five previously inspected confirmation participants condition the result.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-generalization",
+    "title": "Forecast error varies across held participants",
+    "protocol": "Guarded CASE confirmation",
+    "experiment": "GCA-08",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_v2_causal_convergence_v1/participant_errors.csv": "6bf2884f293442b02365610f03aeb0624826d65e276dfe310a241a5b3b180aac"
+    },
+    "outputs": {
+      "appendix/case-generalization.pdf": "03fbb93d7ebe34f00b1d6260d66a494d93becc95de5ef24eb2056f91e99f964c",
+      "appendix/case-generalization.svg": "a225d16a9e1b259acd61b3595b308fce1c0a37099dee8edafc0c158cb3c4ba57",
+      "appendix/case-generalization.png": "f2ef07934472b2bc99c27c335330289e75be9088a2b414795683b1bcd6f75388"
+    },
+    "inches": [
+      6.1,
+      3.3
+    ],
+    "caption": "Each marker is one participant and seed. Seeds reuse the same five participants. Errors are normalized and pooled across the leads within participant.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-trajectories",
+    "title": "Forecasts at typical, high-motion and failure cutoffs",
+    "protocol": "Guarded CASE H0 replay",
+    "experiment": "GCA-13",
+    "research_question": "RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_case_video_v2/release_receipt.json": "dc9d2b79c468d83c717f9bcc6353525a499c3a1705910d78749b48cde6640483",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/median_movement.npz": "052fdb2e8f5ffc54f57c95f0e3c1f458ca79ac631616470ff5270c5245a43bc4",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/strong_valence.npz": "b5ab48ce12d95241275f78f5ed86f78d75b7e311b35829ab46d1e67b83f17d66",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/strong_arousal.npz": "3bd5b43af31c0fdfe8f19c5be615cf073c91aab5d3e7fa65840d344bb97cb8f7",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/poor_mean_forecast.npz": "f38247d5abdf4522f2edd3bcd8c60e011f8a68ae880e12e1302fe0f4f06f995e"
+    },
+    "outputs": {
+      "main/case-trajectories.pdf": "685f4cc8a85e3a6f565e31c1a6e6bbe9384a1cf6c67ac277f64042e66eb9a2da",
+      "main/case-trajectories.svg": "eaa0d15cf95a1b1bb4396f018f2aa99d1d397b092c5698d4a0a9b89d2f10c26a",
+      "main/case-trajectories.png": "46508b23540058603940377dded5a21558f7311c4fb5f0aee0739b84b0efbebc"
+    },
+    "inches": [
+      7.1,
+      4.8
+    ],
+    "caption": "All four forecasts share the stored cutoff and target timestamps. The gray line is B2 predicted-current persistence. Columns were selected by movement or error from exposed inner keys. Normalized VA axes are shared within channel.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "case-displacement",
+    "title": "Predicted and observed ten-second emotion changes",
+    "protocol": "Guarded CASE H0 replay",
+    "experiment": "GCA-13",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_case_video_v2/release_receipt.json": "dc9d2b79c468d83c717f9bcc6353525a499c3a1705910d78749b48cde6640483",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/median_movement.npz": "052fdb2e8f5ffc54f57c95f0e3c1f458ca79ac631616470ff5270c5245a43bc4",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/strong_valence.npz": "b5ab48ce12d95241275f78f5ed86f78d75b7e311b35829ab46d1e67b83f17d66",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/strong_arousal.npz": "3bd5b43af31c0fdfe8f19c5be615cf073c91aab5d3e7fa65840d344bb97cb8f7",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/poor_mean_forecast.npz": "f38247d5abdf4522f2edd3bcd8c60e011f8a68ae880e12e1302fe0f4f06f995e"
+    },
+    "outputs": {
+      "appendix/case-displacement.pdf": "fdc99999bc7abca500d34267aa64af613d9afea1553e75680dc7943d42da9515",
+      "appendix/case-displacement.svg": "c03018d9520633d48efee01f558bdef199c8fa81e011aa332fb792c85fa99ef0",
+      "appendix/case-displacement.png": "fbfa68bf2f2fba5851e0784fcc5cf2e9612271c8a432140e60f812de9f3bf72c"
+    },
+    "inches": [
+      7.1,
+      3.4
+    ],
+    "caption": "Each marker is a cutoff in one of four illustrative neighborhoods. Predicted change subtracts the same model's current prediction. Horizontal zero represents predicted-current persistence. Overlapping cutoffs from two participants are descriptive.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "controlled-contrasts",
+    "title": "Width and history contrasts on the held development cohort",
+    "protocol": "Guarded CASE",
+    "experiment": "GCA-11 / GCA-12",
+    "research_question": "RQ1/RQ2/RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_history_v2/paired.json": "724f6851988f117c59bfbb75a91ea806378691864987ce43cdde541628b0b78a"
+    },
+    "outputs": {
+      "main/controlled-contrasts.pdf": "859056f0c5e602eab85958ca0b4631f21b4aaa088139b79338725bcc2d324a01",
+      "main/controlled-contrasts.svg": "31c47c2d69767652f8859cebf4fa68b6e0d2612391f953370c45a770b01e7716",
+      "main/controlled-contrasts.png": "74eb4f15db2298f9144b9a74a06d12ef9ad09d972087b27180c0c947f352f062"
+    },
+    "inches": [
+      7.8,
+      3.9
+    ],
+    "caption": "Paired 95% participant-bootstrap intervals condition on the five inner participants and the observed paired seeds. Width compares H0 QSAL. History compares B2 with cadence-matched teachers at 1:4 and a ridge-only ratio sweep. Negative favors the first arm.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "h2-movement",
+    "title": "History conditioning and emotion-change skill",
+    "protocol": "Guarded CASE B2 H2",
+    "experiment": "GCA-12",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_history_v2/aggregate.csv": "d768c0a0e684a51ec9cea07267e0785386f5ec1e299ee6a47bc919eafcc55ada"
+    },
+    "outputs": {
+      "appendix/h2-movement.pdf": "c1dc3b149e582a6ea006a23d73a711ee5f76860940e512eadd2f7b372b75ecdc",
+      "appendix/h2-movement.svg": "b0fd6e145e46fcd8311aee104552462820fa1d9cf0b303d7c5217d9a7b8874ea",
+      "appendix/h2-movement.png": "caf2a69fb9b87ae08f8ce4d5d4ce4ea5c5fa22f3c6b105b8d9929f1b905e785f"
+    },
+    "inches": [
+      7.1,
+      3.4
+    ],
+    "caption": "Skill is one minus displacement MSE divided by zero-change MSE. Negative values favor zero change. Both seeds evaluate the same exposed inner group.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "runtime-capacity",
+    "title": "Model capacity and measured width trade-offs",
+    "protocol": "Guarded CASE",
+    "experiment": "GCA-10 / GCA-11",
+    "research_question": "RQ1",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_v1/capacity.json": "05dedbe81d38e3484412c7119d590bcc39601c17e286b70a9710680ed22b3281",
+      "reports/guarded_width_history_v2/ledger.json": "aa5b620a89d71541ef01b0fa103edbbd7229188b71110a26c306fce290ce9443"
+    },
+    "outputs": {
+      "appendix/runtime-capacity.pdf": "e83ec45453b6fedfd28446ce1ac66b419f99bdc6ed3392a5c1c279d119a74466",
+      "appendix/runtime-capacity.svg": "7426968fb2f36031525f1826fb1c4f09b80500ab5053e2828bdab4bf9c0c099f",
+      "appendix/runtime-capacity.png": "6d287b0037ae41aebc7541a95c56cf35aef05e795a56a90a4634be9921b42278"
+    },
+    "inches": [
+      7.1,
+      3.5
+    ],
+    "caption": "Parameter blocks use executed module counts. Time includes training and scoring. Full and MIG A100 allocations have distinct symbols. Scatter points are individual completed width runs, without a hardware-normalized speedup estimate.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "omg-target-error",
+    "title": "Forecast error depends on target construction",
+    "protocol": "Matched OMG native and reconstructed supervision",
+    "experiment": "OM-10",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/omg_target_protocol_and_quantum_controls_v1/pooled.csv": "7f10fffaaa6d0e3dc65d634a42b2b40b19502209df6d5f265776882dab476e99"
+    },
+    "outputs": {
+      "appendix/omg-target-error.pdf": "1528a06b3eea4b10ab732108bc8c6b187ae2a16418dfc4a30ebc5ef5dac63019",
+      "appendix/omg-target-error.svg": "f8b748e53cde87731fd6d7b5e18d5cb31974f30036fd2cac4eb8c5d246266562",
+      "appendix/omg-target-error.png": "069a36e17ad8883bd1694e8055e8289b4b33ae30cf20ddf387fa3b859b568074"
+    },
+    "inches": [
+      7.1,
+      5.1
+    ],
+    "caption": "Points use the published held-key pooled RMSE. The two target constructions have different smoothness and label support. A lower score on reconstructed labels does not measure improved recovery of native within-utterance affect.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "width-performance",
+    "title": "Qubit width and recognition or forecast performance",
+    "protocol": "Guarded CASE H0 QSAL",
+    "experiment": "GCA-11",
+    "research_question": "RQ1/RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_history_v2/aggregate.csv": "d768c0a0e684a51ec9cea07267e0785386f5ec1e299ee6a47bc919eafcc55ada"
+    },
+    "outputs": {
+      "appendix/width-performance.pdf": "f19f8da79b5393ba9d0088c4a671b7e83dbd20d452ee2388a43e833053966d8f",
+      "appendix/width-performance.svg": "ccc21051246ee7c8c5fd9b382357acb9ea728c32fc55e68809de8c5f28615dde",
+      "appendix/width-performance.png": "453b1eceec1170701173bfcf9aeb900849296e25b6f75bf0b5b7093934bf81c3"
+    },
+    "inches": [
+      7.1,
+      4.9
+    ],
+    "caption": "Points show selected checkpoints from three paired seeds sharing the same exposed inner participants. Black marks give seed means. Forecast metrics pool the 20 leads.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "compute-accounting",
+    "title": "Classical MAC subtotal, measured peak memory and quantum state size",
+    "protocol": "Guarded CASE compute evidence",
+    "experiment": "GCA-10 / GCA-11",
+    "research_question": "RQ1",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/guarded_width_v1/capacity.json": "05dedbe81d38e3484412c7119d590bcc39601c17e286b70a9710680ed22b3281",
+      "reports/guarded_width_history_v2/ledger.json": "aa5b620a89d71541ef01b0fa103edbbd7229188b71110a26c306fce290ce9443",
+      "quantum/unified_pqc.py": "55acaab1c5967e3461c741cce58385002ad52a2efa544b8ee2180e001ed412ba"
+    },
+    "outputs": {
+      "appendix/compute-accounting.pdf": "483c509c84a827cd49a8c3034fa2e51272b28d02d5bacfb631d743213e60a911",
+      "appendix/compute-accounting.svg": "c2dc32acc70709bc56642384ee7a6f97b46c126b249e8cf91bbf17b61f30bb7b",
+      "appendix/compute-accounting.png": "19e6dba278b8c36ac1329d9120d55ad3fe3cee9f374e95070b862c3239364a7c"
+    },
+    "inches": [
+      7.1,
+      3.2
+    ],
+    "caption": "MACs count only executed linear and Conv1d operations from a single 120-frame synthetic-input audit. GPU allocation is measured during real training and differs across hardware. Quantum state size is the analytic base count, excluding batching, intermediates and gradients.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT",
+    "svg_postprocessing": "Removed trailing line whitespace from the Matplotlib export"
+  },
+  {
+    "id": "epic-official",
+    "title": "EPiC official recognition and external submissions",
+    "protocol": "EPiC Scenario 2",
+    "experiment": "EPC-06",
+    "research_question": "RQ2",
+    "placement": "main",
+    "kind": "Reused verified figure",
+    "source_revision": "33f0cbb8583a1806368a38fbccd0ae856221e25c",
+    "evidence_baseline": "de49e59ad55937b90ac090da76568bf00f6b398d",
+    "inputs": {
+      "reports/case_epic_thesis_synthesis_v1/scenario2_rmse.pdf": "b98b8404be9a151ae1f5696a7746314f2d3e8ea8035aacedc322a8b991a727ce",
+      "reports/case_epic_thesis_synthesis_v1/scenario2_rmse.png": "279476fa19216434c5519997d5d90a2fe6d80c6652f7de9dfd652d6b8f6cfffe"
+    },
+    "outputs": {
+      "main/epic-official.pdf": "b98b8404be9a151ae1f5696a7746314f2d3e8ea8035aacedc322a8b991a727ce",
+      "main/epic-official.png": "279476fa19216434c5519997d5d90a2fe6d80c6652f7de9dfd652d6b8f6cfffe"
+    },
+    "inches": [
+      8.4,
+      4.5
+    ],
+    "caption": "Previously verified official file-macro RMSE. The original EPiC synthesis establishes organizer score parity and source restrictions.",
+    "reproduction": "python -m tools.thesis_figures.library --out NEW --hpc HPC_ROOT"
+  }
+]

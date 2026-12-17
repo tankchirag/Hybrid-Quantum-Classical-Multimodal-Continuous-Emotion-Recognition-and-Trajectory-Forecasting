@@ -187,5 +187,12 @@
     "tests/test_case_evaluation_videos.py",
     "configs/case_replay_video_v2.json",
     "reports/guarded_case_video_v2/release_receipt.json"
+  ],
+  "Thesis visualization V3.9": [
+    "tools/thesis_figures/library.py",
+    "tools/thesis_figures/datasets.py",
+    "tools/thesis_figures/design.py",
+    "tools/thesis_figures/results.py",
+    "tools/thesis_figures/validate.py"
   ]
 }

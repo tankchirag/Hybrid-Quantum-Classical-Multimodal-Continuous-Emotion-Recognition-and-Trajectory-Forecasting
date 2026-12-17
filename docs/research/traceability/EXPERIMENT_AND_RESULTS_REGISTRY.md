@@ -469,3 +469,11 @@ Original scorer Git bundle identified. VSL replay 1.345390/1.335920; archived Li
 98 verified point estimates, conditional paired participant bootstrap. QSAL minus fit mean valence +0.014 [−0.005,+0.033]. B3 led descriptive within-clip tracking, B2 neural CCC. No new GPU runs; Overleaf inclusion not verified.
 
 [CASE EPIC Thesis Scientific Synthesis v1](../CASE_EPIC_Thesis_Scientific_Synthesis_v1.md) · [case_epic_synthesis.py](../../../tools/diagnostics/case_epic_synthesis.py) · [paired_organizer_rmse.json](../../../reports/case_epic_thesis_synthesis_v1/paired_organizer_rmse.json)
+
+## Scientific visualization
+
+<a id="viz-01"></a>
+
+### VIZ-01 · V3.9 scientific figure library
+
+CPU-only visualization and derived-data audit of existing RQ1–3 evidence. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)

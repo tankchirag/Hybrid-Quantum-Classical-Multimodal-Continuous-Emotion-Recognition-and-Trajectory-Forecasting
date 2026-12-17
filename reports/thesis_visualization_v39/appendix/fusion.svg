@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="511.2pt" height="374.4pt" viewBox="0 0 511.2 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4
+L 511.2 374.4
+L 511.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.464197 83.012973
+L 230.135803 83.012973
+Q 232.382199 83.012973 232.382199 81.58564
+L 232.382199 56.210833
+Q 232.382199 54.7835 230.135803 54.7835
+L 25.464197 54.7835
+Q 23.217801 54.7835 23.217801 56.210833
+L 23.217801 81.58564
+Q 23.217801 83.012973 25.464197 83.012973
+z
+" clip-path="url(#p74ad02bbfe)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 25.464197 127.418886
+L 230.135803 127.418886
+Q 232.382199 127.418886 232.382199 125.991553
+L 232.382199 100.616745
+Q 232.382199 99.189413 230.135803 99.189413
+L 25.464197 99.189413
+Q 23.217801 99.189413 23.217801 100.616745
+L 23.217801 125.991553
+Q 23.217801 127.418886 25.464197 127.418886
+z
+" clip-path="url(#p74ad02bbfe)" style="fill: #eef5fa; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 25.464197 171.824798
+L 230.135803 171.824798
+Q 232.382199 171.824798 232.382199 170.397465
+L 232.382199 145.022658
+Q 232.382199 143.595325 230.135803 143.595325
+L 25.464197 143.595325
+Q 23.217801 143.595325 23.217801 145.022658
+L 23.217801 170.397465
+Q 23.217801 171.824798 25.464197 171.824798
+z
+" clip-path="url(#p74ad02bbfe)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 127.8 83.588181
+Q 127.8 91.102617 127.8 97.387216
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 129.6 93.787216
+L 127.8 97.387216
+L 126 93.787216
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 127.8 127.994093
+Q 127.8 135.50853 127.8 141.793128
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 129.6 138.193128
+L 127.8 141.793128
+L 126 138.193128
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="71.236478" transform="rotate(-0 127.8 71.236478)">Modality tokenization</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="115.642391" transform="rotate(-0 127.8 115.642391)">Classical attention over sources</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="160.048304" transform="rotate(-0 127.8 160.048304)">Fused temporal token</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="28.007876" transform="rotate(-0 127.8 28.007876)">B1 · Classical attention</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 281.064197 83.012973
+L 485.735803 83.012973
+Q 487.982199 83.012973 487.982199 81.58564
+L 487.982199 56.210833
+Q 487.982199 54.7835 485.735803 54.7835
+L 281.064197 54.7835
+Q 278.817801 54.7835 278.817801 56.210833
+L 278.817801 81.58564
+Q 278.817801 83.012973 281.064197 83.012973
+z
+" clip-path="url(#pdc18b86d76)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 281.064197 127.418886
+L 485.735803 127.418886
+Q 487.982199 127.418886 487.982199 125.991553
+L 487.982199 100.616745
+Q 487.982199 99.189413 485.735803 99.189413
+L 281.064197 99.189413
+Q 278.817801 99.189413 278.817801 100.616745
+L 278.817801 125.991553
+Q 278.817801 127.418886 281.064197 127.418886
+z
+" clip-path="url(#pdc18b86d76)" style="fill: #eef5fa; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 281.064197 171.824798
+L 485.735803 171.824798
+Q 487.982199 171.824798 487.982199 170.397465
+L 487.982199 145.022658
+Q 487.982199 143.595325 485.735803 143.595325
+L 281.064197 143.595325
+Q 278.817801 143.595325 278.817801 145.022658
+L 278.817801 170.397465
+Q 278.817801 171.824798 281.064197 171.824798
+z
+" clip-path="url(#pdc18b86d76)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 383.4 83.588181
+Q 383.4 91.102617 383.4 97.387216
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 385.2 93.787216
+L 383.4 97.387216
+L 381.6 93.787216
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 383.4 127.994093
+Q 383.4 135.50853 383.4 141.793128
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 385.2 138.193128
+L 383.4 141.793128
+L 381.6 138.193128
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="71.236478" transform="rotate(-0 383.4 71.236478)">Ordered modality tokens</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="115.642391" transform="rotate(-0 383.4 115.642391)">Concatenate and project</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="160.048304" transform="rotate(-0 383.4 160.048304)">Fused temporal token</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="28.007876" transform="rotate(-0 383.4 28.007876)">B2 · Projected concatenation</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 25.464197 261.812311
+L 230.135803 261.812311
+Q 232.382199 261.812311 232.382199 260.384978
+L 232.382199 235.010171
+Q 232.382199 233.582838 230.135803 233.582838
+L 25.464197 233.582838
+Q 23.217801 233.582838 23.217801 235.010171
+L 23.217801 260.384978
+Q 23.217801 261.812311 25.464197 261.812311
+z
+" clip-path="url(#p26ba6ff6d0)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 25.464197 306.218224
+L 230.135803 306.218224
+Q 232.382199 306.218224 232.382199 304.790891
+L 232.382199 279.416084
+Q 232.382199 277.988751 230.135803 277.988751
+L 25.464197 277.988751
+Q 23.217801 277.988751 23.217801 279.416084
+L 23.217801 304.790891
+Q 23.217801 306.218224 25.464197 306.218224
+z
+" clip-path="url(#p26ba6ff6d0)" style="fill: #eef5fa; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 25.464197 350.624137
+L 230.135803 350.624137
+Q 232.382199 350.624137 232.382199 349.196804
+L 232.382199 323.821996
+Q 232.382199 322.394663 230.135803 322.394663
+L 25.464197 322.394663
+Q 23.217801 322.394663 23.217801 323.821996
+L 23.217801 349.196804
+Q 23.217801 350.624137 25.464197 350.624137
+z
+" clip-path="url(#p26ba6ff6d0)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 127.8 262.387519
+Q 127.8 269.901955 127.8 276.186554
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 129.6 272.586554
+L 127.8 276.186554
+L 126 272.586554
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 127.8 306.793431
+Q 127.8 314.307868 127.8 320.592467
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 129.6 316.992467
+L 127.8 320.592467
+L 126 316.992467
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="250.035817" transform="rotate(-0 127.8 250.035817)">Classical projection and pooling</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="294.441729" transform="rotate(-0 127.8 294.441729)">Angle encoding → PQC → Z readout</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="338.847642" transform="rotate(-0 127.8 338.847642)">Project to temporal width</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.8" y="206.807214" transform="rotate(-0 127.8 206.807214)">B3 · Unified PQC</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_17">
+    <path d="M 281.064197 261.812311
+L 485.735803 261.812311
+Q 487.982199 261.812311 487.982199 260.384978
+L 487.982199 235.010171
+Q 487.982199 233.582838 485.735803 233.582838
+L 281.064197 233.582838
+Q 278.817801 233.582838 278.817801 235.010171
+L 278.817801 260.384978
+Q 278.817801 261.812311 281.064197 261.812311
+z
+" clip-path="url(#pa0de21b588)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 281.064197 306.218224
+L 485.735803 306.218224
+Q 487.982199 306.218224 487.982199 304.790891
+L 487.982199 279.416084
+Q 487.982199 277.988751 485.735803 277.988751
+L 281.064197 277.988751
+Q 278.817801 277.988751 278.817801 279.416084
+L 278.817801 304.790891
+Q 278.817801 306.218224 281.064197 306.218224
+z
+" clip-path="url(#pa0de21b588)" style="fill: #eef5fa; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 281.064197 350.624137
+L 485.735803 350.624137
+Q 487.982199 350.624137 487.982199 349.196804
+L 487.982199 323.821996
+Q 487.982199 322.394663 485.735803 322.394663
+L 281.064197 322.394663
+Q 278.817801 322.394663 278.817801 323.821996
+L 278.817801 349.196804
+Q 278.817801 350.624137 281.064197 350.624137
+z
+" clip-path="url(#pa0de21b588)" style="fill: #e4eef7; stroke: #849eb7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 383.4 262.387519
+Q 383.4 269.901955 383.4 276.186554
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 385.2 272.586554
+L 383.4 276.186554
+L 381.6 272.586554
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 383.4 306.793431
+Q 383.4 314.307868 383.4 320.592467
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 385.2 316.992467
+L 383.4 320.592467
+L 381.6 316.992467
+" style="fill: none; stroke: #41566b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="250.035817" transform="rotate(-0 383.4 250.035817)">Project each source to q angles</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="294.441729" transform="rotate(-0 383.4 294.441729)">Q / K / V PQCs → Gaussian attention</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="338.847642" transform="rotate(-0 383.4 338.847642)">Mean across sources → project</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="383.4" y="206.807214" transform="rotate(-0 383.4 206.807214)">QSAL · Quantum self-attention</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="255.6" y="11.206552" transform="rotate(-0 255.6 11.206552)">Four executed modality-fusion mechanisms</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p74ad02bbfe">
+   <rect x="3.00024" y="34.007876" width="249.59952" height="158.592546"/>
+  </clipPath>
+  <clipPath id="pdc18b86d76">
+   <rect x="258.60024" y="34.007876" width="249.59952" height="158.592546"/>
+  </clipPath>
+  <clipPath id="p26ba6ff6d0">
+   <rect x="3.00024" y="212.807214" width="249.59952" height="158.592546"/>
+  </clipPath>
+  <clipPath id="pa0de21b588">
+   <rect x="258.60024" y="212.807214" width="249.59952" height="158.592546"/>
+  </clipPath>
+ </defs>
+</svg>
