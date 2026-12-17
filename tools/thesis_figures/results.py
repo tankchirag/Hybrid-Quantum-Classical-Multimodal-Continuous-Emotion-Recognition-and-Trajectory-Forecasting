@@ -209,8 +209,8 @@ def ablations(lib):
     for ax,ch in zip(axes,("V","A"),strict=True):
         subset=[r for r in rows if r["channel"]==ch and not r["arm"].startswith("width")]
         arms=list(dict.fromkeys(r["arm"] for r in subset))
-        for seed in ("42","43"):
-            ax.plot(range(len(arms)),[float(next(r["displacement_skill"] for r in subset if r["arm"]==arm and r["seed"]==seed)) for arm in arms],".-",label=seed)
+        for seed,offset,marker in (("42",-.09,"o"),("43",.09,"s")):
+            ax.scatter(np.arange(len(arms))+offset,[float(next(r["displacement_skill"] for r in subset if r["arm"]==arm and r["seed"]==seed)) for arm in arms],marker=marker,label=seed)
         ax.axhline(0,color=".4",ls="--")
         ax.set(xticks=range(len(arms)),xticklabels=arms,title=("Valence" if ch=="V" else "Arousal"))
         ax.tick_params(axis="x",rotation=35)
@@ -259,6 +259,7 @@ def render(lib,hpc):
     ablations(lib)
     runtime(lib)
     omg_target_metrics(lib)
+    width_details(lib)
 
 
 def omg_target_metrics(lib):
@@ -283,3 +284,51 @@ def omg_target_metrics(lib):
     lib.save(fig,"omg-target-error","Forecast error depends on target construction",
         "Matched OMG native and reconstructed supervision","OM-10","RQ3","appendix",[path],
         "Points use the published held-key pooled RMSE. The two target constructions have different smoothness and label support. A lower score on reconstructed labels does not measure improved recovery of native within-utterance affect.")
+
+
+def width_details(lib):
+    path = R/"guarded_width_history_v2/aggregate.csv"
+    rows = read(path)
+    fig,axes = plt.subplots(2,2,figsize=(7.1,4.9),sharex=True)
+    for i,task in enumerate(("rec","future")):
+        for j,metric in enumerate(("rmse","ccc")):
+            ax = axes[i,j]
+            for k,ch in enumerate(("V","A")):
+                for n,width in enumerate((4,6,8)):
+                    vals = [float(r[task+"_"+metric]) for r in rows if r["channel"]==ch and r["arm"]==f"width{width}"]
+                    offset = (-.11,.11)[k]
+                    color = ("#0072B2","#D55E00")[k]
+                    ax.scatter([n+offset]*len(vals),vals,alpha=.72,color=color,marker=("o","s")[k],
+                               label=("Valence","Arousal")[k] if n==0 else None)
+                    ax.scatter(n+offset,np.mean(vals),marker="_",s=85,color="black")
+            ax.set(xticks=range(3),xticklabels=("4Q","6Q","8Q"),ylabel=metric.upper(),
+                   title=("Recognition" if i==0 else "Forecast")+" · "+metric.upper())
+    axes[0,0].legend(frameon=False,fontsize=8,ncol=2)
+    lib.save(fig,"width-performance","Qubit width and recognition or forecast performance","Guarded CASE H0 QSAL","GCA-11","RQ1/RQ2/RQ3","appendix",
+        [path],"Points show selected checkpoints from three paired seeds sharing the same exposed inner participants. Black marks give seed means. Forecast metrics pool the 20 leads.")
+    cap,ledger = R/"guarded_width_v1/capacity.json", R/"guarded_width_history_v2/ledger.json"
+    d = jread(cap)
+    runs = [r for r in jread(ledger) if r["arm"].startswith("width")]
+    fig,axes = plt.subplots(1,3,figsize=(7.1,3.2))
+    names=("b1","b2","b3","4","6","8")
+    for j,key in enumerate(("Conv1d","Linear")):
+        values=np.array([d[n]["partial_macs"][key]/1e9 for n in names])
+        bottom=None if j==0 else [d[n]["partial_macs"]["Conv1d"]/1e9 for n in names]
+        axes[0].bar(range(6),values,bottom=bottom,label=key)
+    axes[0].set(xticks=range(6),xticklabels=("B1","B2","B3","4Q","6Q","8Q"),ylabel="Partial GMAC / window")
+    axes[0].legend(frameon=False,fontsize=8)
+    seen=set()
+    for r in runs:
+        n=int(r["arm"][-1])
+        hw="MIG" if "MIG" in r["gpu"] else "Full"
+        axes[1].scatter(n,r["peak_bytes"]/1e9,color="#0072B2",marker="o" if hw=="MIG" else "s",
+                        label=hw if hw not in seen else None)
+        seen.add(hw)
+    axes[1].set(xticks=(4,6,8),xlabel="Qubits",ylabel="Peak allocated GPU GB")
+    axes[1].legend(frameon=False,fontsize=8)
+    q=np.array([4,6,8])
+    axes[2].plot(q,2**q,"o-",color="#009E73")
+    axes[2].set(yscale="log",xticks=q,xlabel="Qubits",ylabel="Complex amplitudes / instance")
+    lib.save(fig,"compute-accounting","Classical MAC subtotal, measured peak memory and quantum state size",
+        "Guarded CASE compute evidence","GCA-10 / GCA-11","RQ1","appendix",[cap,ledger,"quantum/unified_pqc.py"],
+        "MACs count only executed linear and Conv1d operations from a single 120-frame synthetic-input audit. GPU allocation is measured during real training and differs across hardware. Quantum state size is the analytic base count, excluding batching, intermediates and gradients.")

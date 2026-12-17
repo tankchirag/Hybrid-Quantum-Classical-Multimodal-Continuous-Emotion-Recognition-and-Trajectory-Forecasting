@@ -31,8 +31,8 @@ def architecture(lib):
         (.13,.42,.74,.12),(.13,.25,.74,.10),(.03,.055,.44,.11),(.53,.055,.44,.11)],
         ["CASE physiology · 8 channels\n500 calibrated samples per frame","OMG audio, video, text\nCached 768 / 512 / 384 features",
          "120 × 0.5 s frames\nWaveform projection per channel · 128","Native utterance support and masks\n10 × 0.5 s tokens in cited native protocol",
-         "Per-step modality embeddings → fusion → temporal tokens\nB1 attention · B2 projected concatenation · B3 PQC · QSAL",
-         "Temporal Transformer encoder–decoder\nCASE hidden width 256 · optional causal H2",
+         "Modality embeddings [B, T, M, D] → fusion [B, T, 256] (CASE)\nB1 attention · B2 projected concatenation · B3 PQC · QSAL",
+         "Temporal Transformer encoder–decoder · optional causal H2\nCASE joint current + trajectory MSE",
          "VA recognition [B, 2]\nCurrent endpoint / last native token",
          "VA forecasting [B, F, 2]\nF = 20 CASE, 10 cited native OMG"],
         [(0,2),(1,3),(2,4),(3,4),(4,5),(5,6),(5,7)])
@@ -40,7 +40,7 @@ def architecture(lib):
         ["models/wrappers/case_waveform_interface.py","models/wrappers/qsal.py","configs/case_qsal.yaml",
          "models/temporal/transformer_ed.py","configs/experiments/omg_native_va_full_dev_candidate_v2.yaml",
          "docs/research/traceability/DATASET_AND_PROTOCOL_REGISTRY.md"],
-        "Source-derived conceptual view. Shapes use batch B and forecast length F. Branches are evaluated independently. CASE H0 consumes no VA history. The optional GCA-12 adapter uses delayed out-of-participant teacher predictions. Supervision follows each task contract.",kind="Executed-code schematic")
+        "Source-derived conceptual view. Shapes use batch B, observed steps T, modality count M, embedding dimension D and forecast length F. Branches are evaluated independently. CASE H0 consumes no VA history. The optional GCA-12 adapter uses delayed out-of-participant teacher predictions. The diagram shows the guarded CASE joint MSE objective. The native OMG runs use the configured task weights and input masks.",kind="Executed-code schematic")
     fig,axes = plt.subplots(2,2,figsize=(7.1,5.2))
     names=("B1 · Classical attention","B2 · Projected concatenation","B3 · Unified PQC","QSAL · Quantum self-attention")
     steps=[("Modality tokenization","Classical attention over sources","Fused temporal token"),

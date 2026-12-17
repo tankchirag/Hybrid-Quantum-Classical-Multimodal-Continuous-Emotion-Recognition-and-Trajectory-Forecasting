@@ -91,3 +91,19 @@ def test_prior_archive_requires_every_original_hash(tmp_path):
         archive.writestr("README.md",b"different\n")
     with pytest.raises(ValueError,match="Prior archive hash failure"):
         package.read_previous(path)
+
+
+def test_v39_rejects_restricted_figures(monkeypatch):
+    record = [{"kind": "Restricted example from raw data", "id": "test"}]
+    import json
+    monkeypatch.setattr(package, "load", lambda entries, path: json.dumps(record).encode())
+    with pytest.raises(ValueError, match="Restricted figure"):
+        package.v39_assets({})
+
+
+def test_v39_rejects_unscoped_asset_paths(monkeypatch):
+    record = [{"kind": "Derived", "id": "test", "outputs": {"../x.pdf": "invalid"}}]
+    import json
+    monkeypatch.setattr(package, "load", lambda entries, path: json.dumps(record).encode())
+    with pytest.raises(ValueError, match="Invalid V3.9 figure path"):
+        package.v39_assets({})

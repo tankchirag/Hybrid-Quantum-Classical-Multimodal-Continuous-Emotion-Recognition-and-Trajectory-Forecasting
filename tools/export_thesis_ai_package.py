@@ -267,10 +267,20 @@ def v39_assets(entries):
             raise ValueError(f"Invalid contact sheet: {path}")
         assets[f"research_docs/{path}"] = git("cat-file", "blob", oid)
     gallery = f"{FIGURE_ROOT}/gallery.tex"
-    assets[f"research_docs/{gallery}"] = load(entries, gallery)
+    provenance = f"{FIGURE_ROOT}/FIGURE_PROVENANCE.json"
+    metric_tables = (
+        "reports/guarded_width_v1/historical_seed_summary.csv",
+        "reports/case_v2_causal_convergence_v1/train_validation_curves.csv",
+        "reports/guarded_width_history_v2/aggregate.csv",
+        "reports/guarded_width_history_v2/curves.csv",
+        "reports/case_epic_four_method_v1/organizer_metrics.csv",
+        "reports/omg_target_protocol_and_quantum_controls_v1/pooled.csv",
+    )
+    for path in (gallery, provenance, *metric_tables):
+        assets[f"research_docs/{path}"] = load(entries, path)
     assets["VISUALIZATION_INDEX.md"] = ("# Thesis V3.9 visualization library\n\n"
         + "\n".join(f"- {link(PurePosixPath(path).name, 'research_docs/'+path)}"
-                    for path in (catalog, gallery, *contacts)) + "\n").encode()
+                    for path in (catalog, provenance, gallery, *contacts, *metric_tables)) + "\n").encode()
     return assets
 
 
