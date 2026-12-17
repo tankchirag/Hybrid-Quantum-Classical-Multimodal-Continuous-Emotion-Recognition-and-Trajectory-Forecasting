@@ -236,7 +236,46 @@ def defaultdict_lists():
                                  "non-document, generated, private, or unsupported")}
 
 
-def verify_archive(path, files, originals):
+FIGURE_ROOT = "reports/thesis_visualization_v39"
+FIGURE_NAME = re.compile(r"(?:main|appendix|research)/[a-z][a-z0-9-]*\.(?:pdf|png|svg)")
+
+
+def v39_assets(entries):
+    """Include only locked, non-restricted assets from the V3.9 figure catalog."""
+    figures = json.loads(load(entries, f"{FIGURE_ROOT}/FIGURE_PROVENANCE.json"))
+    assets = {}
+    for figure in figures:
+        if figure["kind"].startswith("Restricted"):
+            raise ValueError(f"Restricted figure in the portable catalog: {figure['id']}")
+        for relative, expected in figure["outputs"].items():
+            if not FIGURE_NAME.fullmatch(relative):
+                raise ValueError(f"Invalid V3.9 figure path: {relative}")
+            path = f"{FIGURE_ROOT}/{relative}"
+            mode, kind, oid = entries[path]
+            if mode not in REGULAR or kind != "blob" or blocked(safe(path)):
+                raise ValueError(f"Invalid V3.9 figure source: {path}")
+            data = git("cat-file", "blob", oid)
+            if sha(data) != expected:
+                raise ValueError(f"V3.9 figure SHA-256 mismatch: {path}")
+            assets[f"research_docs/{path}"] = data
+    catalog = f"{FIGURE_ROOT}/FIGURE_INDEX.md"
+    contacts = sorted(path for path in entries if re.fullmatch(
+        re.escape(FIGURE_ROOT)+r"/contact_[0-9]+\.png", path))
+    for path in contacts:
+        mode, kind, oid = entries[path]
+        if mode not in REGULAR or kind != "blob":
+            raise ValueError(f"Invalid contact sheet: {path}")
+        assets[f"research_docs/{path}"] = git("cat-file", "blob", oid)
+    gallery = f"{FIGURE_ROOT}/gallery.tex"
+    assets[f"research_docs/{gallery}"] = load(entries, gallery)
+    assets["VISUALIZATION_INDEX.md"] = ("# Thesis V3.9 visualization library\n\n"
+        + "\n".join(f"- {link(PurePosixPath(path).name, 'research_docs/'+path)}"
+                    for path in (catalog, gallery, *contacts)) + "\n").encode()
+    return assets
+
+
+
+def verify_archive(path, files, originals, approved_assets=()):
     with TemporaryDirectory(prefix="thesis-ai-verify-") as directory, ZipFile(path) as archive:
         names = archive.namelist()
         expected = {f"{ROOT}/{p}" for p in files}
@@ -244,7 +283,8 @@ def verify_archive(path, files, originals):
                 or archive.testzip() is not None):
             raise ValueError("Archive members, uniqueness, or CRC failed")
         for name in names:
-            if blocked(safe(name)) or PurePosixPath(name).suffix.lower() not in RESEARCH_SUFFIX:
+            if blocked(safe(name)) or (PurePosixPath(name).suffix.lower() not in RESEARCH_SUFFIX
+                                      and name.removeprefix(ROOT+"/") not in approved_assets):
                 raise ValueError(f"Excluded archive member: {name}")
         archive.extractall(directory)
         for path,body in files.items():
@@ -262,7 +302,7 @@ def verify_archive(path, files, originals):
                     raise ValueError(f"Source fence mismatch: {path}")
 
 
-def export(revision, previous, destination, archive_name=FILENAME):
+def export(revision, previous, destination, archive_name=FILENAME, include_v39=False):
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*\.zip", archive_name):
         raise ValueError("Expected a safe .zip filename")
     commit = git("rev-parse","--verify",revision+"^{commit}").decode().strip()
@@ -274,6 +314,14 @@ def export(revision, previous, destination, archive_name=FILENAME):
     size = sum(map(len,files.values()))
     if size>LIMIT:
         raise ValueError(f"Archive text exceeds {LIMIT} bytes ({size})")
+    assets = v39_assets(entries) if include_v39 else {}
+    if assets:
+        files.update(assets)
+        index = "manifests/archive_contents.md"
+        extra_links = "".join(f"- {link(name,'../'+name)}\n" for name in sorted(assets))
+        files[index] += extra_links.encode()
+        generated.add("VISUALIZATION_INDEX.md")
+        verify_links(files, generated)
     target = destination/archive_name
     receipt = target.with_suffix(".manifest.json")
     if target.exists() or receipt.exists():
@@ -282,13 +330,13 @@ def export(revision, previous, destination, archive_name=FILENAME):
         with ZipFile(candidate.name,"w") as archive:
             for path,body in sorted(files.items()):
                 archive.writestr(ZipInfo(f"{ROOT}/{path}"),body,compress_type=ZIP_DEFLATED,compresslevel=7)
-        verify_archive(candidate.name,files,originals)
+        verify_archive(candidate.name,files,originals,assets)
         archive_bytes = Path(candidate.name).read_bytes()
         manifest = dict(commit=commit,branch=BRANCH,previous_commit=prior_commit,
             previous_research_count=len(prior),new_research_documents=new,archive_path=str(target),
             research_markdown_count=len(research),python_count=sum(p.startswith("source_code/") for p in originals),
             configuration_count=sum(p.startswith("configurations/") for p in originals),
-            generated_count=len(generated),archive_file_count=len(files),uncompressed_bytes=size,
+            generated_count=len(generated),archive_file_count=len(files),uncompressed_bytes=sum(map(len,files.values())),
             archive_bytes=len(archive_bytes),archive_sha256=sha(archive_bytes),
             verification="passed: prior preservation, paths and types, generated links, CRC, extraction and source bytes",
             members={f"{ROOT}/{path}":{"bytes":len(body),"sha256":sha(body)} for path,body in sorted(files.items())},
@@ -314,5 +362,6 @@ if __name__=="__main__":
     parser.add_argument("--previous",type=Path,required=True)
     parser.add_argument("--destination",type=Path,required=True)
     parser.add_argument("--archive-name", default=FILENAME)
+    parser.add_argument("--include-v39-figures", action="store_true")
     args = parser.parse_args()
-    export(args.commit,args.previous,args.destination.resolve(strict=True),args.archive_name)
+    export(args.commit,args.previous,args.destination.resolve(strict=True),args.archive_name,args.include_v39_figures)
