@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import os
+import re
 from pathlib import Path
 import subprocess
 
@@ -26,7 +28,11 @@ class Library:
         self.out = out
         self.records = []
         self.hashes = {}
-        self.source = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+        self.source = os.environ.get("THESIS_FIGURE_SOURCE_REVISION")
+        if self.source is None:
+            self.source = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+        if not re.fullmatch(r"[a-f0-9]{40}", self.source):
+            raise ValueError("Expected a complete plotting source revision")
 
     def save(self, figure, key, title, protocol, experiment, rq, placement, sources, caption,
              *, kind="Derived from real data"):
