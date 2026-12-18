@@ -135,15 +135,75 @@ def case_operators(private,hpc):
     axes[2].set(ylabel="Normalized ECG",title="Same last 500 ms grid · different normalization")
     axes[2].legend(frameon=False)
     mask=(va[:,0]*1000>=cutoff-6000)&(va[:,0]*1000<=cutoff+10000)
-    axes[3].plot(va[mask,0]-cutoff/1000,va[mask,1:]/26225)
+    axes[3].plot(va[mask,0]-cutoff/1000,va[mask,1]/26225,label="Valence")
+    axes[3].plot(va[mask,0]-cutoff/1000,va[mask,2]/26225,label="Arousal")
     with np.load(prep/"supervision.npz",allow_pickle=False) as d:
         y=np.vstack((d["now"][meta["keys"].index(key)],d["future"][meta["keys"].index(key)]))
-    axes[3].plot(np.arange(21)/2,y,".",ms=4)
+    axes[3].plot(np.arange(21)/2,y[:,0],".",color="#0072B2",ms=4)
+    axes[3].plot(np.arange(21)/2,y[:,1],".",color="#D55E00",ms=4)
+    axes[3].legend(frameon=False,ncol=2)
     axes[3].axvline(0,color=".3",ls="--")
     axes[3].set(xlabel="Seconds from acquisition cutoff",ylabel="Normalized VA",title="Recorded joystick and guarded model ticks")
     private.save(fig,"case-preprocessing-private","Three CASE preprocessing representations","CASE operator reenactment","GCA-06 / CAS-08","RQ3","research",
           [source,wave,*paths,"datasets/preprocessing/case_interpolator.py","datasets/preprocessing/case_harmonizer.py","datasets/preprocessing/subject_normalizer.py"],
           "Authorized participant 8 acquisition-clock example. Legacy scalars and waveforms are reenactments of the linear-resampling and full-record normalization operators. Historical serialized video-relative keys are not independently aligned to this acquisition cutoff. Guarded waveform matched the stored 120 frames exactly.",kind="Restricted example from raw data")
+
+
+def omg_grid(lib,hpc):
+    from scipy.interpolate import PchipInterpolator
+    root=hpc/"thesis_omg_phase2/datasets"
+    metadata=root/"metadata/omg_canonical_metadata_with_transcripts.csv"
+    cache=root/"omg_feature_cache_full_dev_v1/pilot_cache_manifest.csv"
+    with metadata.open() as stream:
+        source={r["sample_id"]:r for r in csv.DictReader(stream)
+                if r["partition"] in ("train","validation")}
+    with cache.open() as stream:
+        cache_rows=list(csv.DictReader(stream))
+    candidates=[]
+    for record in cache_rows:
+        rows=[source[i] for i in record["utterance_sample_ids"].split(";") if i in source]
+        rows=sorted((r for r in rows if r["valence"] and r["arousal"] and
+                     float(r["end_time"])>float(r["start_time"])),key=lambda r:float(r["start_time"]))
+        runs=[]
+        current=[]
+        for r in rows:
+            if current and not 0<=float(r["start_time"])-float(current[-1]["end_time"])<=.5:
+                runs.append(current)
+                current=[]
+            current.append(r)
+        runs.append(current)
+        for run in runs:
+            if len(run)>=3:
+                candidates.append((len(run),record,run))
+    _,record,run=max(candidates,key=lambda x:(x[0],x[1]["source_id"],x[1]["sequence_id"]))
+    # Keep a compact five-utterance portion from the deterministic maximal run.
+    run=run[:5]
+    start=np.array([float(r["start_time"]) for r in run])
+    end=np.array([float(r["end_time"]) for r in run])
+    centers=(start+end)/2
+    tick=float(record["time_start"])+.5*np.arange(int(record["time_steps"]))
+    tick=tick[(tick>start[0])&(tick<=end[-1])]
+    owner=(tick[:,None]>start)&(tick[:,None]<=end)
+    assert (owner.sum(1)<=1).all()
+    fig,axes=plt.subplots(2,1,figsize=(7.1,4.7),sharex=True)
+    for j,(ax,name) in enumerate(zip(axes,("valence","arousal"),strict=True)):
+        y=np.array([float(r[name]) for r in run])
+        native=owner.sum(1)==1
+        ax.scatter(tick[native]-start[0],y[owner[native].argmax(1)],color="#0072B2",s=13,label="Native 2 Hz target")
+        for a,b,v in zip(start,end,y,strict=True):
+            ax.hlines(v,a-start[0],b-start[0],color="black",lw=1.3)
+        pgrid=tick[(tick>=centers[0])&(tick<=centers[-1])]
+        ax.plot(pgrid-start[0],PchipInterpolator(centers,y)(pgrid),"o-",color="#D55E00",ms=2,label="PCHIP at grid ticks")
+        ax.step(np.r_[end,end[-1]+.5]-start[0],np.r_[y,y[-1]],where="post",ls="--",color="#009E73",label="End-release hold")
+        for a in start:
+            ax.axvline(a-start[0],color=".75",lw=.6)
+        ax.set_ylabel(name.capitalize())
+    axes[0].legend(frameon=False,ncol=2,fontsize=8)
+    axes[1].set_xlabel("Seconds from example onset")
+    lib.save(fig,"omg-native-grid","One cached OMG sequence on its actual 2 Hz clock",
+        "OMG native / reconstructed target operators","OM-02 / OM-06","RQ3","appendix",
+        [metadata,cache,"datasets/preprocessing/omg/trajectory_reconstruction.py"],
+        "Longest contiguous nonoverlapping cached utterance run with gaps at most 0.5 s, first five utterances displayed. Blue points use unique native utterance ownership at the cached tick end. Orange represents midpoint PCHIP without extrapolation, green end-release hold. Absolute source identity and timestamp are omitted from the figure. This is a label-operator illustration on the cached clock, not a claim that the selected segment is a retained common training window.")
 
 
 def quantitative(lib):
@@ -226,6 +286,7 @@ def main():
     case(lib,args.hpc)
     case_operators(private,args.hpc)
     quantitative(lib)
+    omg_grid(lib,args.hpc)
     runtime(lib)
     circumplex(lib)
     tag(lib)
