@@ -330,6 +330,49 @@ def v391_assets(entries):
 
 
 
+V311_ROOT = "reports/thesis_visualization_v311"
+
+
+def v311_assets(entries):
+    """Include the V3.11 additions while preserving both earlier catalogs."""
+    catalog = f"{V311_ROOT}/FIGURE_PROVENANCE.json"
+    if catalog not in entries:
+        return {}
+    assets = {}
+    for row in json.loads(load(entries,catalog)):
+        if row["kind"].startswith("Restricted"):
+            raise ValueError(f"Restricted V3.11 figure: {row['id']}")
+        for relative, expected in row["outputs"].items():
+            if not FIGURE_NAME.fullmatch(relative):
+                raise ValueError(f"Invalid V3.11 figure path: {relative}")
+            path = f"{V311_ROOT}/{relative}"
+            mode, kind, oid = entries[safe(path)]
+            if mode not in REGULAR or kind != "blob":
+                raise ValueError(f"Invalid V3.11 blob: {path}")
+            data = git("cat-file","blob",oid)
+            if sha(data) != expected:
+                raise ValueError(f"V3.11 figure SHA-256 mismatch: {path}")
+            assets[f"research_docs/{path}"] = data
+    text_files = ("FIGURE_PROVENANCE.json","CAPACITY_TABLE.csv","SAME_CASE_ERRORS.csv",
+                  "OMG_MATCHED_NEURAL.csv","gallery.tex")
+    for name in text_files:
+        path = f"{V311_ROOT}/{name}"
+        assets[f"research_docs/{path}"] = load(entries,path)
+    contacts = sorted(path for path in entries if re.fullmatch(
+        re.escape(V311_ROOT)+r"/contact_[0-9]+\.png",path))
+    for path in contacts:
+        mode,kind,oid=entries[safe(path)]
+        if mode not in REGULAR or kind!="blob":
+            raise ValueError(f"Invalid V3.11 contact sheet: {path}")
+        assets[f"research_docs/{path}"]=git("cat-file","blob",oid)
+    guide=f"{V311_ROOT}/THESIS_V311_MANUSCRIPT_HANDOFF.md"
+    paths=[guide,f"{V311_ROOT}/FIGURE_INDEX.md",*contacts]
+    assets["V311_EVIDENCE_INDEX.md"]=("# V3.11 manuscript evidence\n\n"+
+        "\n".join(f"- {link(PurePosixPath(path).name,'research_docs/'+path)}" for path in paths)+"\n").encode()
+    return assets
+
+
+
 def verify_archive(path, files, originals, approved_assets=()):
     with TemporaryDirectory(prefix="thesis-ai-verify-") as directory, ZipFile(path) as archive:
         names = archive.namelist()
@@ -369,13 +412,13 @@ def export(revision, previous, destination, archive_name=FILENAME, include_v39=F
     size = sum(map(len,files.values()))
     if size>LIMIT:
         raise ValueError(f"Archive text exceeds {LIMIT} bytes ({size})")
-    assets = (v39_assets(entries) | v391_assets(entries)) if include_v39 else {}
+    assets = (v39_assets(entries) | v391_assets(entries) | v311_assets(entries)) if include_v39 else {}
     if assets:
         files.update(assets)
         index = "manifests/archive_contents.md"
         extra_links = "".join(f"- {link(name,'../'+name)}\n" for name in sorted(assets))
         files[index] += extra_links.encode()
-        generated.update(name for name in assets if name in {"VISUALIZATION_INDEX.md","VISUALIZATION_AUDIT_INDEX.md"})
+        generated.update(name for name in assets if name in {"VISUALIZATION_INDEX.md","VISUALIZATION_AUDIT_INDEX.md","V311_EVIDENCE_INDEX.md"})
         verify_links(files, generated)
     target = destination/archive_name
     receipt = target.with_suffix(".manifest.json")

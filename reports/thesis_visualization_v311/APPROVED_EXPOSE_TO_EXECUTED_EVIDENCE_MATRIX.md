@@ -41,6 +41,36 @@ The source transcript preserves complete sections 1–3, including the following
 - Evaluate all models on continuous VA recognition and forecasting using CCC, RMSE, Pearson correlation, and multi-step degradation curves, ensuring fair and controlled comparisons under matched parameter budgets (RQ1–RQ3).
 - Validate cross-dataset generalisation by evaluating the best classical baseline and QSAL on the SEWA dataset for recognition-only experiments, addressing the limited size of RECOLA and assessing whether the quantum-inspired structural prior generalises beyond a single dataset (RQ1–RQ2).
 
+## Complete original introduction and problem statement passages
+
+The following passages preserve the original wording, with layout-only whitespace repaired. Historical novelty assertions belong to the exposé date and need present-day literature qualification.
+
+> Affective computing has become increasingly important as modern human–machine systems move toward more adaptive, personalised, and anticipatory interaction. Automotive OEMs and HMI systems increasingly require predictive affective models for safety-critical scenarios such as driver state monitoring, where systems must not only recognise a user’s current emotional state but also anticipate how it may evolve over time. Collaborative robotics and intelligent user interfaces similarly demand such anticipatory capabilities. Continuous valence–arousal (VA) modelling provides a richer and more dynamic representation of emotion than discrete categories, enabling systems to capture subtle fluctuations in affective behaviour [12]. At the same time, the availability of multimodal data—including audio, video, and physiological signals such as ECG and EDA—has significantly advanced the robustness and contextual awareness of emotion recognition systems [8, 10].
+>
+> Despite these developments, two major challenges remain. First, multimodal fusion is still dominated by classical mechanisms such as concatenation, MLPs, or classical attention, which struggle to capture nonlinear cross-modal dependencies and subtle affective cues [12]. Second, emotion trajectory forecasting remains largely unexplored: existing work focuses primarily on perception rather than prediction, and the only explicit benchmark, Hi-EF, operates on discrete emotion intensities rather than continuous multimodal VA trajectories [9]. As a result, no established architecture jointly addresses multimodal fusion, continuous VA recognition, and multi-step forecasting.
+>
+> Recent advances in quantum machine learning (QML) offer a promising direction. Quantum circuits can model high-dimensional interactions and entanglement patterns that are difficult to approximate classically, and early studies demonstrate benefits for representation learning [2] and time-series forecasting [3, 1]. However, quantum models alone lack temporal modelling capabilities and remain constrained by hardware limitations. This creates a timely opportunity for hybrid quantum–classical architectures that combine quantum-enhanced fusion with classical sequence models such as Transformers.
+>
+> This thesis investigates such a hybrid approach. Specifically, it explores whether a Quantum Self-Attention Layer (QSAL)—implemented as a small variational quantum circuit acting as a quantum-inspired structural prior—can improve multimodal fusion across audio, video, ECG, and EDA signals, and whether integrating QSAL with a classical Transformer encoder–decoder can enhance both continuous VA recognition and multi-step VA trajectory forecasting. The RECOLA dataset [10] provides a suitable testbed, offering synchronised audiovisual and physiological signals with continuous VA annotations.
+>
+> The scope of the thesis is limited to perception and short-horizon prediction; it does not address downstream control, real-time deployment, or quantum hardware execution. The focus is on architectural design, empirical evaluation, and understanding the potential role of a quantum-inspired structural prior for multimodal fusion within a practical hybrid framework.
+
+**Problem statement**
+
+> Human emotion is continuous, multimodal, and dynamically evolving, yet most affective computing systems focus solely on perception—estimating the current emotional state [12]. The prediction component of the perception–prediction–control pipeline remains largely underexplored: only a few recent works attempt emotion trajectory forecasting [9], and none operate in the multimodal continuous valence–arousal (VA) setting with audio, video, ECG, and EDA. Existing multimodal emotion recognition methods struggle to capture nonlinear cross-modal dependencies, subtle mixed emotions, and long-range temporal dynamics, especially when heterogeneous modalities must be fused coherently. Classical fusion mechanisms are limited in modeling these interactions [11], while pure quantum models remain impractical due to hardware constraints and lack of temporal modeling capability. This creates a clear research gap: how to design a hybrid quantum–classical architecture that improves multimodal fusion and enables continuous emotion trajectory forecasting.
+
+**Planned validation and statistical controls (Section 5.4)**
+
+- Same optimiser, learning rate schedule, batch size, and regularisation settings,
+- Matched parameter budgets for capacity-controlled evaluation,
+- Early stopping based on validation CCC,
+- 3–5 random seeds to assess robustness,
+- PQC components simulated on GPU/CPU backends with fixed precision settings.
+
+> Models are compared on D1–D2 metrics for both recognition and forecasting across different horizons. Degradation curves (CCC vs. horizon length) are plotted, and paired statistical tests are applied where appropriate.
+
+The original planned horizon bands in Section 5.2 are short (0.5–1 s), medium (2–4 s), and long (5–6 s, if supported by data and stability). The later guarded CASE contract extends to +10 s and native OMG stops at +5 s. The source transcription retains the literal independent/dependent-variable lists and validity statements.
+
 ## Original-to-executed mapping
 
 | Approved research item (quoted) | Planned experiment | Executed experiment and ID | Finding / status | Remaining limitation and source |
