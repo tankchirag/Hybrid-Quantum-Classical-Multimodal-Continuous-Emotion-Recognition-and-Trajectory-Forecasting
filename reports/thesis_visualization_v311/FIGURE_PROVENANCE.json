@@ -1,0 +1,160 @@
+[
+  {
+    "id": "same-case-median-movement",
+    "title": "Median Movement \u00b7 retrospective CASE replay",
+    "protocol": "Guarded CASE H0",
+    "experiment": "GCA-13",
+    "research_question": "RQ2/RQ3",
+    "placement": "main",
+    "kind": "Derived from real data",
+    "source_revision": "5e053a36828a4e8a13249e7987b410c252cc4d36",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "reports/guarded_case_video_v2/release_receipt.json": "dc9d2b79c468d83c717f9bcc6353525a499c3a1705910d78749b48cde6640483",
+      "reports/guarded_width_v1/reused_h0.json": "96a3c78eee167db8fe99f5d680fe845e68ef62abae19a0907c44edeb638ed5d2",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/median_movement.npz": "052fdb2e8f5ffc54f57c95f0e3c1f458ca79ac631616470ff5270c5245a43bc4"
+    },
+    "outputs": {
+      "main/same-case-median-movement.pdf": "099b5d72c61626cc50ec94c5bcae9c60e8618b9ffa472d7cd272956837c55ce0",
+      "main/same-case-median-movement.svg": "f9575616eca5f1bfcc386378a633344565a45d8d21fd9469fd41ec000ab36555",
+      "main/same-case-median-movement.png": "3856dcf79b5eeef92f116fcd06e19c1ef0a5c6d14087f666a9750893ac1aabce"
+    },
+    "inches": [
+      7.1,
+      5.2
+    ],
+    "caption": "Prespecified median movement selection. Participant 8, scary-2, acquisition cutoff 2255.500 s. Current markers are at t=0. Each dotted line holds its own model's recognition estimate; corresponding dotted errors show that persistence baseline. Future annotations are retrospective evaluation targets. No single-cutoff CCC is computed.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  },
+  {
+    "id": "same-case-strong-arousal",
+    "title": "Strong Arousal \u00b7 retrospective CASE replay",
+    "protocol": "Guarded CASE H0",
+    "experiment": "GCA-13",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "5e053a36828a4e8a13249e7987b410c252cc4d36",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "reports/guarded_case_video_v2/release_receipt.json": "dc9d2b79c468d83c717f9bcc6353525a499c3a1705910d78749b48cde6640483",
+      "reports/guarded_width_v1/reused_h0.json": "96a3c78eee167db8fe99f5d680fe845e68ef62abae19a0907c44edeb638ed5d2",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/strong_arousal.npz": "3bd5b43af31c0fdfe8f19c5be615cf073c91aab5d3e7fa65840d344bb97cb8f7"
+    },
+    "outputs": {
+      "appendix/same-case-strong-arousal.pdf": "198d8d43c0e6d38c1cc7f1ea64eefe64856fe455ce04dd0b78e8ccbdd491a43e",
+      "appendix/same-case-strong-arousal.svg": "60327fcacd1a5845d416ef5aa7776f57f5f9bac3b7d9a690ad6d102639329b20",
+      "appendix/same-case-strong-arousal.png": "e76c52b56f081e109dc45c94d3108eee2733b35d8f25a29d6febf3b1421b05f0"
+    },
+    "inches": [
+      7.1,
+      5.2
+    ],
+    "caption": "Prespecified strong arousal selection. Participant 7, scary-2, acquisition cutoff 2029.000 s. Current markers are at t=0. Each dotted line holds its own model's recognition estimate; corresponding dotted errors show that persistence baseline. Future annotations are retrospective evaluation targets. No single-cutoff CCC is computed.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  },
+  {
+    "id": "same-case-poor-mean-forecast",
+    "title": "Poor Mean Forecast \u00b7 retrospective CASE replay",
+    "protocol": "Guarded CASE H0",
+    "experiment": "GCA-13",
+    "research_question": "RQ2/RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "5e053a36828a4e8a13249e7987b410c252cc4d36",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "reports/guarded_case_video_v2/release_receipt.json": "dc9d2b79c468d83c717f9bcc6353525a499c3a1705910d78749b48cde6640483",
+      "reports/guarded_width_v1/reused_h0.json": "96a3c78eee167db8fe99f5d680fe845e68ef62abae19a0907c44edeb638ed5d2",
+      "/hpc/faststorage/chandrayan/research/case_evaluation_v2.3Q4EXDM8/release/poor_mean_forecast.npz": "f38247d5abdf4522f2edd3bcd8c60e011f8a68ae880e12e1302fe0f4f06f995e"
+    },
+    "outputs": {
+      "appendix/same-case-poor-mean-forecast.pdf": "deee91b9f7dd148786b13947a26c231aff4720a1a10b5e904c28c2d85bcef6ac",
+      "appendix/same-case-poor-mean-forecast.svg": "973821ecb420feb423cc01d143e6044045f25bdfe653ce1777c45883401007a4",
+      "appendix/same-case-poor-mean-forecast.png": "49f8a485319c9cb40e7552d0b423e5f27e10b1f922180786ae687a1b8daf1868"
+    },
+    "inches": [
+      7.1,
+      5.2
+    ],
+    "caption": "Prespecified poor mean forecast selection. Participant 8, scary-1, acquisition cutoff 1168.500 s. Current markers are at t=0. Each dotted line holds its own model's recognition estimate; corresponding dotted errors show that persistence baseline. Future annotations are retrospective evaluation targets. No single-cutoff CCC is computed.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  },
+  {
+    "id": "runtime-batching",
+    "title": "Measured batching-only forward time",
+    "protocol": "Synthetic T=2 matched runtime",
+    "experiment": "FND-03",
+    "research_question": "RQ1",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "5e053a36828a4e8a13249e7987b410c252cc4d36",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "docs/B3_QSAL_Runtime_Optimisation_Results_and_Thesis_Report.md": "87a5df23f155d20e6b129ed24080ad46dd9bc934c104e23ef2bc38fd8626852a"
+    },
+    "outputs": {
+      "appendix/runtime-batching.pdf": "f88ea8804fbc4957519d253887a44fad05e58fc78e08c0b492cfe957a4b4cf9b",
+      "appendix/runtime-batching.svg": "37134c832b4cf472ae98500235e23f5842491dade665211a4c052ea0d5bb84e4",
+      "appendix/runtime-batching.png": "16d170c4216eab534af929ffe2db68c92ffbf25a1254bd5604a3821e48dd3511"
+    },
+    "inches": [
+      6.1,
+      3.3
+    ],
+    "caption": "Jobs 7934 and 7937 use the same A100 MIG device, batch 8, 4Q depth three and original simulator. Three measured forward calls after one warm-up. Ratios apply to the bounded synthetic profile, not full training epochs.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  },
+  {
+    "id": "va-concept",
+    "title": "Dimensional affect representation",
+    "protocol": "Conceptual",
+    "experiment": "FND-01",
+    "research_question": "RQ2/RQ3",
+    "placement": "main",
+    "kind": "Conceptual illustration",
+    "source_revision": "5e053a36828a4e8a13249e7987b410c252cc4d36",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "reports/thesis_visualization_v311/LITERATURE_AND_PRETRAINED_MODEL_PROVENANCE.md": "0cc672c79679d217c3f1bae78bfc5fc7458ff26d29a24f8bec055a95f7cd5e41"
+    },
+    "outputs": {
+      "main/va-concept.pdf": "06cb2fc6f611d02c3426f521c524f072bb5c32f1dac5562d725e61b362a3aaf1",
+      "main/va-concept.svg": "fe608551f6c375f0887bbca93d6539e44484690918400e82d13a04f11857325c",
+      "main/va-concept.png": "fbb40d028a9eb483ab9444786f12981f459ac879262dd51a9f69543f12c4ed00"
+    },
+    "inches": [
+      5.5,
+      4.7
+    ],
+    "caption": "Original schematic motivated by Russell (1980), doi:10.1037/h0077714. Positions illustrate the theoretical ordering and are not CASE or OMG observations. The thesis predicts continuous two-dimensional VA.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  },
+  {
+    "id": "omg-native-grid",
+    "title": "One cached OMG sequence on its actual 2 Hz clock",
+    "protocol": "OMG native / reconstructed target operators",
+    "experiment": "OM-02 / OM-06",
+    "research_question": "RQ3",
+    "placement": "appendix",
+    "kind": "Derived from real data",
+    "source_revision": "6f5ca06d31edda3105362e29f11bd47108e13a0b",
+    "evidence_baseline": "7f1fd2b5d24404c5ae918cd3ed45ea89c12f8e93",
+    "inputs": {
+      "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/metadata/omg_canonical_metadata_with_transcripts.csv": "253fc7cc3c2d8d2513d24ba959677e823d617acbe481f9f2944d9b1313bfd9b8",
+      "/hpc/faststorage/chandrayan/thesis_omg_phase2/datasets/omg_feature_cache_full_dev_v1/pilot_cache_manifest.csv": "6832fa9d6e808361076aa7cab984631f618404390ad3311fa1b5114e1e0d8d5b",
+      "datasets/preprocessing/omg/trajectory_reconstruction.py": "712444d59af91c45ee23f6eb3c493355b42adbf021a1f8bffd687c791d2ecf82"
+    },
+    "outputs": {
+      "appendix/omg-native-grid.pdf": "2772ed8392cfaa5e6159333c417864c9e6ee62e53c55a537783ca691249d3eda",
+      "appendix/omg-native-grid.svg": "6d68f3745671381904e2403f24343a342e617f6628b78340256963f3ab411e71",
+      "appendix/omg-native-grid.png": "97e57c6a6586ca2c74f4635a6bca163068f2a9622dd2ba1daf4233d095dd41e4"
+    },
+    "inches": [
+      7.1,
+      4.7
+    ],
+    "caption": "Longest contiguous nonoverlapping cached utterance run with gaps at most 0.5 s, first five utterances displayed. Blue points use unique native utterance ownership at the cached tick end. Orange represents midpoint PCHIP without extrapolation, green end-release hold. Absolute source identity and timestamp are omitted from the figure. This is a label-operator illustration on the cached clock, not a claim that the selected segment is a retained common training window.",
+    "reproduction": "python -m tools.thesis_figures.evidence_v311 --hpc HPC_ROOT --prior V310_ZIP --out NEW --private PRIVATE_NEW"
+  }
+]

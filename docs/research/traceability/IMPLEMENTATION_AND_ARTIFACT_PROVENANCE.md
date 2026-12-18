@@ -98,3 +98,5 @@ GCA-13 uses authenticated raw streams, the locked historical normalizer and relo
 The figure catalog locks inputs, code, plot definitions, output hashes and release classification. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
 
 The V3.9.1 audit checks original figure inputs and outputs, selected checkpoints, aligned replay arrays and the public/private file boundary. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)
+
+V3.11 locks the 514-member previous archive, real replay hashes, exact guarded waveform indices and new figure manifests. [V3.11 handoff](../../../reports/thesis_visualization_v311/THESIS_V311_MANUSCRIPT_HANDOFF.md)

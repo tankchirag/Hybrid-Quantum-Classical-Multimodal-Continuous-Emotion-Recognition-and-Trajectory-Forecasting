@@ -194,6 +194,7 @@
     "tools/thesis_figures/design.py",
     "tools/thesis_figures/results.py",
     "tools/thesis_figures/validate.py",
-    "tools/thesis_figures/audit_v391.py"
+    "tools/thesis_figures/audit_v391.py",
+    "tools/thesis_figures/evidence_v311.py"
   ]
 }

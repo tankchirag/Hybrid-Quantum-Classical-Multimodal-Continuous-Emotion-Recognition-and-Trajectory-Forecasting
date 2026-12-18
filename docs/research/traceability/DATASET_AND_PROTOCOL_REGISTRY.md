@@ -46,3 +46,5 @@ GCA-13 uses only eligible inner waveform keys around four prespecified examples 
 CASE summaries condition on 800 guarded keys. OMG uses native annotations, cache coverage and separately labeled reconstructed targets. EPiC remains organizer recognition. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
 
 The V3.9.1 decision matrix identifies EPiC Scenario 2 as a CASE benchmark protocol. The new CASE aggregate timing figure uses existing guarded waveform support. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)
+
+The V3.11 CASE operator reenactment distinguishes historical derived clocks from actual guarded acquisition; OMG target ownership and reconstructed grid support are documented under OM-02/OM-06. [V3.11 handoff](../../../reports/thesis_visualization_v311/THESIS_V311_MANUSCRIPT_HANDOFF.md)

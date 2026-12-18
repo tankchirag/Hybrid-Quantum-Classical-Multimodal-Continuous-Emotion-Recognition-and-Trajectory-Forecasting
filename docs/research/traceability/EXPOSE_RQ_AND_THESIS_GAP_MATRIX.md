@@ -41,3 +41,5 @@ GCA-13 adds authenticated current and forecast trajectories for two exposed inne
 The verified figures support conditional RQ1–3 evidence and a provisional placement map. Final V3.8 figure identifiers and THI insertion sizes remain unverified. [V3.9 scientific figure library](../../../reports/thesis_visualization_v39/FIGURE_INDEX.md)
 
 The V3.10 writing handoff records chapter placement, forecast interpretation and unresolved THI insertion. [V3.9.1 quality audit](../../../reports/thesis_visualization_v391/FIGURE_QUALITY_AUDIT.md)
+
+The V3.11 handoff restores original RQs and hypotheses, documents partial capacity/FLOP matching and preserves the original modality and generalization commitments. [V3.11 handoff](../../../reports/thesis_visualization_v311/THESIS_V311_MANUSCRIPT_HANDOFF.md)
